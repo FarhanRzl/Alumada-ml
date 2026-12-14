@@ -1,0 +1,9 @@
+# Tidak di-commit: hasil build, dependensi, berkas kerja server
+node_modules/
+dist/
+*.local
+.DS_Store
+npm-debug.log*
+
+# Direktori kerja server ada di root proyek (lihat flag -work)
+../.webwork/

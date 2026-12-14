@@ -1,0 +1,163 @@
+{
+  "split": "val",
+  "model": "/home/farharzl/Alumada/Machine Learning Project/web/sidecar/model/lstm_body.pt",
+  "seq": "/home/farharzl/kaggle-upload/5-seq/seqdir/seq_body_val.npz",
+  "n_kelas": 4,
+  "labels": [
+    "seri1",
+    "seri2",
+    "seri3",
+    "seri4"
+  ],
+  "matriks": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "recall_per_seri": {
+    "seri1": 0.5,
+    "seri2": 1.0,
+    "seri3": 1.0,
+    "seri4": 1.0
+  },
+  "recall_rata_rata": 0.875,
+  "peluang_tebak": 0.25,
+  "lift_vs_peluang": 3.5,
+  "akurasi_selalu_tebak_terbanyak": 0.25,
+  "n_klip": 8,
+  "detail": [
+    {
+      "clip": "series_01",
+      "benar": "seri1",
+      "prediksi": "seri2",
+      "share_prediksi": 0.3606,
+      "share_benar": 0.3117,
+      "probabilities": {
+        "seri1": 0.3117,
+        "seri2": 0.3606,
+        "seri3": 0.2202,
+        "seri4": 0.1075
+      },
+      "n_window": 246
+    },
+    {
+      "clip": "series_02",
+      "benar": "seri2",
+      "prediksi": "seri2",
+      "share_prediksi": 0.4502,
+      "share_benar": 0.4502,
+      "probabilities": {
+        "seri1": 0.0015,
+        "seri2": 0.4502,
+        "seri3": 0.1698,
+        "seri4": 0.3786
+      },
+      "n_window": 174
+    },
+    {
+      "clip": "series_03",
+      "benar": "seri3",
+      "prediksi": "seri3",
+      "share_prediksi": 0.4871,
+      "share_benar": 0.4871,
+      "probabilities": {
+        "seri1": 0.0366,
+        "seri2": 0.1334,
+        "seri3": 0.4871,
+        "seri4": 0.3429
+      },
+      "n_window": 179
+    },
+    {
+      "clip": "series_04",
+      "benar": "seri4",
+      "prediksi": "seri4",
+      "share_prediksi": 0.4101,
+      "share_benar": 0.4101,
+      "probabilities": {
+        "seri1": 0.1605,
+        "seri2": 0.1652,
+        "seri3": 0.2642,
+        "seri4": 0.4101
+      },
+      "n_window": 219
+    },
+    {
+      "clip": "series_21",
+      "benar": "seri1",
+      "prediksi": "seri1",
+      "share_prediksi": 0.5899,
+      "share_benar": 0.5899,
+      "probabilities": {
+        "seri1": 0.5899,
+        "seri2": 0.2401,
+        "seri3": 0.1026,
+        "seri4": 0.0675
+      },
+      "n_window": 142
+    },
+    {
+      "clip": "series_22",
+      "benar": "seri2",
+      "prediksi": "seri2",
+      "share_prediksi": 0.5575,
+      "share_benar": 0.5575,
+      "probabilities": {
+        "seri1": 0.2672,
+        "seri2": 0.5575,
+        "seri3": 0.1029,
+        "seri4": 0.0724
+      },
+      "n_window": 99
+    },
+    {
+      "clip": "series_23",
+      "benar": "seri3",
+      "prediksi": "seri3",
+      "share_prediksi": 0.7148,
+      "share_benar": 0.7148,
+      "probabilities": {
+        "seri1": 0.0487,
+        "seri2": 0.0119,
+        "seri3": 0.7148,
+        "seri4": 0.2247
+      },
+      "n_window": 132
+    },
+    {
+      "clip": "series_24",
+      "benar": "seri4",
+      "prediksi": "seri4",
+      "share_prediksi": 0.3752,
+      "share_benar": 0.3752,
+      "probabilities": {
+        "seri1": 0.1427,
+        "seri2": 0.1545,
+        "seri3": 0.3276,
+        "seri4": 0.3752
+      },
+      "n_window": 142
+    }
+  ]
+}

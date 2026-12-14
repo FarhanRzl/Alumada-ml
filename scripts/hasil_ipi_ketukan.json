@@ -1,0 +1,682 @@
+[
+ {
+  "clip": "series_01",
+  "label": "seri1",
+  "detik": 66.8667,
+  "n_pk": 117,
+  "ipi": 0.36666666666666664,
+  "cv": 2.688544245951597,
+  "ketukan": 117,
+  "siklus": 29.25
+ },
+ {
+  "clip": "series_02",
+  "label": "seri2",
+  "detik": 47.6667,
+  "n_pk": 78,
+  "ipi": 0.4,
+  "cv": 0.6280619230633543,
+  "ketukan": 78,
+  "siklus": 19.5
+ },
+ {
+  "clip": "series_03",
+  "label": "seri3",
+  "detik": 48.8333,
+  "n_pk": 84,
+  "ipi": 0.4,
+  "cv": 1.105329123715795,
+  "ketukan": 84,
+  "siklus": 21.0
+ },
+ {
+  "clip": "series_04",
+  "label": "seri4",
+  "detik": 59.5667,
+  "n_pk": 97,
+  "ipi": 0.4,
+  "cv": 1.340664242911063,
+  "ketukan": 97,
+  "siklus": 24.25
+ },
+ {
+  "clip": "series_05",
+  "label": "seri1",
+  "detik": 42.4667,
+  "n_pk": 61,
+  "ipi": 0.4,
+  "cv": 2.154360976980367,
+  "ketukan": 61,
+  "siklus": 15.25
+ },
+ {
+  "clip": "series_06",
+  "label": "seri2",
+  "detik": 29.1333,
+  "n_pk": 52,
+  "ipi": 0.4,
+  "cv": 0.48754183369240606,
+  "ketukan": 52,
+  "siklus": 13.0
+ },
+ {
+  "clip": "series_07",
+  "label": "seri3",
+  "detik": 24.3,
+  "n_pk": 46,
+  "ipi": 0.4,
+  "cv": 0.8072587358874889,
+  "ketukan": 46,
+  "siklus": 11.5
+ },
+ {
+  "clip": "series_08",
+  "label": "seri4",
+  "detik": 28.0667,
+  "n_pk": 44,
+  "ipi": 0.43333333333333335,
+  "cv": 0.7707020916594274,
+  "ketukan": 44,
+  "siklus": 11.0
+ },
+ {
+  "clip": "series_09",
+  "label": "seri1",
+  "detik": 44.0333,
+  "n_pk": 42,
+  "ipi": 0.4,
+  "cv": 3.034648820355635,
+  "ketukan": 42,
+  "siklus": 10.5
+ },
+ {
+  "clip": "series_10",
+  "label": "seri2",
+  "detik": 28.3,
+  "n_pk": 33,
+  "ipi": 0.4,
+  "cv": 1.430801781921348,
+  "ketukan": 33,
+  "siklus": 8.25
+ },
+ {
+  "clip": "series_11",
+  "label": "seri3",
+  "detik": 21.1667,
+  "n_pk": 19,
+  "ipi": 0.43333333333333335,
+  "cv": 1.8790059356756517,
+  "ketukan": 19,
+  "siklus": 4.75
+ },
+ {
+  "clip": "series_12",
+  "label": "seri4",
+  "detik": 20.8,
+  "n_pk": 20,
+  "ipi": 0.4666666666666667,
+  "cv": 2.6972629724482857,
+  "ketukan": 20,
+  "siklus": 5.0
+ },
+ {
+  "clip": "series_13",
+  "label": "seri1",
+  "detik": 44.0,
+  "n_pk": 51,
+  "ipi": 0.4,
+  "cv": 2.953360139080757,
+  "ketukan": 51,
+  "siklus": 12.75
+ },
+ {
+  "clip": "series_14",
+  "label": "seri2",
+  "detik": 32.1,
+  "n_pk": 47,
+  "ipi": 0.4,
+  "cv": 1.0663028704801478,
+  "ketukan": 47,
+  "siklus": 11.75
+ },
+ {
+  "clip": "series_15",
+  "label": "seri3",
+  "detik": 39.4667,
+  "n_pk": 45,
+  "ipi": 0.36666666666666664,
+  "cv": 2.541980698159928,
+  "ketukan": 45,
+  "siklus": 11.25
+ },
+ {
+  "clip": "series_16",
+  "label": "seri4",
+  "detik": 43.7667,
+  "n_pk": 51,
+  "ipi": 0.4,
+  "cv": 2.260819050206756,
+  "ketukan": 51,
+  "siklus": 12.75
+ },
+ {
+  "clip": "series_17",
+  "label": "seri1",
+  "detik": 59.6,
+  "n_pk": 83,
+  "ipi": 0.4,
+  "cv": 1.8301096190828952,
+  "ketukan": 83,
+  "siklus": 20.75
+ },
+ {
+  "clip": "series_18",
+  "label": "seri2",
+  "detik": 43.3333,
+  "n_pk": 72,
+  "ipi": 0.4,
+  "cv": 0.91312441893577,
+  "ketukan": 72,
+  "siklus": 18.0
+ },
+ {
+  "clip": "series_19",
+  "label": "seri3",
+  "detik": 48.5667,
+  "n_pk": 75,
+  "ipi": 0.43333333333333335,
+  "cv": 1.5518037650575194,
+  "ketukan": 75,
+  "siklus": 18.75
+ },
+ {
+  "clip": "series_20",
+  "label": "seri4",
+  "detik": 51.4333,
+  "n_pk": 76,
+  "ipi": 0.4,
+  "cv": 0.7324186214433909,
+  "ketukan": 76,
+  "siklus": 19.0
+ },
+ {
+  "clip": "series_21",
+  "label": "seri1",
+  "detik": 38.9667,
+  "n_pk": 36,
+  "ipi": 0.43333333333333335,
+  "cv": 2.039276221197073,
+  "ketukan": 36,
+  "siklus": 9.0
+ },
+ {
+  "clip": "series_22",
+  "label": "seri2",
+  "detik": 27.5,
+  "n_pk": 36,
+  "ipi": 0.4,
+  "cv": 1.28241640535931,
+  "ketukan": 36,
+  "siklus": 9.0
+ },
+ {
+  "clip": "series_23",
+  "label": "seri3",
+  "detik": 36.3,
+  "n_pk": 69,
+  "ipi": 0.4,
+  "cv": 0.7000317092697182,
+  "ketukan": 69,
+  "siklus": 17.25
+ },
+ {
+  "clip": "series_24",
+  "label": "seri4",
+  "detik": 39.1,
+  "n_pk": 70,
+  "ipi": 0.4,
+  "cv": 0.9059903175567311,
+  "ketukan": 70,
+  "siklus": 17.5
+ },
+ {
+  "clip": "series_25",
+  "label": "seri1",
+  "detik": 22.0,
+  "n_pk": 31,
+  "ipi": 0.43333333333333335,
+  "cv": 1.3103642887999738,
+  "ketukan": 31,
+  "siklus": 7.75
+ },
+ {
+  "clip": "series_26",
+  "label": "seri2",
+  "detik": 22.1667,
+  "n_pk": 29,
+  "ipi": 0.4,
+  "cv": 2.8141403631588973,
+  "ketukan": 29,
+  "siklus": 7.25
+ },
+ {
+  "clip": "series_27",
+  "label": "seri3",
+  "detik": 24.7,
+  "n_pk": 35,
+  "ipi": 0.4,
+  "cv": 1.4949955766882959,
+  "ketukan": 35,
+  "siklus": 8.75
+ },
+ {
+  "clip": "series_28",
+  "label": "seri4",
+  "detik": 16.0333,
+  "n_pk": 22,
+  "ipi": 0.36666666666666664,
+  "cv": 0.40182861942414866,
+  "ketukan": 22,
+  "siklus": 5.5
+ },
+ {
+  "clip": "series_29",
+  "label": "seri1",
+  "detik": 61.3667,
+  "n_pk": 85,
+  "ipi": 0.4666666666666667,
+  "cv": 1.2183314882654805,
+  "ketukan": 85,
+  "siklus": 21.25
+ },
+ {
+  "clip": "series_30",
+  "label": "seri2",
+  "detik": 45.0,
+  "n_pk": 62,
+  "ipi": 0.4,
+  "cv": 2.7545746996778995,
+  "ketukan": 62,
+  "siklus": 15.5
+ },
+ {
+  "clip": "series_31",
+  "label": "seri3",
+  "detik": 57.5333,
+  "n_pk": 54,
+  "ipi": 0.4666666666666667,
+  "cv": 4.819286783114242,
+  "ketukan": 54,
+  "siklus": 13.5
+ },
+ {
+  "clip": "series_32",
+  "label": "seri4",
+  "detik": 38.2333,
+  "n_pk": 50,
+  "ipi": 0.43333333333333335,
+  "cv": 1.8379445625478408,
+  "ketukan": 50,
+  "siklus": 12.5
+ },
+ {
+  "clip": "series_33",
+  "label": "seri1",
+  "detik": 48.7667,
+  "n_pk": 67,
+  "ipi": 0.4,
+  "cv": 3.620667055325276,
+  "ketukan": 67,
+  "siklus": 16.75
+ },
+ {
+  "clip": "series_34",
+  "label": "seri2",
+  "detik": 55.6667,
+  "n_pk": 83,
+  "ipi": 0.4666666666666667,
+  "cv": 1.1322865792592827,
+  "ketukan": 83,
+  "siklus": 20.75
+ },
+ {
+  "clip": "series_35",
+  "label": "seri3",
+  "detik": 46.3333,
+  "n_pk": 77,
+  "ipi": 0.43333333333333335,
+  "cv": 0.9945036340190041,
+  "ketukan": 77,
+  "siklus": 19.25
+ },
+ {
+  "clip": "series_36",
+  "label": "seri4",
+  "detik": 37.3,
+  "n_pk": 57,
+  "ipi": 0.4166666666666667,
+  "cv": 1.6912717108732116,
+  "ketukan": 57,
+  "siklus": 14.25
+ },
+ {
+  "clip": "series_37",
+  "label": "seri1",
+  "detik": 30.3667,
+  "n_pk": 43,
+  "ipi": 0.4,
+  "cv": 3.0819208834052936,
+  "ketukan": 43,
+  "siklus": 10.75
+ },
+ {
+  "clip": "series_38",
+  "label": "seri2",
+  "detik": 18.1,
+  "n_pk": 30,
+  "ipi": 0.36666666666666664,
+  "cv": 0.31335420688651533,
+  "ketukan": 30,
+  "siklus": 7.5
+ },
+ {
+  "clip": "series_39",
+  "label": "seri3",
+  "detik": 24.3333,
+  "n_pk": 32,
+  "ipi": 0.36666666666666664,
+  "cv": 4.237129733173739,
+  "ketukan": 32,
+  "siklus": 8.0
+ },
+ {
+  "clip": "series_40",
+  "label": "seri4",
+  "detik": 20.0667,
+  "n_pk": 23,
+  "ipi": 0.38333333333333336,
+  "cv": 4.949697756601319,
+  "ketukan": 23,
+  "siklus": 5.75
+ },
+ {
+  "clip": "series_41",
+  "label": "seri1",
+  "detik": 54.5667,
+  "n_pk": 77,
+  "ipi": 0.4,
+  "cv": 2.4477110505774804,
+  "ketukan": 77,
+  "siklus": 19.25
+ },
+ {
+  "clip": "series_42",
+  "label": "seri2",
+  "detik": 36.6667,
+  "n_pk": 54,
+  "ipi": 0.4,
+  "cv": 0.6871159131860898,
+  "ketukan": 54,
+  "siklus": 13.5
+ },
+ {
+  "clip": "series_43",
+  "label": "seri3",
+  "detik": 51.9333,
+  "n_pk": 43,
+  "ipi": 0.43333333333333335,
+  "cv": 2.0368877811449915,
+  "ketukan": 43,
+  "siklus": 10.75
+ },
+ {
+  "clip": "series_44",
+  "label": "seri4",
+  "detik": 39.0333,
+  "n_pk": 53,
+  "ipi": 0.43333333333333335,
+  "cv": 2.442652626536709,
+  "ketukan": 53,
+  "siklus": 13.25
+ },
+ {
+  "clip": "series_45",
+  "label": "seri1",
+  "detik": 46.9,
+  "n_pk": 58,
+  "ipi": 0.4,
+  "cv": 2.7679211087849738,
+  "ketukan": 58,
+  "siklus": 14.5
+ },
+ {
+  "clip": "series_46",
+  "label": "seri2",
+  "detik": 21.3,
+  "n_pk": 24,
+  "ipi": 0.43333333333333335,
+  "cv": 1.911364653821648,
+  "ketukan": 24,
+  "siklus": 6.0
+ },
+ {
+  "clip": "series_47",
+  "label": "seri3",
+  "detik": 31.0,
+  "n_pk": 42,
+  "ipi": 0.43333333333333335,
+  "cv": 1.3937449744369883,
+  "ketukan": 42,
+  "siklus": 10.5
+ },
+ {
+  "clip": "series_48",
+  "label": "seri4",
+  "detik": 37.0667,
+  "n_pk": 52,
+  "ipi": 0.4,
+  "cv": 1.5891293645302083,
+  "ketukan": 52,
+  "siklus": 13.0
+ },
+ {
+  "clip": "series_49",
+  "label": "seri1",
+  "detik": 34.5,
+  "n_pk": 33,
+  "ipi": 0.4,
+  "cv": 4.84167742396969,
+  "ketukan": 33,
+  "siklus": 8.25
+ },
+ {
+  "clip": "series_50",
+  "label": "seri2",
+  "detik": 17.6333,
+  "n_pk": 25,
+  "ipi": 0.36666666666666664,
+  "cv": 0.6182022426810106,
+  "ketukan": 25,
+  "siklus": 6.25
+ },
+ {
+  "clip": "series_51",
+  "label": "seri3",
+  "detik": 28.5667,
+  "n_pk": 26,
+  "ipi": 0.43333333333333335,
+  "cv": 4.62284115615382,
+  "ketukan": 26,
+  "siklus": 6.5
+ },
+ {
+  "clip": "series_52",
+  "label": "seri4",
+  "detik": 20.0,
+  "n_pk": 22,
+  "ipi": 0.43333333333333335,
+  "cv": 2.610814693884634,
+  "ketukan": 22,
+  "siklus": 5.5
+ },
+ {
+  "clip": "series_53",
+  "label": "seri1",
+  "detik": 46.0667,
+  "n_pk": 49,
+  "ipi": 0.4,
+  "cv": 3.407152445863239,
+  "ketukan": 49,
+  "siklus": 12.25
+ },
+ {
+  "clip": "series_54",
+  "label": "seri2",
+  "detik": 27.5667,
+  "n_pk": 36,
+  "ipi": 0.4,
+  "cv": 0.7037557167395071,
+  "ketukan": 36,
+  "siklus": 9.0
+ },
+ {
+  "clip": "series_55",
+  "label": "seri3",
+  "detik": 33.9333,
+  "n_pk": 53,
+  "ipi": 0.45,
+  "cv": 0.8938278213863673,
+  "ketukan": 53,
+  "siklus": 13.25
+ },
+ {
+  "clip": "series_56",
+  "label": "seri4",
+  "detik": 27.7667,
+  "n_pk": 40,
+  "ipi": 0.43333333333333335,
+  "cv": 1.8613603572511994,
+  "ketukan": 40,
+  "siklus": 10.0
+ },
+ {
+  "clip": "series_57",
+  "label": "seri1",
+  "detik": 43.6,
+  "n_pk": 62,
+  "ipi": 0.4,
+  "cv": 2.3437216758518242,
+  "ketukan": 62,
+  "siklus": 15.5
+ },
+ {
+  "clip": "series_58",
+  "label": "seri2",
+  "detik": 24.5,
+  "n_pk": 25,
+  "ipi": 0.38333333333333336,
+  "cv": 1.7072562190607274,
+  "ketukan": 25,
+  "siklus": 6.25
+ },
+ {
+  "clip": "series_59",
+  "label": "seri3",
+  "detik": 27.1,
+  "n_pk": 47,
+  "ipi": 0.4,
+  "cv": 1.106112898189544,
+  "ketukan": 47,
+  "siklus": 11.75
+ },
+ {
+  "clip": "series_60",
+  "label": "seri4",
+  "detik": 23.9333,
+  "n_pk": 28,
+  "ipi": 0.4,
+  "cv": 0.9654032864886966,
+  "ketukan": 28,
+  "siklus": 7.0
+ },
+ {
+  "clip": "series_61",
+  "label": "seri1",
+  "detik": 43.5333,
+  "n_pk": 73,
+  "ipi": 0.36666666666666664,
+  "cv": 1.3923688039216005,
+  "ketukan": 73,
+  "siklus": 18.25
+ },
+ {
+  "clip": "series_62",
+  "label": "seri2",
+  "detik": 24.2667,
+  "n_pk": 33,
+  "ipi": 0.4,
+  "cv": 0.8304474770584699,
+  "ketukan": 33,
+  "siklus": 8.25
+ },
+ {
+  "clip": "series_63",
+  "label": "seri3",
+  "detik": 29.3333,
+  "n_pk": 20,
+  "ipi": 0.43333333333333335,
+  "cv": 0.48036740079334656,
+  "ketukan": 20,
+  "siklus": 5.0
+ },
+ {
+  "clip": "series_64",
+  "label": "seri4",
+  "detik": 20.0,
+  "n_pk": 25,
+  "ipi": 0.36666666666666664,
+  "cv": 0.8584038725728802,
+  "ketukan": 25,
+  "siklus": 6.25
+ },
+ {
+  "clip": "series_65",
+  "label": "seri1",
+  "detik": 49.7667,
+  "n_pk": 44,
+  "ipi": 0.43333333333333335,
+  "cv": 4.125599841344565,
+  "ketukan": 44,
+  "siklus": 11.0
+ },
+ {
+  "clip": "series_66",
+  "label": "seri2",
+  "detik": 30.7667,
+  "n_pk": 40,
+  "ipi": 0.4,
+  "cv": 0.7173252278459197,
+  "ketukan": 40,
+  "siklus": 10.0
+ },
+ {
+  "clip": "series_67",
+  "label": "seri3",
+  "detik": 38.1333,
+  "n_pk": 36,
+  "ipi": 0.43333333333333335,
+  "cv": 2.9980825494895766,
+  "ketukan": 36,
+  "siklus": 9.0
+ },
+ {
+  "clip": "series_68",
+  "label": "seri4",
+  "detik": 38.4667,
+  "n_pk": 64,
+  "ipi": 0.4,
+  "cv": 1.3847330113504224,
+  "ketukan": 64,
+  "siklus": 16.0
+ }
+]

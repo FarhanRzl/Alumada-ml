@@ -1,0 +1,9 @@
+clip,flag,n,per_frame,clean_per_frame,rasio
+series_01,anomali,53,0.0,0.061,0.0
+series_01,vis_rendah,315,0.451,0.053,8.5
+series_02,anomali,37,0.0,0.057,0.0
+series_02,vis_rendah,394,0.612,0.057,10.7
+series_03,anomali,59,0.085,0.061,1.4
+series_03,vis_rendah,321,0.231,0.053,4.4
+series_04,anomali,94,0.053,0.058,0.9
+series_04,vis_rendah,444,0.115,0.059,1.9

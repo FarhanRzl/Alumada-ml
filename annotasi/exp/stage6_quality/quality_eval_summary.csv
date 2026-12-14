@@ -1,0 +1,8 @@
+varian,bone_p99_z,bone_viol,bone_viol_bersih,viol_flag_per_frame,viol_clean_per_frame,spine_z,nan_frames,sudut_tersedia,iso_L,iso_R
+B0_baseline,3.531,189,60,0.303,0.076,80.416,0,11524,8.802,6.69
+B1_buang_anomali,3.534,163,60,0.244,0.076,81.385,0,11524,9.403,7.27
+B2_buang_anomali_vis,3.511,100,60,0.093,0.076,93.123,0,11524,8.826,7.044
+B3_buang_union,3.593,82,60,0.054,0.076,96.959,0,11524,10.893,8.392
+B4_tandai_vis,3.531,189,60,0.303,0.076,80.416,0,11368,8.802,6.69
+P1_plasebo_posisi,3.471,181,55,0.297,0.069,74.094,0,11524,9.07,7.297
+P2_plasebo_shuffle,7.242,1869,1183,1.606,1.536,121.205,0,11524,8.272,8.393

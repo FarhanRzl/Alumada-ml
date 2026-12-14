@@ -1,0 +1,26 @@
+VALIDATION REPORT - Video Preprocessing & Series Segmentation
+==================================================================
+video sumber       : Drill tongkat dataset.mp4
+path               : /kaggle/input/datasets/faruqfarhan/video-dataset-drill-tongkat/Drill tongkat dataset.mp4
+durasi acuan       : 144.133s (stream video)
+ffmpeg             : /usr/bin/ffmpeg
+modul arn          : tidak (implementasi mandiri)
+cut mode           : reencode   audio: dipertahankan
+
+SEGMEN
+ seri     start       end   target    hasil    drift   frame qa
+    1    14.200    43.500   29.300   29.300   +0.000     879 OK
+    2    46.000    70.800   24.800   24.800   +0.000     744 OK
+    3    74.800   104.200   29.400   29.400   -0.000     882 OK
+    4   106.700   144.100   37.400   37.400   +0.000    1122 OK
+
+drift maksimum     : 0.0000s (batas 0.15s)
+akurasi seek (rata-rata |error|): reencode 0.0000s vs stream-copy 2.4667s
+clip lolos QA      : 4/4
+
+KANDIDAT JEDA (FR-10, untuk penyesuaian batas manual)
+  jumlah jeda      : 0
+  transisi visual  : 0
+  aktivitas rata2  : 0.0217
+
+CATATAN: setiap clip wajib ditinjau visual sebelum dipakai untuk VideoMAE.

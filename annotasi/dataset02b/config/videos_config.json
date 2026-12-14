@@ -1,0 +1,208 @@
+{
+  "catatan": [
+    "Setiap berkas = SATU seri (satu gerakan) -> satu segmen penuh.",
+    "expect_seconds dari ffprobe berkas itu = gerbang anti-tertukar.",
+    "Urutan entri = urutan nomor seri global yang dibuat 01b.",
+    "path/url Kaggle perlu disesuaikan setelah diunggah."
+  ],
+  "classes": [
+    "seri1",
+    "seri2",
+    "seri3",
+    "seri4"
+  ],
+  "videos": [
+    {
+      "name": "sesi_01_Drill_tongkat_seri_1",
+      "path": "annotasi/dataset02b/video/Drill tongkat 10/Drill tongkat seri 1.mp4",
+      "path_glob": null,
+      "expect_seconds": 28.732,
+      "durasi_terukur": 28.732,
+      "durasi_stream": 28.732,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 28.732,
+          "label": "seri1"
+        }
+      ]
+    },
+    {
+      "name": "sesi_02_Drill_tongkat_seri_2",
+      "path": "annotasi/dataset02b/video/Drill tongkat 10/Drill tongkat seri 2.mp4",
+      "path_glob": null,
+      "expect_seconds": 25.666,
+      "durasi_terukur": 25.666,
+      "durasi_stream": 25.666,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 25.666,
+          "label": "seri2"
+        }
+      ]
+    },
+    {
+      "name": "sesi_03_Drill_tongkat_seri_3",
+      "path": "annotasi/dataset02b/video/Drill tongkat 10/Drill tongkat seri 3.mp4",
+      "path_glob": null,
+      "expect_seconds": 27.151,
+      "durasi_terukur": 27.151,
+      "durasi_stream": 27.134,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 27.134,
+          "label": "seri3"
+        }
+      ]
+    },
+    {
+      "name": "sesi_04_Drill_tongkat_seri_4",
+      "path": "annotasi/dataset02b/video/Drill tongkat 10/Drill tongkat seri 4.mp4",
+      "path_glob": null,
+      "expect_seconds": 22.737,
+      "durasi_terukur": 22.737,
+      "durasi_stream": 22.737,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.737,
+          "label": "seri4"
+        }
+      ]
+    },
+    {
+      "name": "sesi_05_Drill_tongkat_seri_1",
+      "path": "annotasi/dataset02b/video/Drill tongkat 6/Drill tongkat seri 1.mp4",
+      "path_glob": null,
+      "expect_seconds": 40.632,
+      "durasi_terukur": 40.632,
+      "durasi_stream": 40.624,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 40.624,
+          "label": "seri1"
+        }
+      ]
+    },
+    {
+      "name": "sesi_06_Drill_tongkat_seri_2",
+      "path": "annotasi/dataset02b/video/Drill tongkat 6/Drill tongkat seri 2.mp4",
+      "path_glob": null,
+      "expect_seconds": 23.559,
+      "durasi_terukur": 23.559,
+      "durasi_stream": 23.559,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 23.559,
+          "label": "seri2"
+        }
+      ]
+    },
+    {
+      "name": "sesi_07_Drill_tongkat_seri_3",
+      "path": "annotasi/dataset02b/video/Drill tongkat 6/Drill tongkat seri 3.mp4",
+      "path_glob": null,
+      "expect_seconds": 24.896,
+      "durasi_terukur": 24.896,
+      "durasi_stream": 24.892,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 24.892,
+          "label": "seri3"
+        }
+      ]
+    },
+    {
+      "name": "sesi_08_Drill_tongkat_seri_4",
+      "path": "annotasi/dataset02b/video/Drill tongkat 6/Drill tongkat seri 4.mp4",
+      "path_glob": null,
+      "expect_seconds": 26.015,
+      "durasi_terukur": 26.015,
+      "durasi_stream": 26.014,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 26.014,
+          "label": "seri4"
+        }
+      ]
+    },
+    {
+      "name": "sesi_09_Drill_tongkat_seri_1",
+      "path": "annotasi/dataset02b/video/Drill tongkat 9/Drill tongkat seri 1.mp4",
+      "path_glob": null,
+      "expect_seconds": 35.397,
+      "durasi_terukur": 35.397,
+      "durasi_stream": 35.393,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 35.393,
+          "label": "seri1"
+        }
+      ]
+    },
+    {
+      "name": "sesi_10_Drill_tongkat_seri_2",
+      "path": "annotasi/dataset02b/video/Drill tongkat 9/Drill tongkat seri 2.mp4",
+      "path_glob": null,
+      "expect_seconds": 20.651,
+      "durasi_terukur": 20.651,
+      "durasi_stream": 20.64,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 20.64,
+          "label": "seri2"
+        }
+      ]
+    },
+    {
+      "name": "sesi_11_Drill_tongkat_seri_3",
+      "path": "annotasi/dataset02b/video/Drill tongkat 9/Drill tongkat seri 3.mp4",
+      "path_glob": null,
+      "expect_seconds": 32.76,
+      "durasi_terukur": 32.76,
+      "durasi_stream": 32.76,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 32.76,
+          "label": "seri3"
+        }
+      ]
+    },
+    {
+      "name": "sesi_12_Drill_tongkat_seri_4",
+      "path": "annotasi/dataset02b/video/Drill tongkat 9/Drill tongkat seri 4.mp4",
+      "path_glob": null,
+      "expect_seconds": 21.361,
+      "durasi_terukur": 21.361,
+      "durasi_stream": 21.344,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.344,
+          "label": "seri4"
+        }
+      ]
+    }
+  ]
+}

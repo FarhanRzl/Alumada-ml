@@ -1,0 +1,106 @@
+{
+  "config": {
+    "backend": "MediaPipe Tasks PoseLandmarker",
+    "model_variant": "full",
+    "running_mode": "VIDEO",
+    "max_side": 720,
+    "stride": 1,
+    "max_frames": null,
+    "camera": "static",
+    "roi_enabled": false,
+    "min_detection_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "smooth_landmarks": true
+  },
+  "klip": {
+    "series_01": {
+      "path": "annotasi/dataset01/clips/series_01.mp4",
+      "sha256_before": "01401013f63f4d622d82d2e6df5d5927fa85101500f27cd8ee05f93effb5b17f",
+      "size": 9538483,
+      "n_frame": 879,
+      "frame_min": 0,
+      "frame_max": 878,
+      "frame_rapat": true,
+      "pose_rate": 1.0,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "detik_proses": 25.0,
+      "fps_proses": 35.2,
+      "csv": "annotasi/exp/stage7_final/pose_series_01.csv",
+      "csv_sha256": "98b07364de952e4019c8acc3a32232c9b4839bc0dbe9a934a74ba3a4e8b53700"
+    },
+    "series_02": {
+      "path": "annotasi/dataset01/clips/series_02.mp4",
+      "sha256_before": "8a5fed0000baadec715608714f7f5f51fdc909251f349008c9490d36c017d108",
+      "size": 8486721,
+      "n_frame": 744,
+      "frame_min": 0,
+      "frame_max": 743,
+      "frame_rapat": true,
+      "pose_rate": 1.0,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "detik_proses": 20.5,
+      "fps_proses": 36.3,
+      "csv": "annotasi/exp/stage7_final/pose_series_02.csv",
+      "csv_sha256": "b0e91644612bf15c0b255963af01a260bb0300796d84857125d7583dae20cb9a"
+    },
+    "series_03": {
+      "path": "annotasi/dataset01/clips/series_03.mp4",
+      "sha256_before": "69051a7d4f89fc782bb1de165ffdb60cf95a0439f57d618cdfbf6aeefe35d212",
+      "size": 9661202,
+      "n_frame": 882,
+      "frame_min": 0,
+      "frame_max": 881,
+      "frame_rapat": true,
+      "pose_rate": 1.0,
+      "camera_mode": "static",
+      "static_shift_px": 0.0,
+      "warnings": [],
+      "detik_proses": 25.9,
+      "fps_proses": 34.0,
+      "csv": "annotasi/exp/stage7_final/pose_series_03.csv",
+      "csv_sha256": "4dd03bc24fb8ac7f96ca6cd39e24724c40124a6b4ea385485299575fefeebff4"
+    },
+    "series_04": {
+      "path": "annotasi/dataset01/clips/series_04.mp4",
+      "sha256_before": "e9f167afaa840099900bb2a03a28319658b1257a9db861196721c26b4e599144",
+      "size": 11985243,
+      "n_frame": 1122,
+      "frame_min": 0,
+      "frame_max": 1121,
+      "frame_rapat": true,
+      "pose_rate": 1.0,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "detik_proses": 33.4,
+      "fps_proses": 33.6,
+      "csv": "annotasi/exp/stage7_final/pose_series_04.csv",
+      "csv_sha256": "040ef082d64cd07fe8b2f310a1368b02d5220dacbd534ba3ec947e5c4d587cf9"
+    }
+  },
+  "lib": {
+    "python": "3.13.15",
+    "platform": "Linux-7.2.3-arch1-3-x86_64-with-glibc2.42",
+    "mediapipe": "0.10.35",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "cv2": "5.0.0",
+    "av": "19.0.2",
+    "posecore": "0.1.0"
+  },
+  "gabungan": {
+    "csv": "annotasi/exp/stage7_final/pose_all_series.csv",
+    "rows": 3627,
+    "sha256": "c62f20cb3491bd26ca0d0f8269633c85de63dbb3d8b7cd200fb7f01179a3de1a"
+  }
+}

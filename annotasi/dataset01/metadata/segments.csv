@@ -1,0 +1,5 @@
+label,filename,source_video,start_time_sec,end_time_sec,duration_sec,actual_duration_sec,drift_sec,frames,fps,resolution,codec_out,audio,bytes,sha256,qa_ok,preview
+series_01,series_01.mp4,Drill tongkat dataset.mp4,14.2,43.5,29.3,29.3,0.0,879,30.0,720x1280,h264,True,9538483,01401013f63f4d622d82d2e6df5d5927fa85101500f27cd8ee05f93effb5b17f,True,
+series_02,series_02.mp4,Drill tongkat dataset.mp4,46.0,70.8,24.8,24.8,0.0,744,30.0,720x1280,h264,True,8486721,8a5fed0000baadec715608714f7f5f51fdc909251f349008c9490d36c017d108,True,
+series_03,series_03.mp4,Drill tongkat dataset.mp4,74.8,104.2,29.4,29.4,-0.0,882,30.0,720x1280,h264,True,9661202,69051a7d4f89fc782bb1de165ffdb60cf95a0439f57d618cdfbf6aeefe35d212,True,
+series_04,series_04.mp4,Drill tongkat dataset.mp4,106.7,144.1,37.4,37.4,0.0,1122,30.0,720x1280,h264,True,11985243,e9f167afaa840099900bb2a03a28319658b1257a9db861196721c26b4e599144,True,

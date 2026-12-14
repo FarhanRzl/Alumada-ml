@@ -1,0 +1,388 @@
+openapi: 3.1.0
+info:
+  title: Alumada Action Recognition API
+  version: 0.1.0
+  description: |
+    Kontrak antara antarmuka web dan model. Selama `ModelInfo.ready` bernilai
+    `false`, seluruh hasil analisis adalah keluaran mock dan wajib ditandai
+    `is_demo: true`.
+
+    Mengganti mock dengan model sungguhan berarti mengganti implementasi
+    `infer.Analyzer`; berkas ini tidak boleh berubah ketika itu terjadi.
+
+servers:
+  - url: /api/v1
+
+paths:
+  /model:
+    get:
+      summary: Keadaan model yang sedang melayani
+      responses:
+        "200":
+          description: info model
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ModelInfo" }
+
+  /samples:
+    get:
+      summary: Daftar klip contoh
+      responses:
+        "200":
+          description: daftar klip
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items: { $ref: "#/components/schemas/SampleItem" }
+
+  /samples/{id}/video:
+    get:
+      summary: Stream video contoh (mendukung Range)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200": { description: isi video }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /samples/{id}/thumb:
+    get:
+      summary: Thumbnail klip contoh (JPEG)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200": { description: gambar JPEG }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /jobs:
+    post:
+      summary: Unggah video dan jalankan analisis
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file, declared_series]
+              properties:
+                file: { type: string, format: binary }
+                mode: { type: string, enum: [body, stick, both], default: body }
+                seq_len: { type: integer, minimum: 8, maximum: 300, default: 48 }
+                stride: { type: integer, minimum: 1, maximum: 300, default: 8 }
+                declared_series:
+                  type: string
+                  enum: [seri1, seri2, seri3, seri4]
+                  description: |
+                    Seri yang direkam pengguna. WAJIB: tanpa field ini server
+                    membalas 400 sebelum menyimpan berkas. Nilainya dibandingkan
+                    dengan label dominan model dan dilaporkan di `declaration`.
+                assessment_mode:
+                  type: string
+                  enum: [classification, technical_quality]
+                  default: classification
+                  description: |
+                    `technical_quality` ditolak 422 selama rubrik masih DRAF
+                    (gerbang G5); skor teknik belum dihitung sama sekali.
+      responses:
+        "200":
+          description: hasil analisis
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/JobResult" }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "422": { $ref: "#/components/responses/NotUsable" }
+        "413": { description: unggahan melebihi 100 MB }
+        "503": { $ref: "#/components/responses/NotReady" }
+
+  /jobs/{id}:
+    get:
+      summary: Ambil ulang hasil analisis
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200":
+          description: hasil analisis
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/JobResult" }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /jobs/{id}/video:
+    get:
+      summary: Stream video hasil unggahan
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        "200": { description: isi video }
+        "404": { $ref: "#/components/responses/NotFound" }
+
+  /evaluation:
+    get:
+      summary: Angka LOOCV dari notebook 06
+      responses:
+        "200":
+          description: laporan evaluasi
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Evaluation" }
+
+components:
+  responses:
+    BadRequest:
+      description: masukan tidak sah
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/ApiError" }
+    NotUsable:
+      description: video terbaca tetapi tidak layak dianalisis
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/ApiError" }
+    NotReady:
+      description: model belum siap
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/ApiError" }
+    NotFound:
+      description: tidak ditemukan
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/ApiError" }
+
+  schemas:
+    ApiError:
+      type: object
+      required: [error, status]
+      properties:
+        error: { type: string, description: pesan untuk manusia }
+        status: { type: integer }
+
+    Quality:
+      type: string
+      enum: [ok, low, unsure]
+      description: |
+        Penilaian keyakinan dengan ambang eksplisit: ok >= 0.70,
+        low 0.40-0.70, unsure < 0.40.
+
+    ModelInfo:
+      type: object
+      required: [name, ready, source, trained_on, loocv_acc, verdict]
+      properties:
+        name: { type: string, examples: [mock_v1] }
+        ready: { type: boolean, description: false berarti hasil bukan dari model }
+        source: { type: string, enum: [mock, pytorch] }
+        trained_on: { type: string, examples: ["12 klip, 2 kelas"] }
+        loocv_acc: { type: number, minimum: 0, maximum: 1 }
+        verdict: { type: string }
+
+    Segment:
+      type: object
+      required:
+        [start, end, label, label_index, confidence, quality, probabilities, window_agreement]
+      properties:
+        start: { type: number, description: detik, inklusif }
+        end: { type: number, description: detik, eksklusif kecuali segmen terakhir }
+        label: { type: string }
+        label_index: { type: integer }
+        confidence: { type: number, minimum: 0, maximum: 1 }
+        quality: { $ref: "#/components/schemas/Quality" }
+        probabilities:
+          type: object
+          additionalProperties: { type: number }
+          description: berjumlah 1.0 untuk setiap segmen
+        window_agreement:
+          type: number
+          minimum: 0
+          maximum: 1
+          description: porsi window LSTM yang sepakat dengan label mayoritas segmen
+
+    Movement:
+      type: object
+      required: [movement_id, start, end, label, edge_margin_f, boundary_status]
+      properties:
+        movement_id: { type: integer, description: "1..N, urut waktu" }
+        start: { type: number, description: detik }
+        end: { type: number, description: detik }
+        label: { type: string, description: "label LSTM (sN_gM) atau persiapan/transisi/penutupan" }
+        observability:
+          type: [number, "null"]
+          minimum: 0
+          maximum: 1
+          description: |
+            Porsi frame segmen yang seluruh landmark-nya ber-visibility >= 0.5.
+            null = tidak boleh dinilai (edge_margin_f < 3); UI wajib menampilkan
+            N/A, bukan 0.
+        edge_margin_f: { type: integer, description: panjang segmen dalam frame }
+        confidence: { type: [number, "null"], minimum: 0, maximum: 1 }
+        boundary_status:
+          type: string
+          enum: [proposed, verified]
+          description: |
+            proposed = batas dari detektor (F1 0,327) — tidak boleh berskor.
+            verified = batas telah diperiksa manusia (kolom asesor bukan ai_draft).
+
+    Segmentation:
+      type: object
+      required: [unit, method, boundary_source, params, movements]
+      properties:
+        unit: { type: string, enum: [gerakan] }
+        method: { type: string, enum: [propose, manual] }
+        boundary_source: { type: string, enum: [proposed, verified] }
+        params: { type: object }
+        movements:
+          type: array
+          items: { $ref: "#/components/schemas/Movement" }
+
+    Dominant:
+      type: object
+      required: [label, label_index, share, confidence]
+      properties:
+        label: { type: string }
+        label_index: { type: integer }
+        share: { type: number, minimum: 0, maximum: 1, description: porsi durasi }
+        confidence: { type: number, minimum: 0, maximum: 1 }
+
+    DeclarationMatch:
+      type: object
+      required: [declared, predicted, share_declared, match, status, threshold]
+      properties:
+        declared:
+          type: string
+          description: seri yang dikirim pengguna di `declared_series`
+        predicted:
+          type: string
+          description: |-
+            seri dominan hasil agregasi durasi label gerakan, BUKAN label
+            gerakan dominan. Model 16 kelas mengeluarkan `s2_g3`; yang
+            sebanding dengan `declared_series` = `seri2` adalah seri agregat,
+            jadi `predicted` selalu bernilai `seriN`. Segmen non-gerakan
+            (`persiapan`, `transisi`, `penutupan`) tidak masuk agregasi.
+        share_declared:
+          type: number
+          minimum: 0
+          maximum: 1
+          description: |-
+            porsi DURASI segmen GERAKAN yang jatuh di seri deklarasi. Durasi,
+            bukan jumlah segmen: panjang segmen berbeda-beda, jadi menghitung
+            segmen akan membobot potongan pendek sama dengan potongan panjang.
+            Segmen non-gerakan tidak dihitung -- kalau dihitung, share turun
+            hanya karena video punya pembukaan.
+        share_predicted:
+          type: number
+          minimum: 0
+          maximum: 1
+          description: porsi DURASI segmen gerakan yang jatuh di `predicted`
+        match:
+          type: boolean
+          description: predicted == declared
+        status:
+          type: string
+          enum: [match, mismatch, ambiguous]
+          description: |-
+            `match`/`mismatch` ditentukan kesamaan seri dominan -- bukan ambang.
+            `ambiguous` hanya untuk deklarasi yang SALAH tetapi share-nya masih
+            >= threshold, artinya bukti belum cukup kuat untuk menyebutnya
+            keliru. Pada video utuh terukur, share seri benar 0.279-1.0 dan
+            share seri salah sampai 0.660, jadi tidak ada ambang yang
+            memisahkan kedua populasi; yang memisahkan adalah seri dominan.
+        threshold:
+          type: number
+          description: |-
+            dibaca dari model_config.json (`share_minimum_deklarasi`), 0.40.
+            Hanya menentukan batas `ambiguous`, tidak menentukan `match`.
+
+    JobResult:
+      type: object
+      required:
+        [job_id, file_name, duration, fps, width, height, mode,
+         dominant, segments, classes, model, is_demo, elapsed_ms]
+      properties:
+        job_id: { type: string }
+        file_name: { type: string }
+        duration: { type: number }
+        fps: { type: number }
+        width: { type: integer }
+        height: { type: integer }
+        mode: { type: string, enum: [body, stick, both] }
+        seq_len:
+          type: integer
+          description: |-
+            Panjang window LSTM dalam FRAME yang benar-benar dipakai sidecar,
+            dibaca dari artefak model (128). Klien TIDAK boleh mengirim nilai
+            sendiri: geometri berbeda menghasilkan label berbeda tanpa error.
+            Diukur: klip berlabel `s1_g1` menjadi `s2_g1` pada 48/8.
+        stride:
+          type: integer
+          description: Langkah window dalam frame (16), juga dari artefak model.
+        n_classes:
+          type: integer
+          description: jumlah kelas artefak (16 untuk model gerakan)
+        dominant: { $ref: "#/components/schemas/Dominant" }
+        declaration:
+          allOf:
+            - { $ref: "#/components/schemas/DeclarationMatch" }
+          description: |
+            Hanya ada bila permintaan membawa `declared_series` (sekarang
+            selalu, karena field itu wajib untuk /jobs).
+        segments:
+          type: array
+          items: { $ref: "#/components/schemas/Segment" }
+        segmentation:
+          allOf:
+            - { $ref: "#/components/schemas/Segmentation" }
+          description: |
+            Hanya ada bila permintaan membawa `segmentation` != off. Blok
+            `movements` dari F4 sidecar (propose/manual); `boundary_source`
+            "proposed" berarti batas tebakan detektor (F1 0,327) dan tidak
+            boleh menghasilkan skor teknik.
+        segmentation_status:
+          type: string
+          enum: ["", segmentation_unverified, segmentation_failed]
+          description: |
+            Status job tambahan (bukan HTTP error). unverified = batas belum
+            diverifikasi manusia; failed = 0 segmen atau >50% segmen < 8 f.
+        classes:
+          type: array
+          items: { type: string }
+        warnings:
+          type: array
+          items: { type: string }
+        model: { $ref: "#/components/schemas/ModelInfo" }
+        is_demo:
+          type: boolean
+          description: true selama hasil berasal dari mock; UI wajib menampilkan tanda
+        elapsed_ms: { type: integer }
+
+    SampleItem:
+      type: object
+      required: [id, title, file_name, duration, true_label, video_url, thumb_url]
+      properties:
+        id: { type: string }
+        title: { type: string }
+        file_name: { type: string }
+        duration: { type: number }
+        true_label: { type: string }
+        note: { type: string }
+        video_url: { type: string }
+        thumb_url: { type: string }
+
+    Evaluation:
+      type: object
+      required: [available, source, reports]
+      properties:
+        available: { type: boolean }
+        source: { type: string }
+        note: { type: string }
+        reports:
+          type: object
+          additionalProperties:
+            type: object
+            additionalProperties: true
+          description: |
+            Isi loocv_report.json apa adanya, ditambah `verdict_long`.
+            Kunci yang diharapkan: n_fold, acc_mean, acc_std, acc_min,
+            acc_max, acc_median, klip_salah, klip_benar, verdict.

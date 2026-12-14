@@ -1,0 +1,151 @@
+{
+  "catatan": [
+    "Setiap berkas = SATU seri (satu gerakan) -> satu segmen penuh.",
+    "expect_seconds dari ffprobe berkas itu = gerbang anti-tertukar.",
+    "Urutan entri = urutan nomor seri global yang dibuat 01b.",
+    "path/url Kaggle perlu disesuaikan setelah diunggah."
+  ],
+  "classes": [
+    "penangkis",
+    "pemukul",
+    "borgol",
+    "lalulintas"
+  ],
+  "videos": [
+    {
+      "name": "sesi_01_WhatsApp_Video_2026_11_24_at_13_01_38_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 44.033,
+      "durasi_terukur": 44.033,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 44.033,
+          "label": "lalulintas"
+        }
+      ]
+    },
+    {
+      "name": "sesi_02_WhatsApp_Video_2026_11_24_at_13_01_38_2",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 65.133,
+      "durasi_terukur": 65.133,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 65.133,
+          "label": "lalulintas"
+        }
+      ]
+    },
+    {
+      "name": "sesi_03_WhatsApp_Video_2026_11_24_at_13_01_38",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38.mp4",
+      "path_glob": null,
+      "expect_seconds": 20.8,
+      "durasi_terukur": 20.8,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 20.8,
+          "label": "borgol"
+        }
+      ]
+    },
+    {
+      "name": "sesi_04_WhatsApp_Video_2026_11_24_at_13_01_39_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 30.467,
+      "durasi_terukur": 30.467,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 30.467,
+          "label": "borgol"
+        }
+      ]
+    },
+    {
+      "name": "sesi_05_WhatsApp_Video_2026_11_24_at_13_01_39_2",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 38.533,
+      "durasi_terukur": 38.533,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 38.533,
+          "label": "borgol"
+        }
+      ]
+    },
+    {
+      "name": "sesi_06_WhatsApp_Video_2026_11_24_at_13_01_39",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39.mp4",
+      "path_glob": null,
+      "expect_seconds": 28.3,
+      "durasi_terukur": 28.3,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 28.3,
+          "label": "penangkis"
+        }
+      ]
+    },
+    {
+      "name": "sesi_07_WhatsApp_Video_2026_11_24_at_13_01_40_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.40 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 21.167,
+      "durasi_terukur": 21.167,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.167,
+          "label": "pemukul"
+        }
+      ]
+    },
+    {
+      "name": "sesi_08_WhatsApp_Video_2026_11_24_at_13_01_40",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.40.mp4",
+      "path_glob": null,
+      "expect_seconds": 16.233,
+      "durasi_terukur": 16.233,
+      "rot_display": -90,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 16.233,
+          "label": "penangkis"
+        }
+      ]
+    },
+    {
+      "name": "sesi_09_WhatsApp_Video_2026_11_24_at_13_01_41",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.41.mp4",
+      "path_glob": null,
+      "expect_seconds": 121.951,
+      "durasi_terukur": 121.951,
+      "rot_display": 0,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 121.951,
+          "label": "pemukul"
+        }
+      ]
+    }
+  ]
+}

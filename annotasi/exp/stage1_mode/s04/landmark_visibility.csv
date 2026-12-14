@@ -1,0 +1,17 @@
+konfigurasi,landmark,vis_ge_0.5,jitter_px
+full_image,left_elbow,0.8287,4.569
+full_image,right_elbow,0.8881,3.577
+full_image,left_wrist,0.9371,3.98
+full_image,right_wrist,0.9196,3.629
+full_image,left_shoulder,1.0,2.475
+full_image,right_shoulder,1.0,2.12
+full_image,left_hip,1.0,2.224
+full_image,right_hip,1.0,2.213
+full_video,left_elbow,0.8467,0.808
+full_video,right_elbow,0.9367,0.816
+full_video,left_wrist,1.0,0.795
+full_video,right_wrist,0.97,0.829
+full_video,left_shoulder,1.0,0.529
+full_video,right_shoulder,1.0,0.475
+full_video,left_hip,1.0,0.556
+full_video,right_hip,1.0,0.5

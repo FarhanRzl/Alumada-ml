@@ -1,0 +1,514 @@
+{
+  "ambang": {
+    "vis_min": 0.5
+  },
+  "sumber_bukti": [
+    "kandidat & run: spike_analysis.csv Stage 3 (dev > max(6*sigma_MAD, 2 px))",
+    "bukti piksel: candidate_pixel_validation.csv (kolom di_dalam_siluet)",
+    "spike_terisolasi: kelas off-body 15.2% vs baseline <=1.1% (Stage 3)"
+  ],
+  "n_rows": 21762,
+  "label_counts": {
+    "tidak_terdeteksi": 0,
+    "anomali": 317,
+    "vis_rendah": 3001,
+    "kandidat_lemah": 1135,
+    "ok": 17309
+  },
+  "label_pct": {
+    "tidak_terdeteksi": 0.0,
+    "anomali": 1.457,
+    "vis_rendah": 13.79,
+    "kandidat_lemah": 5.216,
+    "ok": 79.538
+  },
+  "n_run_total": 548,
+  "n_run_keras": 48,
+  "run_keras": [
+    {
+      "klip": "series_01",
+      "landmark": "left_elbow",
+      "run_id": 11,
+      "run_len": 4,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 508,
+      "frame_akhir": 512
+    },
+    {
+      "klip": "series_01",
+      "landmark": "left_elbow",
+      "run_id": 15,
+      "run_len": 3,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 628,
+      "frame_akhir": 632
+    },
+    {
+      "klip": "series_01",
+      "landmark": "left_wrist",
+      "run_id": 56,
+      "run_len": 3,
+      "n_offbody": 3,
+      "n_terisolasi": 0,
+      "frame_awal": 513,
+      "frame_akhir": 515
+    },
+    {
+      "klip": "series_01",
+      "landmark": "left_wrist",
+      "run_id": 58,
+      "run_len": 2,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 581,
+      "frame_akhir": 582
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 68,
+      "run_len": 1,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 301,
+      "frame_akhir": 301
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 74,
+      "run_len": 11,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 501,
+      "frame_akhir": 512
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 75,
+      "run_len": 15,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 566,
+      "frame_akhir": 584
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 85,
+      "run_len": 2,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 790,
+      "frame_akhir": 791
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 86,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 800,
+      "frame_akhir": 805
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 117,
+      "run_len": 16,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 497,
+      "frame_akhir": 515
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 119,
+      "run_len": 9,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 563,
+      "frame_akhir": 573
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 120,
+      "run_len": 7,
+      "n_offbody": 3,
+      "n_terisolasi": 0,
+      "frame_awal": 579,
+      "frame_akhir": 585
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 130,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 779,
+      "frame_akhir": 784
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 131,
+      "run_len": 2,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 790,
+      "frame_akhir": 791
+    },
+    {
+      "klip": "series_01",
+      "landmark": "right_wrist",
+      "run_id": 132,
+      "run_len": 5,
+      "n_offbody": 5,
+      "n_terisolasi": 0,
+      "frame_awal": 797,
+      "frame_akhir": 801
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 3,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 230,
+      "frame_akhir": 235
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 16,
+      "run_len": 1,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 452,
+      "frame_akhir": 452
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 18,
+      "run_len": 3,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 507,
+      "frame_akhir": 510
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 19,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 553,
+      "frame_akhir": 556
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 20,
+      "run_len": 1,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 570,
+      "frame_akhir": 570
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 47,
+      "run_len": 6,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 273,
+      "frame_akhir": 282
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 53,
+      "run_len": 4,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 434,
+      "frame_akhir": 438
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 54,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 449,
+      "frame_akhir": 455
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 56,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 550,
+      "frame_akhir": 556
+    },
+    {
+      "klip": "series_02",
+      "landmark": "right_elbow",
+      "run_id": 64,
+      "run_len": 6,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 286,
+      "frame_akhir": 293
+    },
+    {
+      "klip": "series_02",
+      "landmark": "right_wrist",
+      "run_id": 104,
+      "run_len": 6,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 547,
+      "frame_akhir": 556
+    },
+    {
+      "klip": "series_03",
+      "landmark": "left_elbow",
+      "run_id": 6,
+      "run_len": 35,
+      "n_offbody": 12,
+      "n_terisolasi": 17,
+      "frame_awal": 225,
+      "frame_akhir": 266
+    },
+    {
+      "klip": "series_03",
+      "landmark": "left_elbow",
+      "run_id": 15,
+      "run_len": 2,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 555,
+      "frame_akhir": 556
+    },
+    {
+      "klip": "series_03",
+      "landmark": "left_elbow",
+      "run_id": 19,
+      "run_len": 6,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 611,
+      "frame_akhir": 616
+    },
+    {
+      "klip": "series_03",
+      "landmark": "left_wrist",
+      "run_id": 65,
+      "run_len": 7,
+      "n_offbody": 4,
+      "n_terisolasi": 0,
+      "frame_awal": 585,
+      "frame_akhir": 593
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_elbow",
+      "run_id": 87,
+      "run_len": 2,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 483,
+      "frame_akhir": 485
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_elbow",
+      "run_id": 88,
+      "run_len": 2,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 555,
+      "frame_akhir": 556
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_elbow",
+      "run_id": 90,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 615,
+      "frame_akhir": 619
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_elbow",
+      "run_id": 91,
+      "run_len": 1,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 647,
+      "frame_akhir": 647
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_elbow",
+      "run_id": 92,
+      "run_len": 1,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 656,
+      "frame_akhir": 656
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_wrist",
+      "run_id": 134,
+      "run_len": 2,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 450,
+      "frame_akhir": 452
+    },
+    {
+      "klip": "series_03",
+      "landmark": "right_wrist",
+      "run_id": 141,
+      "run_len": 4,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 615,
+      "frame_akhir": 618
+    },
+    {
+      "klip": "series_04",
+      "landmark": "left_elbow",
+      "run_id": 12,
+      "run_len": 4,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 470,
+      "frame_akhir": 477
+    },
+    {
+      "klip": "series_04",
+      "landmark": "left_elbow",
+      "run_id": 16,
+      "run_len": 3,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 526,
+      "frame_akhir": 530
+    },
+    {
+      "klip": "series_04",
+      "landmark": "left_wrist",
+      "run_id": 57,
+      "run_len": 26,
+      "n_offbody": 3,
+      "n_terisolasi": 0,
+      "frame_awal": 327,
+      "frame_akhir": 359
+    },
+    {
+      "klip": "series_04",
+      "landmark": "left_wrist",
+      "run_id": 67,
+      "run_len": 9,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 491,
+      "frame_akhir": 501
+    },
+    {
+      "klip": "series_04",
+      "landmark": "left_wrist",
+      "run_id": 69,
+      "run_len": 11,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 519,
+      "frame_akhir": 532
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_elbow",
+      "run_id": 87,
+      "run_len": 8,
+      "n_offbody": 5,
+      "n_terisolasi": 0,
+      "frame_awal": 349,
+      "frame_akhir": 356
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_elbow",
+      "run_id": 89,
+      "run_len": 17,
+      "n_offbody": 6,
+      "n_terisolasi": 0,
+      "frame_awal": 400,
+      "frame_akhir": 426
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_elbow",
+      "run_id": 97,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 632,
+      "frame_akhir": 639
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_wrist",
+      "run_id": 131,
+      "run_len": 4,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 220,
+      "frame_akhir": 223
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_wrist",
+      "run_id": 138,
+      "run_len": 9,
+      "n_offbody": 5,
+      "n_terisolasi": 0,
+      "frame_awal": 385,
+      "frame_akhir": 393
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_wrist",
+      "run_id": 139,
+      "run_len": 22,
+      "n_offbody": 3,
+      "n_terisolasi": 0,
+      "frame_awal": 397,
+      "frame_akhir": 429
+    }
+  ],
+  "catatan": [
+    "koordinat raw TIDAK diubah — hanya flag",
+    "unit cacat = run (klaster); bukti keras dipropagasi ke seluruh run",
+    "run_id dihitung per klip x landmark (tidak unik lintas klip)"
+  ]
+}

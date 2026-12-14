@@ -1,0 +1,236 @@
+{
+  "series": "seri3",
+  "nama_manusiawi": "Seri 3 — rangkaian tangkisan pegangan dua tangan",
+  "versi": 1,
+  "status_pengesahan": "draf",
+  "disahkan_oleh": null,
+  "tanggal_pengesahan": null,
+  "keterangan": "SELURUH angka toleransi adalah USULAN TEKNIS, bukan standar Polri. Bila SOP menetapkan sisi pegangan (kiri/kanan di depan) berbeda dari asumsi di sini, toleransi harus diukur ulang.",
+  "gerakan": {
+    "jumlah": 4,
+    "definisi": "Empat tangkisan dengan tongkat dipegang dua tangan. Nama resmi menunggu SOP divalidasi instruktur.",
+    "durasi_usulan_detik": {
+      "min": 1.0,
+      "max": 3.0
+    }
+  },
+  "movements": [
+    {
+      "movement_id": 1,
+      "nama": "tangkisan_dua_tangan_1",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "jarak_kedua_tangan",
+          "nama": "Jarak kedua pergelangan tangan / torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.35,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "||wrist_L - wrist_R|| / torso, median frame segmen. Pegangan dua tangan menghasilkan nilai kecil dan stabil.",
+          "risiko_observasi": "Tangan yang berdekatan sering bertumpuk; MediaPipe dapat menukar identitas kiri/kanan. Jarak tetap terukur walau label sisi tertukar, tetapi sudut sendi tidak."
+        },
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "stabilitas_jarak_tangan",
+          "nama": "Simpangan baku jarak kedua tangan",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 0.05,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Std jarak kedua pergelangan atas frame segmen / torso. Pegangan lepas terlihat sebagai lonjakan."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 1.0,
+        "max": 3.0
+      }
+    },
+    {
+      "movement_id": 2,
+      "nama": "tangkisan_dua_tangan_2",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "jarak_kedua_tangan",
+          "nama": "Jarak kedua pergelangan tangan / torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "sudut_siku_dua_lengan",
+          "nama": "Sudut siku kedua lengan",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 20.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Median sudut bahu-siku-pergelangan kedua lengan digabung; dilaporkan per lengan di temuan."
+        },
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 1.0,
+        "max": 3.0
+      }
+    },
+    {
+      "movement_id": 3,
+      "nama": "tangkisan_dua_tangan_3",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "kedalaman_kuda_kuda",
+          "nama": "Jarak horizontal pergelangan kaki / torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "sudut_lutut_depan",
+          "nama": "Sudut lutut kaki depan",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 20.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 1.0,
+        "max": 3.0
+      }
+    },
+    {
+      "movement_id": 4,
+      "nama": "tangkisan_dua_tangan_4",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "jarak_kedua_tangan",
+          "nama": "Jarak kedua pergelangan tangan / torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kelancaran_segmen",
+          "nama": "Kekasaran lintasan tangan (jerk ternormalisasi)",
+          "satuan": "rasio",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 2.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kembali_ke_posisi_awal",
+          "nama": "Kembali ke sikap awal",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 0.3,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 1.0,
+        "max": 3.0
+      }
+    }
+  ],
+  "ambang": {
+    "coverage_minimum": 0.75,
+    "share_minimum_deklarasi": 0.5,
+    "confidence_segmen_minimum": 0.4
+  }
+}

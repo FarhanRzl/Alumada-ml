@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posecore"
+version = "0.1.0"
+description = "Ekstraksi pose MediaPipe menjadi CSV — tanpa objek, tanpa fitur, tanpa model"
+requires-python = ">=3.10"
+# Sengaja minimal: ekstraksi pose tidak butuh ML framework apa pun.
+# numpy & pandas untuk tabulasi CSV; av untuk dekode video; mediapipe untuk pose.
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "av>=12.0",
+    "mediapipe>=0.10.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+posecore-ekstrak = "posecore.cli:main"
+
+[tool.setuptools]
+packages = ["posecore", "posecore._video"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,106 @@
+{
+ "16_gerakan_lo_sesi": {
+  "kelas": 16,
+  "n": 368,
+  "acc": 0.44,
+  "peluang": 0.062,
+  "lift": 7.04,
+  "null_p95": 0.073
+ },
+ "4_indeks_lo_sesi": {
+  "kelas": 4,
+  "n": 368,
+  "acc": 0.573,
+  "peluang": 0.25,
+  "lift": 2.29,
+  "null_p95": 0.275
+ },
+ "4_seri_lo_sesi": {
+  "kelas": 4,
+  "n": 368,
+  "acc": 0.549,
+  "peluang": 0.25,
+  "lift": 2.2,
+  "null_p95": 0.29
+ },
+ "16_gerakan_lo_clip": {
+  "kelas": 16,
+  "n": 368,
+  "acc": 0.432,
+  "peluang": 0.062,
+  "lift": 6.91,
+  "null_p95": 0.076
+ },
+ "12_gerakan_lo_sesi": {
+  "kelas": 12,
+  "n": 276,
+  "acc": 0.442,
+  "peluang": 0.083,
+  "lift": 5.3,
+  "null_p95": 0.117
+ },
+ "baseline_indeks_16": {
+  "kelas": 16,
+  "n": 368,
+  "acc": 0.25,
+  "peluang": 0.062,
+  "lift": 4.0,
+  "null_p95": 0.081
+ },
+ "baseline_indeks_12": {
+  "kelas": 12,
+  "n": 276,
+  "acc": 0.25,
+  "peluang": 0.083,
+  "lift": 3.0,
+  "null_p95": 0.101
+ },
+ "baseline_indeks_seri": {
+  "kelas": 4,
+  "n": 368,
+  "acc": 0.25,
+  "peluang": 0.25,
+  "lift": 1.0,
+  "null_p95": 0.312
+ },
+ "16_drift_lo_sesi": {
+  "kelas": 16,
+  "n": 368,
+  "acc": 0.288,
+  "peluang": 0.062,
+  "lift": 4.61,
+  "null_p95": 0.076
+ },
+ "12_drift_lo_sesi": {
+  "kelas": 12,
+  "n": 276,
+  "acc": 0.322,
+  "peluang": 0.083,
+  "lift": 3.87,
+  "null_p95": 0.101
+ },
+ "seri_drift_lo_sesi": {
+  "kelas": 4,
+  "n": 368,
+  "acc": 0.457,
+  "peluang": 0.25,
+  "lift": 1.83,
+  "null_p95": 0.285
+ },
+ "baseline_indeks_16_drift": {
+  "kelas": 16,
+  "n": 368,
+  "acc": 0.25,
+  "peluang": 0.062,
+  "lift": 4.0,
+  "null_p95": 0.081
+ },
+ "baseline_indeks_12_drift": {
+  "kelas": 12,
+  "n": 276,
+  "acc": 0.25,
+  "peluang": 0.083,
+  "lift": 3.0,
+  "null_p95": 0.101
+ }
+}

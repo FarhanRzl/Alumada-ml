@@ -1,0 +1,6 @@
+filter,jitter_ratio,peak_shift_frames,shape_corr,peak_amp_ratio,event_retention
+oneeuro_mincut1.0_beta0.007,0.221,0.0,0.803,0.542,0.166
+oneeuro_mincut1.5_beta0.010,0.283,0.0,0.853,0.612,0.265
+raw,1.0,,,1.0,1.0
+savgol_w11_o3,0.37,0.0,0.705,0.5,0.058
+savgol_w7_o3,0.474,1.0,0.775,0.632,0.202

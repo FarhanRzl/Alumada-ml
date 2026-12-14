@@ -1,0 +1,79 @@
+{
+  "sumber": [
+    "/home/farharzl/Alumada/Machine Learning Project/annotasi/pose_final/pose_all.csv"
+  ],
+  "n_klip": 4,
+  "n_frame": 3627,
+  "n_frame_terdeteksi": 3434,
+  "detection_rate": 0.9468,
+  "ambang_visibility": 0.5,
+  "missing_cells_pada_frame_terdeteksi": 0.0,
+  "struktur": {
+    "timestamp_monoton_per_klip": true,
+    "frame_monoton_per_klip": true,
+    "n_langkah_t_tidak_naik": 0,
+    "resolusi": [
+      [
+        720,
+        1280
+      ]
+    ],
+    "backend": [
+      "POSE"
+    ],
+    "roi_crop": [
+      0
+    ]
+  },
+  "catatan": [
+    "detection_rate TIDAK sama dengan akurasi posisi landmark",
+    "klaim akurasi posisi memerlukan anotasi landmark manual pada sampel frame",
+    "koordinat piksel frame asli; frame tanpa pose = NaN semua kolom"
+  ],
+  "per_klip": [
+    {
+      "clip": "series_01",
+      "n_frame": 879,
+      "n_terdeteksi": 819,
+      "detection_rate": 0.9317,
+      "vis_wrist_rata2": 0.6456,
+      "vis_elbow_rata2": 0.7907,
+      "t_min": 0.0,
+      "t_max": 29.267,
+      "monoton": true
+    },
+    {
+      "clip": "series_02",
+      "n_frame": 744,
+      "n_terdeteksi": 742,
+      "detection_rate": 0.9973,
+      "vis_wrist_rata2": 0.6142,
+      "vis_elbow_rata2": 0.7453,
+      "t_min": 0.0,
+      "t_max": 24.767,
+      "monoton": true
+    },
+    {
+      "clip": "series_03",
+      "n_frame": 882,
+      "n_terdeteksi": 805,
+      "detection_rate": 0.9127,
+      "vis_wrist_rata2": 0.6298,
+      "vis_elbow_rata2": 0.805,
+      "t_min": 0.0,
+      "t_max": 29.367,
+      "monoton": true
+    },
+    {
+      "clip": "series_04",
+      "n_frame": 1122,
+      "n_terdeteksi": 1068,
+      "detection_rate": 0.9519,
+      "vis_wrist_rata2": 0.6627,
+      "vis_elbow_rata2": 0.7522,
+      "t_min": 0.0,
+      "t_max": 37.367,
+      "monoton": true
+    }
+  ]
+}

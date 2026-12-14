@@ -1,0 +1,5 @@
+clip,T,n_flag,viol_flag_per_frame,viol_clean_per_frame,B2_flag_per_frame,B2_clean_per_frame
+series_01,879,316,0.449,0.053,0.623,0.053
+series_02,744,394,0.612,0.057,0.731,0.057
+series_03,882,357,0.207,0.057,0.482,0.057
+series_04,1122,457,0.129,0.06,0.35,0.06

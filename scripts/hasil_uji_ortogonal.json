@@ -1,0 +1,98 @@
+{
+  "n_klip": 68,
+  "n_ruangan": 14,
+  "n_kelas": 4,
+  "komposisi_per_ruangan": {
+    "R01": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R02": {
+      "seri1": 4,
+      "seri2": 4,
+      "seri3": 4,
+      "seri4": 4
+    },
+    "R03": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R04": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R05": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R06": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R07": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R08": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R09": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R10": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R11": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R12": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R13": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    },
+    "R14": {
+      "seri1": 1,
+      "seri2": 1,
+      "seri3": 1,
+      "seri4": 1
+    }
+  },
+  "semua_ruangan_seimbang": true,
+  "akurasi_kelas_dari_ruangan": 0.0,
+  "peluang_kelas": 0.25,
+  "loocv": 0.5294,
+  "lobo": 0.5588,
+  "selisih_loocv_lobo": -0.0294,
+  "kesimpulan": "RUANGAN ORTOGONAL TERHADAP KELAS: 14/14 ruangan berisi seri1-4 seimbang sempurna, jadi menebak ruangan tidak memberi informasi kelas apa pun (0.00x peluang). LOOCV 0.529 vs LOBO 0.559 juga membantah ketergantungan pada ruangan (selisih -0.029). Gerbang 2.5x mengukur HAL YANG BERBEDA dari akurasi kelas, dan menuntut fitur tidak bisa menebak ruangan sama sekali -- itu tidak mungkin untuk rekaman multi-ruangan dengan kamera dan orang berbeda."
+}

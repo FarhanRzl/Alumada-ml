@@ -1,0 +1,131 @@
+{
+  "per_klip": {
+    "series_02": {
+      "T": 300,
+      "n_anomali": 28,
+      "n_vis": 90,
+      "n_union": 131,
+      "n_placebo": 41
+    },
+    "series_01": {
+      "T": 300,
+      "n_anomali": 5,
+      "n_vis": 29,
+      "n_union": 92,
+      "n_placebo": 8
+    },
+    "series_03": {
+      "T": 300,
+      "n_anomali": 35,
+      "n_vis": 7,
+      "n_union": 95,
+      "n_placebo": 42
+    },
+    "series_04": {
+      "T": 300,
+      "n_anomali": 24,
+      "n_vis": 65,
+      "n_union": 113,
+      "n_placebo": 32
+    }
+  },
+  "ringkasan": [
+    {
+      "varian": "B0_baseline",
+      "bone_p99_z": 3.531,
+      "bone_viol": 189,
+      "bone_viol_bersih": 60,
+      "viol_flag_per_frame": 0.303,
+      "viol_clean_per_frame": 0.076,
+      "spine_z": 80.416,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 8.802,
+      "iso_R": 6.69
+    },
+    {
+      "varian": "B1_buang_anomali",
+      "bone_p99_z": 3.534,
+      "bone_viol": 163,
+      "bone_viol_bersih": 60,
+      "viol_flag_per_frame": 0.244,
+      "viol_clean_per_frame": 0.076,
+      "spine_z": 81.385,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 9.403,
+      "iso_R": 7.27
+    },
+    {
+      "varian": "B2_buang_anomali_vis",
+      "bone_p99_z": 3.511,
+      "bone_viol": 100,
+      "bone_viol_bersih": 60,
+      "viol_flag_per_frame": 0.093,
+      "viol_clean_per_frame": 0.076,
+      "spine_z": 93.123,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 8.826,
+      "iso_R": 7.044
+    },
+    {
+      "varian": "B3_buang_union",
+      "bone_p99_z": 3.593,
+      "bone_viol": 82,
+      "bone_viol_bersih": 60,
+      "viol_flag_per_frame": 0.054,
+      "viol_clean_per_frame": 0.076,
+      "spine_z": 96.959,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 10.893,
+      "iso_R": 8.392
+    },
+    {
+      "varian": "B4_tandai_vis",
+      "bone_p99_z": 3.531,
+      "bone_viol": 189,
+      "bone_viol_bersih": 60,
+      "viol_flag_per_frame": 0.303,
+      "viol_clean_per_frame": 0.076,
+      "spine_z": 80.416,
+      "nan_frames": 0,
+      "sudut_tersedia": 11368,
+      "iso_L": 8.802,
+      "iso_R": 6.69
+    },
+    {
+      "varian": "P1_plasebo_posisi",
+      "bone_p99_z": 3.471,
+      "bone_viol": 181,
+      "bone_viol_bersih": 55,
+      "viol_flag_per_frame": 0.297,
+      "viol_clean_per_frame": 0.069,
+      "spine_z": 74.094,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 9.07,
+      "iso_R": 7.297
+    },
+    {
+      "varian": "P2_plasebo_shuffle",
+      "bone_p99_z": 7.242,
+      "bone_viol": 1869,
+      "bone_viol_bersih": 1183,
+      "viol_flag_per_frame": 1.606,
+      "viol_clean_per_frame": 1.536,
+      "spine_z": 121.205,
+      "nan_frames": 0,
+      "sudut_tersedia": 11524,
+      "iso_L": 8.272,
+      "iso_R": 8.393
+    }
+  ],
+  "catatan": [
+    "metrik diukur di sisi pengamat (panjang tulang), bukan kode masking",
+    "spine_z = kontrol-negatif (titik jangkar skala)",
+    "P1_plasebo_posisi = jumlah/klip/landmark/panjang-run sama, posisi acak",
+    "P2_plasebo_shuffle = kontrol negatif kemampuan metrik"
+  ]
+}

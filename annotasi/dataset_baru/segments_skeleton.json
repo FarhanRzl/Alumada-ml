@@ -1,0 +1,158 @@
+{
+  "catatan": [
+    "Isi 'label' pada tiap segmen. Pecah tiap entry menjadi beberapa segmen kalau satu berkas berisi beberapa gerakan.",
+    "start/end dalam DETIK dari awal berkas itu. Urutan segmen = urutan nomor seri global.",
+    "label harus dari CLASSES; label lain ditolak 01b.",
+    "expect_seconds adalah gerbang anti-tertukar — jangan diubah."
+  ],
+  "classes_placeholder": [
+    "penangkis",
+    "pemukul"
+  ],
+  "videos": [
+    {
+      "name": "sesi_01_WhatsApp_Video_2026_11_24_at_13_01_38_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 44.033,
+      "durasi_terukur": 44.033,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_01_WhatsApp_Video_2026_11_24_at_13_01_38_1.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 44.033,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_02_WhatsApp_Video_2026_11_24_at_13_01_38_2",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 65.133,
+      "durasi_terukur": 65.133,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_02_WhatsApp_Video_2026_11_24_at_13_01_38_2.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 65.133,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_03_WhatsApp_Video_2026_11_24_at_13_01_38",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.38.mp4",
+      "path_glob": null,
+      "expect_seconds": 20.8,
+      "durasi_terukur": 20.8,
+      "rot_display": 0,
+      "sheet": "/tmp/seg_kit/sesi_03_WhatsApp_Video_2026_11_24_at_13_01_38.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 20.8,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_04_WhatsApp_Video_2026_11_24_at_13_01_39_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 30.467,
+      "durasi_terukur": 30.467,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_04_WhatsApp_Video_2026_11_24_at_13_01_39_1.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 30.467,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_05_WhatsApp_Video_2026_11_24_at_13_01_39_2",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 38.533,
+      "durasi_terukur": 38.533,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_05_WhatsApp_Video_2026_11_24_at_13_01_39_2.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 38.533,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_06_WhatsApp_Video_2026_11_24_at_13_01_39",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.39.mp4",
+      "path_glob": null,
+      "expect_seconds": 28.3,
+      "durasi_terukur": 28.3,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_06_WhatsApp_Video_2026_11_24_at_13_01_39.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 28.3,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_07_WhatsApp_Video_2026_11_24_at_13_01_40_1",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.40 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 21.167,
+      "durasi_terukur": 21.167,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_07_WhatsApp_Video_2026_11_24_at_13_01_40_1.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.167,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_08_WhatsApp_Video_2026_11_24_at_13_01_40",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.40.mp4",
+      "path_glob": null,
+      "expect_seconds": 16.233,
+      "durasi_terukur": 16.233,
+      "rot_display": -90,
+      "sheet": "/tmp/seg_kit/sesi_08_WhatsApp_Video_2026_11_24_at_13_01_40.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 16.233,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    },
+    {
+      "name": "sesi_09_WhatsApp_Video_2026_11_24_at_13_01_41",
+      "path": "/home/farharzl/.hermes/cache/scratch/wvideo/WhatsApp Video 2026-11-24 at 13.01.41.mp4",
+      "path_glob": null,
+      "expect_seconds": 121.951,
+      "durasi_terukur": 121.951,
+      "rot_display": 0,
+      "sheet": "/tmp/seg_kit/sesi_09_WhatsApp_Video_2026_11_24_at_13_01_41.jpg",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 121.951,
+          "label": "ISI_LABEL_INI"
+        }
+      ]
+    }
+  ]
+}

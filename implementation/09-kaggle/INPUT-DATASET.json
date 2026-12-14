@@ -1,0 +1,72 @@
+{
+  "notebook": "implementation/09-kaggle/00_pipeline_dataset03.ipynb",
+  "unit_segmen": "gerakan",
+  "seq_len": 128,
+  "stride": 16,
+  "n_berkas": 68,
+  "n_sampel": 368,
+  "n_kelas": 16,
+  "detik_video_semua": 2481.2,
+  "detik_video_dipakai": 1116.4,
+  "dataset_kaggle": [
+    {
+      "nama": "mpstick-src",
+      "slug_saran": "mpstick-src",
+      "sumber_lokal": "dist/mpstick-src.zip",
+      "bangun_dengan": "python action-recognition/kaggle/siapkan_paket_kode.py && cd dist && zip -r mpstick-src.zip mpstick-src/",
+      "isi": [
+        "mpstick/",
+        "arn/",
+        "pyproject.toml",
+        "VERSI.txt"
+      ],
+      "ukuran_mb": 0.12,
+      "visibility": "Private",
+      "dipakai_tahap": "0-9",
+      "mount": "/kaggle/input/mpstick-src",
+      "wajib": true
+    },
+    {
+      "nama": "ds03",
+      "slug_saran": "drill-tongkat-ds03",
+      "sumber_lokal": "~/.hermes/cache/scratch/kaggle_upload/ds03.zip",
+      "bangun_dengan": "python scripts/siapkan_upload_ds03.py --zip",
+      "isi": [
+        "17 folder sesi / 68 berkas mp4"
+      ],
+      "ukuran_mb": 545.0,
+      "visibility": "Private",
+      "dipakai_tahap": "3-4",
+      "mount": "/kaggle/input/ds03",
+      "wajib": true
+    }
+  ],
+  "input_per_tahap": {
+    "0": "mpstick-src -> mpstick, arn, schema",
+    "1": "ds03 (hanya literal path_glob) -> daftar 68 berkas + RUANGAN",
+    "3": "ds03 -> 68 mp4, dibaca properti (durasi/rotasi/fps)",
+    "4": "ds03 -> potong 368 klip + manifest",
+    "5": "(tanpa input Kaggle) clips/*.mp4 -> pose_all.csv",
+    "6": "(tanpa input Kaggle) pose_all.csv + clips_manifest.csv -> seq_body_*.npz",
+    "6b-7": "(tanpa input Kaggle) seq_body_*.npz -> model + evaluasi_berkelompok.json",
+    "8-9": "(tanpa input Kaggle) feats di memori -> uji_kebocoran_latar.json + bundel"
+  },
+  "uji_lokal": {
+    "skrip": "implementation/09-kaggle/uji_lokal_pipeline.py",
+    "laporan": "docs/HASIL-UJI-LOKAL-PIPELINE-DS03.md",
+    "klip": 368,
+    "sesi": 17,
+    "ruangan": 14,
+    "total_detik": 1116.4
+  },
+  "tidak_perlu": [
+    "pose_all.csv (dihitung Tahap 5 di notebook ini)",
+    "clips_manifest.csv (dihitung Tahap 4)",
+    "seq_*.npz (dihitung Tahap 6)"
+  ],
+  "catatan": [
+    "Dua dataset saja. Semua hasil antara tinggal di /kaggle/working.",
+    "path_glob video menunjuk /kaggle/input/**/<sesi>/<berkas>; folder sesi WAJIB ikut di zip, kalau tidak glob mengembalikan 4 kandidat per berkas WhatsApp dan notebook berhenti dengan 'glob ambigu'.",
+    "Internet harus aktif: mediapipe mengunduh pose_landmarker_full.task (~9 MB)."
+  ]
+}

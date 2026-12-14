@@ -1,0 +1,24 @@
+{
+  "catatan": [
+    "Kelompok RUANGAN per sesi (14 kelompok dari 17 sesi). Dipakai LOBO: fold menahan seluruh kelompok, bukan satu sesi.",
+    "Sumber: scripts/latar_sesi.py (kemiripan latar, ambang 0.80) yang dijalankan 29 Nov 2026. Berkas keluaran mentahnya (~/.hermes/cache/scratch/latar_sesi.json) berada di scratch dan sudah terhapus; angka kemiripan per pasangan yang tercatat di dokumen: D02/D04/D07/WA_2026-11-27_0931 = 0.915-0.949.",
+    "Berkas ini disimpan di repo supaya build notebook tidak bergantung pada cache scratch. Kalau latar_sesi.py dijalankan ulang dan hasilnya berbeda, timpa berkas ini dengan alasan yang dicatat -- jangan mengubah pemetaan diam-diam, karena jumlah fold LOBO ikut berubah."
+  ],
+  "ambang": 0.8,
+  "grup": {
+    "R01": ["D01"],
+    "R02": ["D02", "D04", "D07", "WA_2026-11-27_0931"],
+    "R03": ["D03"],
+    "R04": ["D05"],
+    "R05": ["D08"],
+    "R06": ["WA_2026-11-26_1021"],
+    "R07": ["WA_2026-11-26_1022"],
+    "R08": ["WA_2026-11-26_1910"],
+    "R09": ["WA_2026-11-27_0911"],
+    "R10": ["WA_2026-11-27_1310"],
+    "R11": ["WA_2026-11-28_0743"],
+    "R12": ["WA_2026-11-28_0839"],
+    "R13": ["WA_2026-11-28_1820"],
+    "R14": ["WA_2026-11-28_1821"]
+  }
+}

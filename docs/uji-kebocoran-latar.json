@@ -1,0 +1,104 @@
+{
+  "n_klip": 40,
+  "n_lokasi": 10,
+  "varian": {
+    "semua fitur (sekarang)": {
+      "loocv": 0.4,
+      "lovo": 0.6,
+      "sd": 0.2783882181415011,
+      "per_lokasi": [
+        0.5,
+        0.75,
+        0.5,
+        0.75,
+        0.75,
+        0.25,
+        1.0,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "lokasi_tertebak": 0.65
+    },
+    "tanpa body_vis": {
+      "loocv": 0.525,
+      "lovo": 0.65,
+      "sd": 0.25495097567963926,
+      "per_lokasi": [
+        0.5,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.5,
+        1.0,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "lokasi_tertebak": 0.725
+    },
+    "tanpa posisi/ukuran di frame": {
+      "loocv": 0.475,
+      "lovo": 0.55,
+      "sd": 0.2692582403567252,
+      "per_lokasi": [
+        0.25,
+        0.75,
+        0.5,
+        0.75,
+        0.75,
+        0.25,
+        0.75,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "lokasi_tertebak": 0.6
+    },
+    "tanpa vis + posisi": {
+      "loocv": 0.5,
+      "lovo": 0.6,
+      "sd": 0.3,
+      "per_lokasi": [
+        0.25,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.25,
+        1.0,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "lokasi_tertebak": 0.625
+    },
+    "hanya body_xy": {
+      "loocv": 0.5,
+      "lovo": 0.6,
+      "sd": 0.3,
+      "per_lokasi": [
+        0.25,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.25,
+        1.0,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "lokasi_tertebak": 0.625
+    }
+  },
+  "terbaik": "tanpa body_vis",
+  "permutasi": {
+    "n": 200,
+    "null_mean": 0.25799999999999995,
+    "null_std": 0.07118461912520148,
+    "asli": 0.65,
+    "z": 5.50680750013893
+  }
+}

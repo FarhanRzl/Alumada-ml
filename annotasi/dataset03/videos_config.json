@@ -1,0 +1,1241 @@
+{
+ "catatan": [
+  "Setiap berkas = SATU seri (satu segmen penuh).",
+  "location = SESI rekam (bukan folder seri, bukan berkas).",
+  "expect_seconds dari ffprobe berkas itu = gerbang anti-tertukar.",
+  "Berkas identik dataset02/02b sudah dibuang (lihat manifest kolom duplikat_dari).",
+  "Dibuat oleh scripts/build_ds03_config.py — jangan sunting tangan."
+ ],
+ "classes": [
+  "seri1",
+  "seri2",
+  "seri3",
+  "seri4"
+ ],
+ "videos": [
+  {
+   "name": "D01_seri1",
+   "path": "annotasi/dataset03/video/D01/Drill tongkat seri 1 (1).mp4",
+   "path_glob": "/kaggle/input/**/D01/Drill tongkat seri 1 (1).mp4",
+   "expect_seconds": 66.862,
+   "durasi_terukur": 66.862,
+   "durasi_stream": 66.8629,
+   "durasi_container": 66.8877,
+   "rot_display": 0,
+   "location": "D01",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 66.862,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D02_seri1",
+   "path": "annotasi/dataset03/video/D02/Drill tongkat seri 1 (2).mp4",
+   "path_glob": "/kaggle/input/**/D02/Drill tongkat seri 1 (2).mp4",
+   "expect_seconds": 42.48,
+   "durasi_terukur": 42.48,
+   "durasi_stream": 42.48,
+   "durasi_container": 42.4862,
+   "rot_display": 0,
+   "location": "D02",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 42.48,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D03_seri1",
+   "path": "annotasi/dataset03/video/D03/Drill tongkat seri 1 (3).mp4",
+   "path_glob": "/kaggle/input/**/D03/Drill tongkat seri 1 (3).mp4",
+   "expect_seconds": 44.033,
+   "durasi_terukur": 44.033,
+   "durasi_stream": 44.0333,
+   "durasi_container": 44.0333,
+   "rot_display": -90,
+   "location": "D03",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 44.033,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D04_seri1",
+   "path": "annotasi/dataset03/video/D04/Drill tongkat seri 1 (4).mp4",
+   "path_glob": "/kaggle/input/**/D04/Drill tongkat seri 1 (4).mp4",
+   "expect_seconds": 44.006,
+   "durasi_terukur": 44.006,
+   "durasi_stream": 44.0063,
+   "durasi_container": 44.0092,
+   "rot_display": 0,
+   "location": "D04",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 44.006,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D05_seri1",
+   "path": "annotasi/dataset03/video/D05/Drill tongkat seri 1 (5).mp4",
+   "path_glob": "/kaggle/input/**/D05/Drill tongkat seri 1 (5).mp4",
+   "expect_seconds": 59.596,
+   "durasi_terukur": 59.596,
+   "durasi_stream": 59.5969,
+   "durasi_container": 59.5969,
+   "rot_display": 0,
+   "location": "D05",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 59.596,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D07_seri1",
+   "path": "annotasi/dataset03/video/D07/Drill tongkat seri 1 (7).mp4",
+   "path_glob": "/kaggle/input/**/D07/Drill tongkat seri 1 (7).mp4",
+   "expect_seconds": 38.97,
+   "durasi_terukur": 38.97,
+   "durasi_stream": 38.9708,
+   "durasi_container": 38.9811,
+   "rot_display": 0,
+   "location": "D07",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 38.97,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D08_seri1",
+   "path": "annotasi/dataset03/video/D08/Drill tongkat seri 1 (8).mp4",
+   "path_glob": "/kaggle/input/**/D08/Drill tongkat seri 1 (8).mp4",
+   "expect_seconds": 21.994,
+   "durasi_terukur": 21.994,
+   "durasi_stream": 21.9949,
+   "durasi_container": 22.2154,
+   "rot_display": 0,
+   "location": "D08",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 21.994,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1021_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.26 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.26 (2).mp4",
+   "expect_seconds": 61.351,
+   "durasi_terukur": 61.351,
+   "durasi_stream": 61.3513,
+   "durasi_container": 61.3513,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1021",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 61.351,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1022_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.17 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.17 (1).mp4",
+   "expect_seconds": 48.764,
+   "durasi_terukur": 48.764,
+   "durasi_stream": 48.7644,
+   "durasi_container": 48.7644,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1022",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 48.764,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1910_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.24.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.24.mp4",
+   "expect_seconds": 30.362,
+   "durasi_terukur": 30.362,
+   "durasi_stream": 30.3621,
+   "durasi_container": 30.3833,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1910",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.362,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0911_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41.mp4",
+   "expect_seconds": 54.567,
+   "durasi_terukur": 54.567,
+   "durasi_stream": 54.567,
+   "durasi_container": 54.5707,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0911",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 54.567,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0931_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56 (1).mp4",
+   "expect_seconds": 46.915,
+   "durasi_terukur": 46.915,
+   "durasi_stream": 46.916,
+   "durasi_container": 46.916,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0931",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 46.915,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_1310_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.15.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.15.mp4",
+   "expect_seconds": 34.496,
+   "durasi_terukur": 34.496,
+   "durasi_stream": 34.4967,
+   "durasi_container": 34.4967,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_1310",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 34.496,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0743_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (2).mp4",
+   "expect_seconds": 46.08,
+   "durasi_terukur": 46.08,
+   "durasi_stream": 46.0806,
+   "durasi_container": 46.0806,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0743",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 46.08,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0839_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (2).mp4",
+   "expect_seconds": 43.613,
+   "durasi_terukur": 43.613,
+   "durasi_stream": 43.6134,
+   "durasi_container": 43.6134,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0839",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 43.613,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1820_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56 (1).mp4",
+   "expect_seconds": 43.543,
+   "durasi_terukur": 43.543,
+   "durasi_stream": 43.5433,
+   "durasi_container": 43.5433,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1820",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 43.543,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1821_seri1",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12.mp4",
+   "expect_seconds": 49.768,
+   "durasi_terukur": 49.768,
+   "durasi_stream": 49.7682,
+   "durasi_container": 49.7682,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1821",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 49.768,
+     "label": "seri1"
+    }
+   ]
+  },
+  {
+   "name": "D01_seri2",
+   "path": "annotasi/dataset03/video/D01/Drill tongkat seri 2 (1).mp4",
+   "path_glob": "/kaggle/input/**/D01/Drill tongkat seri 2 (1).mp4",
+   "expect_seconds": 47.674,
+   "durasi_terukur": 47.674,
+   "durasi_stream": 47.6748,
+   "durasi_container": 47.6913,
+   "rot_display": 0,
+   "location": "D01",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 47.674,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D02_seri2",
+   "path": "annotasi/dataset03/video/D02/Drill tongkat seri 2 (2).mp4",
+   "path_glob": "/kaggle/input/**/D02/Drill tongkat seri 2 (2).mp4",
+   "expect_seconds": 29.146,
+   "durasi_terukur": 29.146,
+   "durasi_stream": 29.1469,
+   "durasi_container": 29.1687,
+   "rot_display": 0,
+   "location": "D02",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 29.146,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D03_seri2",
+   "path": "annotasi/dataset03/video/D03/Drill tongkat seri 2 (3).mp4",
+   "path_glob": "/kaggle/input/**/D03/Drill tongkat seri 2 (3).mp4",
+   "expect_seconds": 28.3,
+   "durasi_terukur": 28.3,
+   "durasi_stream": 28.3,
+   "durasi_container": 28.3,
+   "rot_display": -90,
+   "location": "D03",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 28.3,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D04_seri2",
+   "path": "annotasi/dataset03/video/D04/Drill tongkat seri 2 (4).mp4",
+   "path_glob": "/kaggle/input/**/D04/Drill tongkat seri 2 (4).mp4",
+   "expect_seconds": 32.084,
+   "durasi_terukur": 32.084,
+   "durasi_stream": 32.0846,
+   "durasi_container": 32.1206,
+   "rot_display": 0,
+   "location": "D04",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 32.084,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D05_seri2",
+   "path": "annotasi/dataset03/video/D05/Drill tongkat seri 2 (5).mp4",
+   "path_glob": "/kaggle/input/**/D05/Drill tongkat seri 2 (5).mp4",
+   "expect_seconds": 43.342,
+   "durasi_terukur": 43.342,
+   "durasi_stream": 43.3423,
+   "durasi_container": 43.3726,
+   "rot_display": 0,
+   "location": "D05",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 43.342,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D07_seri2",
+   "path": "annotasi/dataset03/video/D07/Drill tongkat seri 2 (7).mp4",
+   "path_glob": "/kaggle/input/**/D07/Drill tongkat seri 2 (7).mp4",
+   "expect_seconds": 27.507,
+   "durasi_terukur": 27.507,
+   "durasi_stream": 27.5078,
+   "durasi_container": 27.5078,
+   "rot_display": 0,
+   "location": "D07",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 27.507,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D08_seri2",
+   "path": "annotasi/dataset03/video/D08/Drill tongkat seri 2 (8).mp4",
+   "path_glob": "/kaggle/input/**/D08/Drill tongkat seri 2 (8).mp4",
+   "expect_seconds": 22.162,
+   "durasi_terukur": 22.162,
+   "durasi_stream": 22.1623,
+   "durasi_container": 22.3708,
+   "rot_display": 0,
+   "location": "D08",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 22.162,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1021_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27.mp4",
+   "expect_seconds": 44.988,
+   "durasi_terukur": 44.988,
+   "durasi_stream": 44.9887,
+   "durasi_container": 44.9887,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1021",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 44.988,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1022_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18.mp4",
+   "expect_seconds": 55.662,
+   "durasi_terukur": 55.662,
+   "durasi_stream": 55.6627,
+   "durasi_container": 55.6627,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1022",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 55.662,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1910_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (1).mp4",
+   "expect_seconds": 18.097,
+   "durasi_terukur": 18.097,
+   "durasi_stream": 18.0973,
+   "durasi_container": 18.1181,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1910",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 18.097,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0911_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41 (1).mp4",
+   "expect_seconds": 36.675,
+   "durasi_terukur": 36.675,
+   "durasi_stream": 36.6752,
+   "durasi_container": 36.7149,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0911",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 36.675,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0931_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56.mp4",
+   "expect_seconds": 21.296,
+   "durasi_terukur": 21.296,
+   "durasi_stream": 21.2969,
+   "durasi_container": 21.3039,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0931",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 21.296,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_1310_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (1).mp4",
+   "expect_seconds": 17.631,
+   "durasi_terukur": 17.631,
+   "durasi_stream": 17.6317,
+   "durasi_container": 17.6317,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_1310",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 17.631,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0743_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53.mp4",
+   "expect_seconds": 27.565,
+   "durasi_terukur": 27.565,
+   "durasi_stream": 27.565,
+   "durasi_container": 27.565,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0743",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 27.565,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0839_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (1).mp4",
+   "expect_seconds": 24.511,
+   "durasi_terukur": 24.511,
+   "durasi_stream": 24.5113,
+   "durasi_container": 24.512,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0839",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 24.511,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1820_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (2).mp4",
+   "expect_seconds": 24.265,
+   "durasi_terukur": 24.265,
+   "durasi_stream": 24.265,
+   "durasi_container": 24.265,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1820",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 24.265,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1821_seri2",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12 (1).mp4",
+   "expect_seconds": 30.775,
+   "durasi_terukur": 30.775,
+   "durasi_stream": 30.776,
+   "durasi_container": 30.776,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1821",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.775,
+     "label": "seri2"
+    }
+   ]
+  },
+  {
+   "name": "D01_seri3",
+   "path": "annotasi/dataset03/video/D01/Drill tongkat seri 3 (1).mp4",
+   "path_glob": "/kaggle/input/**/D01/Drill tongkat seri 3 (1).mp4",
+   "expect_seconds": 48.834,
+   "durasi_terukur": 48.834,
+   "durasi_stream": 48.8343,
+   "durasi_container": 48.8522,
+   "rot_display": 0,
+   "location": "D01",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 48.834,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D02_seri3",
+   "path": "annotasi/dataset03/video/D02/Drill tongkat seri 3 (2).mp4",
+   "path_glob": "/kaggle/input/**/D02/Drill tongkat seri 3 (2).mp4",
+   "expect_seconds": 24.293,
+   "durasi_terukur": 24.293,
+   "durasi_stream": 24.2935,
+   "durasi_container": 24.2935,
+   "rot_display": 0,
+   "location": "D02",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 24.293,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D03_seri3",
+   "path": "annotasi/dataset03/video/D03/Drill tongkat seri 3 (3).mp4",
+   "path_glob": "/kaggle/input/**/D03/Drill tongkat seri 3 (3).mp4",
+   "expect_seconds": 21.166,
+   "durasi_terukur": 21.166,
+   "durasi_stream": 21.1667,
+   "durasi_container": 21.1667,
+   "rot_display": -90,
+   "location": "D03",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 21.166,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D04_seri3",
+   "path": "annotasi/dataset03/video/D04/Drill tongkat seri 3 (4).mp4",
+   "path_glob": "/kaggle/input/**/D04/Drill tongkat seri 3 (4).mp4",
+   "expect_seconds": 39.481,
+   "durasi_terukur": 39.481,
+   "durasi_stream": 39.482,
+   "durasi_container": 39.482,
+   "rot_display": 0,
+   "location": "D04",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 39.481,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D05_seri3",
+   "path": "annotasi/dataset03/video/D05/Drill tongkat seri 3 (5).mp4",
+   "path_glob": "/kaggle/input/**/D05/Drill tongkat seri 3 (5).mp4",
+   "expect_seconds": 48.565,
+   "durasi_terukur": 48.565,
+   "durasi_stream": 48.5653,
+   "durasi_container": 48.5653,
+   "rot_display": 0,
+   "location": "D05",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 48.565,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D07_seri3",
+   "path": "annotasi/dataset03/video/D07/Drill tongkat seri 3 (7).mp4",
+   "path_glob": "/kaggle/input/**/D07/Drill tongkat seri 3 (7).mp4",
+   "expect_seconds": 36.311,
+   "durasi_terukur": 36.311,
+   "durasi_stream": 36.3119,
+   "durasi_container": 36.3161,
+   "rot_display": 0,
+   "location": "D07",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 36.311,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D08_seri3",
+   "path": "annotasi/dataset03/video/D08/Drill tongkat seri 3 (8).mp4",
+   "path_glob": "/kaggle/input/**/D08/Drill tongkat seri 3 (8).mp4",
+   "expect_seconds": 24.706,
+   "durasi_terukur": 24.706,
+   "durasi_stream": 24.7066,
+   "durasi_container": 24.9303,
+   "rot_display": 0,
+   "location": "D08",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 24.706,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1021_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (1).mp4",
+   "expect_seconds": 57.518,
+   "durasi_terukur": 57.518,
+   "durasi_stream": 57.5189,
+   "durasi_container": 57.5189,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1021",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 57.518,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1022_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (1).mp4",
+   "expect_seconds": 46.321,
+   "durasi_terukur": 46.321,
+   "durasi_stream": 46.3217,
+   "durasi_container": 46.3217,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1022",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 46.321,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1910_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (2).mp4",
+   "expect_seconds": 24.329,
+   "durasi_terukur": 24.329,
+   "durasi_stream": 24.3295,
+   "durasi_container": 24.3295,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1910",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 24.329,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0911_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42.mp4",
+   "expect_seconds": 51.946,
+   "durasi_terukur": 51.946,
+   "durasi_stream": 51.9466,
+   "durasi_container": 51.9466,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0911",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 51.946,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0931_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (2).mp4",
+   "expect_seconds": 30.99,
+   "durasi_terukur": 30.99,
+   "durasi_stream": 30.9906,
+   "durasi_container": 31.0255,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0931",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 30.99,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_1310_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (2).mp4",
+   "expect_seconds": 28.563,
+   "durasi_terukur": 28.563,
+   "durasi_stream": 28.5633,
+   "durasi_container": 28.5633,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_1310",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 28.563,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0743_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.52.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.52.mp4",
+   "expect_seconds": 33.94,
+   "durasi_terukur": 33.94,
+   "durasi_stream": 33.9408,
+   "durasi_container": 33.9413,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0743",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 33.94,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0839_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17.mp4",
+   "expect_seconds": 27.084,
+   "durasi_terukur": 27.084,
+   "durasi_stream": 27.0847,
+   "durasi_container": 27.0847,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0839",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 27.084,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1820_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (3).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (3).mp4",
+   "expect_seconds": 29.318,
+   "durasi_terukur": 29.318,
+   "durasi_stream": 29.3183,
+   "durasi_container": 29.3183,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1820",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 29.318,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1821_seri3",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.13.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.13.mp4",
+   "expect_seconds": 38.149,
+   "durasi_terukur": 38.149,
+   "durasi_stream": 38.1491,
+   "durasi_container": 38.1491,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1821",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 38.149,
+     "label": "seri3"
+    }
+   ]
+  },
+  {
+   "name": "D01_seri4",
+   "path": "annotasi/dataset03/video/D01/Drill tongkat seri 4 (1).mp4",
+   "path_glob": "/kaggle/input/**/D01/Drill tongkat seri 4 (1).mp4",
+   "expect_seconds": 59.56,
+   "durasi_terukur": 59.56,
+   "durasi_stream": 59.5606,
+   "durasi_container": 59.5606,
+   "rot_display": 0,
+   "location": "D01",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 59.56,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D02_seri4",
+   "path": "annotasi/dataset03/video/D02/Drill tongkat seri 4 (2).mp4",
+   "path_glob": "/kaggle/input/**/D02/Drill tongkat seri 4 (2).mp4",
+   "expect_seconds": 28.061,
+   "durasi_terukur": 28.061,
+   "durasi_stream": 28.0611,
+   "durasi_container": 28.0812,
+   "rot_display": 0,
+   "location": "D02",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 28.061,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D03_seri4",
+   "path": "annotasi/dataset03/video/D03/Drill tongkat seri 4 (3).mp4",
+   "path_glob": "/kaggle/input/**/D03/Drill tongkat seri 4 (3).mp4",
+   "expect_seconds": 20.799,
+   "durasi_terukur": 20.799,
+   "durasi_stream": 20.7997,
+   "durasi_container": 20.7997,
+   "rot_display": 0,
+   "location": "D03",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 20.799,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D04_seri4",
+   "path": "annotasi/dataset03/video/D04/Drill tongkat seri 4 (4).mp4",
+   "path_glob": "/kaggle/input/**/D04/Drill tongkat seri 4 (4).mp4",
+   "expect_seconds": 43.782,
+   "durasi_terukur": 43.782,
+   "durasi_stream": 43.7828,
+   "durasi_container": 43.7901,
+   "rot_display": 0,
+   "location": "D04",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 43.782,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D05_seri4",
+   "path": "annotasi/dataset03/video/D05/Drill tongkat seri 4 (5).mp4",
+   "path_glob": "/kaggle/input/**/D05/Drill tongkat seri 4 (5).mp4",
+   "expect_seconds": 51.438,
+   "durasi_terukur": 51.438,
+   "durasi_stream": 51.4389,
+   "durasi_container": 51.4612,
+   "rot_display": 0,
+   "location": "D05",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 51.438,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D07_seri4",
+   "path": "annotasi/dataset03/video/D07/Drill tongkat seri 4 (7).mp4",
+   "path_glob": "/kaggle/input/**/D07/Drill tongkat seri 4 (7).mp4",
+   "expect_seconds": 39.098,
+   "durasi_terukur": 39.098,
+   "durasi_stream": 39.099,
+   "durasi_container": 39.099,
+   "rot_display": 0,
+   "location": "D07",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 39.098,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "D08_seri4",
+   "path": "annotasi/dataset03/video/D08/Drill tongkat seri 4 (8).mp4",
+   "path_glob": "/kaggle/input/**/D08/Drill tongkat seri 4 (8).mp4",
+   "expect_seconds": 16.035,
+   "durasi_terukur": 16.035,
+   "durasi_stream": 16.0359,
+   "durasi_container": 16.2539,
+   "rot_display": 0,
+   "location": "D08",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 16.035,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1021_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (2).mp4",
+   "expect_seconds": 38.223,
+   "durasi_terukur": 38.223,
+   "durasi_stream": 38.2238,
+   "durasi_container": 38.2238,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1021",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 38.223,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1022_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (2).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (2).mp4",
+   "expect_seconds": 37.29,
+   "durasi_terukur": 37.29,
+   "durasi_stream": 37.2906,
+   "durasi_container": 37.2906,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1022",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 37.29,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-26_1910_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23.mp4",
+   "expect_seconds": 20.063,
+   "durasi_terukur": 20.063,
+   "durasi_stream": 20.0633,
+   "durasi_container": 20.1072,
+   "rot_display": 0,
+   "location": "WA_2026-11-26_1910",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 20.063,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0911_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42 (1).mp4",
+   "expect_seconds": 39.039,
+   "durasi_terukur": 39.039,
+   "durasi_stream": 39.04,
+   "durasi_container": 39.0435,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0911",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 39.039,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_0931_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (1).mp4",
+   "expect_seconds": 37.067,
+   "durasi_terukur": 37.067,
+   "durasi_stream": 37.0673,
+   "durasi_container": 37.0673,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_0931",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 37.067,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-27_1310_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16.mp4",
+   "expect_seconds": 19.998,
+   "durasi_terukur": 19.998,
+   "durasi_stream": 19.9983,
+   "durasi_container": 19.9983,
+   "rot_display": 0,
+   "location": "WA_2026-11-27_1310",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 19.998,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0743_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (1).mp4",
+   "expect_seconds": 27.775,
+   "durasi_terukur": 27.775,
+   "durasi_stream": 27.7757,
+   "durasi_container": 27.7973,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0743",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 27.775,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_0839_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.16 (3).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.16 (3).mp4",
+   "expect_seconds": 23.938,
+   "durasi_terukur": 23.938,
+   "durasi_stream": 23.9388,
+   "durasi_container": 23.9573,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_0839",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 23.938,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1820_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56.mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56.mp4",
+   "expect_seconds": 19.995,
+   "durasi_terukur": 19.995,
+   "durasi_stream": 19.995,
+   "durasi_container": 19.995,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1820",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 19.995,
+     "label": "seri4"
+    }
+   ]
+  },
+  {
+   "name": "WA_2026-11-28_1821_seri4",
+   "path": "annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.14 (1).mp4",
+   "path_glob": "/kaggle/input/**/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.14 (1).mp4",
+   "expect_seconds": 38.478,
+   "durasi_terukur": 38.478,
+   "durasi_stream": 38.4782,
+   "durasi_container": 38.4782,
+   "rot_display": 0,
+   "location": "WA_2026-11-28_1821",
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 38.478,
+     "label": "seri4"
+    }
+   ]
+  }
+ ]
+}

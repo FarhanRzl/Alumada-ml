@@ -1,0 +1,42 @@
+[
+  {
+    "id": "series_01",
+    "title": "Seri 01",
+    "file_name": "series_01.mp4",
+    "duration": 29.3,
+    "true_label": "seri1",
+    "note": "Drill tongkat, varian penangkis. 720x1280, 30 fps, 879 frame.",
+    "video_url": "/api/v1/samples/series_01/video",
+    "thumb_url": "/api/v1/samples/series_01/thumb"
+  },
+  {
+    "id": "series_02",
+    "title": "Seri 02",
+    "file_name": "series_02.mp4",
+    "duration": 24.8,
+    "true_label": "seri2",
+    "note": "Drill tongkat, varian pemukul. Klip terpendek di galeri ini.",
+    "video_url": "/api/v1/samples/series_02/video",
+    "thumb_url": "/api/v1/samples/series_02/thumb"
+  },
+  {
+    "id": "series_03",
+    "title": "Seri 03",
+    "file_name": "series_03.mp4",
+    "duration": 29.4,
+    "true_label": "seri3",
+    "note": "Drill tongkat, varian penangkis dengan gerakan berbeda dari seri 1.",
+    "video_url": "/api/v1/samples/series_03/video",
+    "thumb_url": "/api/v1/samples/series_03/thumb"
+  },
+  {
+    "id": "series_04",
+    "title": "Seri 04",
+    "file_name": "series_04.mp4",
+    "duration": 37.4,
+    "true_label": "seri4",
+    "note": "Drill tongkat, varian pemukul. Klip terpanjang di galeri ini.",
+    "video_url": "/api/v1/samples/series_04/video",
+    "thumb_url": "/api/v1/samples/series_04/thumb"
+  }
+]

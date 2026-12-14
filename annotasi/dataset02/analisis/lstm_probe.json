@@ -1,0 +1,339 @@
+{
+ "t1": {
+  "name": "seri",
+  "n_cls": 4,
+  "folds": [
+   {
+    "fold": " , ,1,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 2911,
+    "n_win_test": 742,
+    "acc_window": 0.501,
+    "acc_clip": 0.75
+   },
+   {
+    "fold": " , ,2,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 3236,
+    "n_win_test": 417,
+    "acc_window": 0.492,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": " , ,3,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 3247,
+    "n_win_test": 406,
+    "acc_window": 0.599,
+    "acc_clip": 0.75
+   },
+   {
+    "fold": " , ,4,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 3076,
+    "n_win_test": 577,
+    "acc_window": 0.551,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": " , ,5,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 2947,
+    "n_win_test": 706,
+    "acc_window": 0.428,
+    "acc_clip": 0.75
+   },
+   {
+    "fold": " , ,7,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 3143,
+    "n_win_test": 510,
+    "acc_window": 0.629,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": " , ,8,D,a,g,i,k,l,l,n,o,r,t,t",
+    "n_train": 24,
+    "n_test": 4,
+    "n_win_train": 3358,
+    "n_win_test": 295,
+    "acc_window": 0.437,
+    "acc_clip": 0.5
+   }
+  ],
+  "acc_window": 0.5195714285714286,
+  "acc_clip": 0.8214285714285714,
+  "chance": 0.25,
+  "lift": 3.2857142857142856,
+  "verdict": "DI ATAS PELUANG"
+ },
+ "t2": {
+  "name": "lokasi",
+  "n_cls": 7,
+  "folds": [
+   {
+    "fold": "1,1,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3441,
+    "n_win_test": 212,
+    "acc_window": 0.392,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "1,2,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3497,
+    "n_win_test": 156,
+    "acc_window": 0.429,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "1,3,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3482,
+    "n_win_test": 171,
+    "acc_window": 0.281,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "1,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3450,
+    "n_win_test": 203,
+    "acc_window": 0.542,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "1,2,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3526,
+    "n_win_test": 127,
+    "acc_window": 0.071,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "2,2,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3549,
+    "n_win_test": 104,
+    "acc_window": 0.212,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "2,3,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3567,
+    "n_win_test": 86,
+    "acc_window": 0.244,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "2,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3553,
+    "n_win_test": 100,
+    "acc_window": 0.23,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "1,3,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3494,
+    "n_win_test": 159,
+    "acc_window": 0.164,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "2,3,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3552,
+    "n_win_test": 101,
+    "acc_window": 0.04,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "3,3,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3579,
+    "n_win_test": 74,
+    "acc_window": 0.122,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "3,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3581,
+    "n_win_test": 72,
+    "acc_window": 0.361,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "1,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3493,
+    "n_win_test": 160,
+    "acc_window": 0.394,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "2,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3538,
+    "n_win_test": 115,
+    "acc_window": 0.652,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "3,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3510,
+    "n_win_test": 143,
+    "acc_window": 0.608,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "4,4,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3494,
+    "n_win_test": 159,
+    "acc_window": 0.465,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "1,5,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3446,
+    "n_win_test": 207,
+    "acc_window": 0.71,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "2,5,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3506,
+    "n_win_test": 147,
+    "acc_window": 0.639,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "3,5,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3479,
+    "n_win_test": 174,
+    "acc_window": 0.121,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "4,5,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3475,
+    "n_win_test": 178,
+    "acc_window": 0.062,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "1,7,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3513,
+    "n_win_test": 140,
+    "acc_window": 0.171,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "2,7,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3555,
+    "n_win_test": 98,
+    "acc_window": 0.071,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "3,7,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3522,
+    "n_win_test": 131,
+    "acc_window": 0.221,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "4,7,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3512,
+    "n_win_test": 141,
+    "acc_window": 0.199,
+    "acc_clip": 0.0
+   },
+   {
+    "fold": "1,8,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3576,
+    "n_win_test": 77,
+    "acc_window": 0.87,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "2,8,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3576,
+    "n_win_test": 77,
+    "acc_window": 0.87,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "3,8,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3566,
+    "n_win_test": 87,
+    "acc_window": 0.506,
+    "acc_clip": 1.0
+   },
+   {
+    "fold": "4,8,_,_",
+    "n_train": 27,
+    "n_test": 1,
+    "n_win_train": 3599,
+    "n_win_test": 54,
+    "acc_window": 0.648,
+    "acc_clip": 1.0
+   }
+  ],
+  "acc_window": 0.3676785714285714,
+  "acc_clip": 0.5357142857142857,
+  "chance": 0.14285714285714285,
+  "lift": 3.75,
+  "verdict": "DI ATAS PELUANG"
+ }
+}

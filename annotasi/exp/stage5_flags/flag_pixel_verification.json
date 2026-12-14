@@ -1,0 +1,302 @@
+{
+  "radius": 12,
+  "body_frac": 0.35,
+  "hasil": {
+    "series_02": {
+      "left_wrist": {
+        "di_flag": {
+          "n": 11,
+          "off": 3,
+          "pct": 27.27
+        },
+        "kontrol": {
+          "n": 289,
+          "off": 2,
+          "pct": 0.69
+        }
+      },
+      "right_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "left_elbow": {
+        "di_flag": {
+          "n": 5,
+          "off": 1,
+          "pct": 20.0
+        },
+        "kontrol": {
+          "n": 295,
+          "off": 3,
+          "pct": 1.02
+        }
+      },
+      "right_elbow": {
+        "di_flag": {
+          "n": 15,
+          "off": 2,
+          "pct": 13.33
+        },
+        "kontrol": {
+          "n": 285,
+          "off": 1,
+          "pct": 0.35
+        }
+      },
+      "left_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "series_01": {
+      "left_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "left_elbow": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 7,
+          "pct": 2.33
+        }
+      },
+      "right_elbow": {
+        "di_flag": {
+          "n": 5,
+          "off": 1,
+          "pct": 20.0
+        },
+        "kontrol": {
+          "n": 295,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "left_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "series_03": {
+      "left_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "left_elbow": {
+        "di_flag": {
+          "n": 35,
+          "off": 12,
+          "pct": 34.29
+        },
+        "kontrol": {
+          "n": 265,
+          "off": 15,
+          "pct": 5.66
+        }
+      },
+      "right_elbow": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 8,
+          "pct": 2.67
+        }
+      },
+      "left_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "series_04": {
+      "left_wrist": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_wrist": {
+        "di_flag": {
+          "n": 24,
+          "off": 2,
+          "pct": 8.33
+        },
+        "kontrol": {
+          "n": 276,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "left_elbow": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 1,
+          "pct": 0.33
+        }
+      },
+      "right_elbow": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 1,
+          "pct": 0.33
+        }
+      },
+      "left_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      },
+      "right_shoulder": {
+        "di_flag": {
+          "n": 0,
+          "off": 0,
+          "pct": null
+        },
+        "kontrol": {
+          "n": 300,
+          "off": 0,
+          "pct": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "stage": 7,
+  "tujuan": "ekstraksi pose final untuk fitur LSTM",
+  "pose": {
+    "backend": "MediaPipe Tasks PoseLandmarker",
+    "model_variant": "full",
+    "running_mode": "VIDEO",
+    "max_side": 720,
+    "stride": 1,
+    "max_frames": null,
+    "camera": "static",
+    "roi_enabled": false,
+    "min_detection_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "smooth_landmarks": true
+  },
+  "fitur": {
+    "modul": "mpstick.features.build_clip_features",
+    "smooth_window": 5,
+    "gap_fill": 10,
+    "despike": true,
+    "flag_aware": "B2",
+    "vis_min": 0.5
+  },
+  "keputusan_terukur": {
+    "stage1": "VIDEO unggul: pose_rate 1.000 vs 0.929, jitter 0.92 vs 3.35 px",
+    "stage2": "full dipertahankan; heavy 2.1x lebih lambat tanpa untung konsisten",
+    "stage3": "raw dipertahankan; anomali terlokalisasi, bukan noise global",
+    "stage4": "filter global ditolak: puncak velocity terpotong 39-50%, event balik-arah hilang",
+    "stage5": "95 frame anomali terverifikasi piksel (8-40x kontrol); bukti keras wajib piksel",
+    "stage6": "flag-aware B2 menurunkan pelanggaran tulang 3.3x vs plasebo; B3 ditolak (memburuk di s03)"
+  },
+  "batasan": [
+    "4 klip lokal (series_01-04); 12 klip penuh hanya tersedia di Kaggle",
+    "akurasi model LSTM BELUM terbukti naik (Stage 6 mengukur kualitas fitur, bukan training)",
+    "validasi anatomis manual BELUM final (montase perlu pemeriksaan mata manusia)",
+    "klip 640x360 pada 24/25/30 fps untuk dataset web - BUKAN data drill asli"
+  ],
+  "lib": {
+    "python": "3.13.15",
+    "platform": "Linux-7.2.3-arch1-3-x86_64-with-glibc2.42",
+    "mediapipe": "0.10.35",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "cv2": "5.0.0",
+    "av": "19.0.2",
+    "posecore": "0.1.0"
+  },
+  "config_sha256": "2da6d04e407037adc03e7625d4fdaedbbd483e88f5aab73d9a190a62e7660c0b",
+  "ekstraksi": {
+    "series_01": {
+      "n_frame": 879,
+      "pose_rate": 1.0,
+      "csv_sha256": "98b07364de952e4019c8acc3a32232c9b4839bc0dbe9a934a74ba3a4e8b53700"
+    },
+    "series_02": {
+      "n_frame": 744,
+      "pose_rate": 1.0,
+      "csv_sha256": "b0e91644612bf15c0b255963af01a260bb0300796d84857125d7583dae20cb9a"
+    },
+    "series_03": {
+      "n_frame": 882,
+      "pose_rate": 1.0,
+      "csv_sha256": "4dd03bc24fb8ac7f96ca6cd39e24724c40124a6b4ea385485299575fefeebff4"
+    },
+    "series_04": {
+      "n_frame": 1122,
+      "pose_rate": 1.0,
+      "csv_sha256": "040ef082d64cd07fe8b2f310a1368b02d5220dacbd534ba3ec947e5c4d587cf9"
+    }
+  },
+  "sumber_video_sha256": {
+    "series_01": "01401013f63f4d622d82d2e6df5d5927fa85101500f27cd8ee05f93effb5b17f",
+    "series_02": "8a5fed0000baadec715608714f7f5f51fdc909251f349008c9490d36c017d108",
+    "series_03": "69051a7d4f89fc782bb1de165ffdb60cf95a0439f57d618cdfbf6aeefe35d212",
+    "series_04": "e9f167afaa840099900bb2a03a28319658b1257a9db861196721c26b4e599144"
+  }
+}

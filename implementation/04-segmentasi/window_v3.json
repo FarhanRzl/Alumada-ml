@@ -1,0 +1,201 @@
+{
+ "panjang_f": {
+  "min": 30,
+  "p10": 60,
+  "p50": 81,
+  "p90": 150,
+  "p95": 163,
+  "p99": 203,
+  "max": 255
+ },
+ "n_gerak": 368,
+ "n_klip": 68,
+ "window": [
+  {
+   "L": 48,
+   "geser_bebas": {
+    "cakupan": 0.5925925925925924,
+    "muat_penuh": 0.019021739130434784,
+    "biaya_rel": 1.0
+   },
+   "grid_8": {
+    "muat_penuh": 0.010869565217391304,
+    "cakupan": 0.5925925925925924,
+    "n_window": 8933,
+    "window_per_klip": 131.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.010869565217391304,
+    "cakupan": 0.5925925925925922,
+    "n_window": 4482,
+    "window_per_klip": 65.91176470588235
+   }
+  },
+  {
+   "L": 64,
+   "geser_bebas": {
+    "cakupan": 0.7901234567901224,
+    "muat_penuh": 0.16576086956521738,
+    "biaya_rel": 1.3333333333333333
+   },
+   "grid_8": {
+    "muat_penuh": 0.12228260869565218,
+    "cakupan": 0.7901234567901224,
+    "n_window": 8797,
+    "window_per_klip": 129.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.08423913043478261,
+    "cakupan": 0.7619047619047625,
+    "n_window": 4414,
+    "window_per_klip": 64.91176470588235
+   }
+  },
+  {
+   "L": 81,
+   "geser_bebas": {
+    "cakupan": 0.9799323271409315,
+    "muat_penuh": 0.4945652173913043,
+    "biaya_rel": 1.6875
+   },
+   "grid_8": {
+    "muat_penuh": 0.43478260869565216,
+    "cakupan": 0.9642857142857151,
+    "n_window": 8650,
+    "window_per_klip": 127.20588235294117
+   },
+   "grid_16": {
+    "muat_penuh": 0.3695652173913043,
+    "cakupan": 0.9514991181657846,
+    "n_window": 4342,
+    "window_per_klip": 63.85294117647059
+   }
+  },
+  {
+   "L": 96,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.7255434782608695,
+    "biaya_rel": 2.0
+   },
+   "grid_8": {
+    "muat_penuh": 0.6711956521739131,
+    "cakupan": 1.0,
+    "n_window": 8525,
+    "window_per_klip": 125.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.6059782608695652,
+    "cakupan": 1.0,
+    "n_window": 4278,
+    "window_per_klip": 62.911764705882355
+   }
+  },
+  {
+   "L": 112,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.8016304347826086,
+    "biaya_rel": 2.3333333333333335
+   },
+   "grid_8": {
+    "muat_penuh": 0.7608695652173914,
+    "cakupan": 1.0,
+    "n_window": 8389,
+    "window_per_klip": 123.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.7418478260869565,
+    "cakupan": 1.0,
+    "n_window": 4210,
+    "window_per_klip": 61.911764705882355
+   }
+  },
+  {
+   "L": 128,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.8478260869565217,
+    "biaya_rel": 2.6666666666666665
+   },
+   "grid_8": {
+    "muat_penuh": 0.8043478260869565,
+    "cakupan": 1.0,
+    "n_window": 8253,
+    "window_per_klip": 121.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.7934782608695652,
+    "cakupan": 1.0,
+    "n_window": 4142,
+    "window_per_klip": 60.911764705882355
+   }
+  },
+  {
+   "L": 150,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.9266304347826086,
+    "biaya_rel": 3.125
+   },
+   "grid_8": {
+    "muat_penuh": 0.8532608695652174,
+    "cakupan": 1.0,
+    "n_window": 8066,
+    "window_per_klip": 118.61764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.842391304347826,
+    "cakupan": 1.0,
+    "n_window": 4051,
+    "window_per_klip": 59.5735294117647
+   }
+  },
+  {
+   "L": 160,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.9402173913043478,
+    "biaya_rel": 3.3333333333333335
+   },
+   "grid_8": {
+    "muat_penuh": 0.8967391304347826,
+    "cakupan": 1.0,
+    "n_window": 7981,
+    "window_per_klip": 117.36764705882354
+   },
+   "grid_16": {
+    "muat_penuh": 0.8885869565217391,
+    "cakupan": 1.0,
+    "n_window": 4006,
+    "window_per_klip": 58.911764705882355
+   }
+  },
+  {
+   "L": 210,
+   "geser_bebas": {
+    "cakupan": 1.0,
+    "muat_penuh": 0.9972826086956522,
+    "biaya_rel": 4.375
+   },
+   "grid_8": {
+    "muat_penuh": 0.9565217391304348,
+    "cakupan": 1.0,
+    "n_window": 7550,
+    "window_per_klip": 111.02941176470588
+   },
+   "grid_16": {
+    "muat_penuh": 0.9483695652173914,
+    "cakupan": 1.0,
+    "n_window": 3791,
+    "window_per_klip": 55.75
+   }
+  }
+ ],
+ "window_sentuh_gerakan_L48": {
+  "median": 16.0,
+  "min": 5,
+  "max": 37,
+  "per_gerak": 16.98913043478261
+ }
+}

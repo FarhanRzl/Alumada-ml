@@ -1,0 +1,50 @@
+{
+  "ringkasan": [
+    {
+      "filter": "oneeuro_mincut1.0_beta0.007",
+      "jitter_ratio": 0.221,
+      "peak_shift_frames": 0.0,
+      "shape_corr": 0.803,
+      "peak_amp_ratio": 0.542,
+      "event_retention": 0.166
+    },
+    {
+      "filter": "oneeuro_mincut1.5_beta0.010",
+      "jitter_ratio": 0.283,
+      "peak_shift_frames": 0.0,
+      "shape_corr": 0.853,
+      "peak_amp_ratio": 0.612,
+      "event_retention": 0.265
+    },
+    {
+      "filter": "raw",
+      "jitter_ratio": 1.0,
+      "peak_shift_frames": NaN,
+      "shape_corr": NaN,
+      "peak_amp_ratio": 1.0,
+      "event_retention": 1.0
+    },
+    {
+      "filter": "savgol_w11_o3",
+      "jitter_ratio": 0.37,
+      "peak_shift_frames": 0.0,
+      "shape_corr": 0.705,
+      "peak_amp_ratio": 0.5,
+      "event_retention": 0.058
+    },
+    {
+      "filter": "savgol_w7_o3",
+      "jitter_ratio": 0.474,
+      "peak_shift_frames": 1.0,
+      "shape_corr": 0.775,
+      "peak_amp_ratio": 0.632,
+      "event_retention": 0.202
+    }
+  ],
+  "n_baris": 40,
+  "catatan": [
+    "jitter diukur pada set diam RAW (adil antar filter)",
+    "One Euro kausal -> berpotensi peak shift",
+    "Savitzky-Golay non-kausal, hanya untuk batch offline"
+  ]
+}

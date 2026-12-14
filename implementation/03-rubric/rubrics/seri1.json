@@ -1,0 +1,227 @@
+{
+  "series": "seri1",
+  "nama_manusiawi": "Seri 1 — rangkaian tangkisan",
+  "versi": 1,
+  "status_pengesahan": "draf",
+  "disahkan_oleh": null,
+  "tanggal_pengesahan": null,
+  "keterangan": "SELURUH angka toleransi di berkas ini adalah USULAN TEKNIS untuk memberi bentuk yang bisa diuji, BUKAN standar Polri. Ganti setelah instruktur mengesahkan. assessment_engine menolak menerbitkan skor selama status_pengesahan != 'disahkan_instruktur'.",
+  "gerakan": {
+    "jumlah": 4,
+    "definisi": "Empat tangkisan berturut-turut dalam satu rangkaian seri 1. Urutan dan nama resmi menunggu SOP-MOTION-MAPPING.md yang divalidasi instruktur; nama di bawah adalah penanda sementara.",
+    "durasi_usulan_detik": {"min": 1.0, "max": 3.0}
+  },
+  "movements": [
+    {
+      "movement_id": 1,
+      "nama": "tangkisan_1",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso terhadap garis pinggul-bahu",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sudut antara vektor bahu-tengah ke pinggul-tengah dan sumbu vertikal, dirata-rata atas frame segmen.",
+          "risiko_observasi": "Kamera depan: kemiringan ke arah kamera/depan tidak terlihat, hanya proyeksi 2D. Gerakan yang memiringkan torso ke depan-belakang akan tampak tegak."
+        },
+        {
+          "id": "kedalaman_kuda_kuda",
+          "nama": "Jarak horizontal kedua pergelangan kaki relatif torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "|x_tumit_kanan - x_tumit_kiri| / torso, median atas frame segmen.",
+          "risiko_observasi": "Pada kamera miring terhadap arah kuda-kuda, lebar terbaca lebih pendek. Perlu rentang sudut kamera yang disepakati."
+        },
+        {
+          "id": "sudut_siku_tangan_tangkis",
+          "nama": "Sudut siku lengan yang menangkis",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 20.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "lengan_acuan": "menunggu SOP — sisi mana yang menangkis belum ditetapkan",
+          "definisi_ukur": "Sudut bahu-siku-pergelangan pada lengan acuan, median atas frame segmen."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat terhadap horizontal",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sudut segmen tongkat (ujung badan ke ujung pegangan) terhadap sumbu-x gambar.",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada; indikator ini akan selalu unobservable sampai E3 (keypoint 3 titik) selesai."
+        }
+      ]
+    },
+    {
+      "movement_id": 2,
+      "nama": "tangkisan_2",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.35,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sama seperti gerakan 1; diukur per segmen, bukan atas seluruh klip."
+        },
+        {
+          "id": "perpindahan_kaki",
+          "nama": "Besar perpindahan salah satu pergelangan kaki",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.4,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Jarak perpindahan bersih (net displacement) pergelangan kaki dari awal ke akhir segmen / torso."
+        },
+        {
+          "id": "stabilitas_pinggul",
+          "nama": "Variasi posisi titik tengah pinggul",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 0.12,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Simpangan baku posisi pinggul-tengah ternormalisasi torso atas frame segmen."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR — modul tongkat belum ada."
+        }
+      ]
+    },
+    {
+      "movement_id": 3,
+      "nama": "tangkisan_3",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "sudut_lutut_depan",
+          "nama": "Sudut lutut kaki depan",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 20.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sudut pinggul-lutut-pergelangan kaki pada kaki depan, median atas frame segmen."
+        },
+        {
+          "id": "sinkronisasi_tangan_kaki",
+          "nama": "Selisih waktu puncak kecepatan tangan dan kaki",
+          "satuan": "detik",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.2,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "|t_puncak kecepatan pergelangan tangan - t_puncak kecepatan pergelangan kaki| dalam segmen. Puncak dicari pada sinyal kecepatan yang dihaluskan 0.25 s."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR — modul tongkat belum ada."
+        }
+      ]
+    },
+    {
+      "movement_id": 4,
+      "nama": "tangkisan_4",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kelancaran_segmen",
+          "nama": "Kekasaran lintasan pergelangan tangan (jerk ternormalisasi)",
+          "satuan": "rasio",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 2.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Rata-rata norma turunan ketiga posisi pergelangan tangan ternormalisasi torso, dibagi kecepatan rata-rata segmen. Nilai besar berarti gerakan tersendat."
+        },
+        {
+          "id": "kembali_ke_posisi_awal",
+          "nama": "Jarak posisi akhir segmen ke posisi awal segmen",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 0.3,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Jarak pergelangan tangan (dan pinggul) pada frame terakhir vs frame pertama segmen / torso."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.25,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR — modul tongkat belum ada."
+        }
+      ]
+    }
+  ],
+  "ambang": {
+    "coverage_minimum": 0.75,
+    "share_minimum_deklarasi": 0.5,
+    "confidence_segmen_minimum": 0.4
+  }
+}

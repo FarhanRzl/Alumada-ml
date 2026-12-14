@@ -1,0 +1,114 @@
+{
+  "ambang": {
+    "vis_min": 0.5
+  },
+  "sumber_bukti": [
+    "kandidat & run: spike_analysis.csv Stage 3 (dev > max(6*sigma_MAD, 2 px))",
+    "bukti piksel: candidate_pixel_validation.csv (kolom di_dalam_siluet)",
+    "spike_terisolasi: kelas off-body 15.2% vs baseline <=1.1% (Stage 3)"
+  ],
+  "n_rows": 7200,
+  "label_counts": {
+    "tidak_terdeteksi": 0,
+    "anomali": 95,
+    "vis_rendah": 259,
+    "kandidat_lemah": 562,
+    "ok": 6284
+  },
+  "label_pct": {
+    "tidak_terdeteksi": 0.0,
+    "anomali": 1.319,
+    "vis_rendah": 3.597,
+    "kandidat_lemah": 7.806,
+    "ok": 87.278
+  },
+  "n_run_total": 192,
+  "n_run_keras": 8,
+  "run_keras": [
+    {
+      "klip": "series_01",
+      "landmark": "right_elbow",
+      "run_id": 29,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 201,
+      "frame_akhir": 208
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_elbow",
+      "run_id": 4,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 230,
+      "frame_akhir": 235
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 18,
+      "run_len": 5,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 202,
+      "frame_akhir": 207
+    },
+    {
+      "klip": "series_02",
+      "landmark": "left_wrist",
+      "run_id": 23,
+      "run_len": 6,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 273,
+      "frame_akhir": 282
+    },
+    {
+      "klip": "series_02",
+      "landmark": "right_elbow",
+      "run_id": 31,
+      "run_len": 6,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 274,
+      "frame_akhir": 281
+    },
+    {
+      "klip": "series_02",
+      "landmark": "right_elbow",
+      "run_id": 32,
+      "run_len": 9,
+      "n_offbody": 1,
+      "n_terisolasi": 0,
+      "frame_awal": 285,
+      "frame_akhir": 295
+    },
+    {
+      "klip": "series_03",
+      "landmark": "left_elbow",
+      "run_id": 6,
+      "run_len": 35,
+      "n_offbody": 12,
+      "n_terisolasi": 17,
+      "frame_awal": 225,
+      "frame_akhir": 266
+    },
+    {
+      "klip": "series_04",
+      "landmark": "right_wrist",
+      "run_id": 48,
+      "run_len": 24,
+      "n_offbody": 2,
+      "n_terisolasi": 0,
+      "frame_awal": 201,
+      "frame_akhir": 232
+    }
+  ],
+  "catatan": [
+    "koordinat raw TIDAK diubah — hanya flag",
+    "unit cacat = run (klaster); bukti keras dipropagasi ke seluruh run",
+    "run_id dihitung per klip x landmark (tidak unik lintas klip)"
+  ]
+}

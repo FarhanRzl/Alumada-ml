@@ -1,0 +1,155 @@
+{
+  "clip": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset01/clips/series_01.mp4",
+  "n_frame_diminta": 300,
+  "ambang_visibility": 0.5,
+  "baseline": "IMAGE",
+  "catatan": [
+    "detection rate / visibility BUKAN akurasi posisi landmark",
+    "jitter = median |Δ(x,y)| antarframe pada landmark yang terdeteksi",
+    "roi_enabled harus sama di semua konfigurasi agar perbandingan sah",
+    "hasil satu klip satu rentang frame; replikasi di 4 klip sebelum menyimpulkan"
+  ],
+  "hasil": {
+    "lite_video": {
+      "pose_rate": 0.99,
+      "n_frame": 300,
+      "n_terdeteksi": 297,
+      "fps_proses": 34.93,
+      "detik_proses": 8.59,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "frames_rechecked": 0,
+      "frames_recovered": 0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "vis": {
+        "left_elbow": 1.0,
+        "right_elbow": 0.9899,
+        "left_wrist": 1.0,
+        "right_wrist": 0.9731,
+        "left_shoulder": 1.0,
+        "right_shoulder": 1.0,
+        "left_hip": 1.0,
+        "right_hip": 1.0
+      },
+      "jitter": {
+        "jitter_px": 1.183,
+        "jitter_frac_h": 0.00092,
+        "spike_rate": 0.13393,
+        "per_landmark": {
+          "left_elbow_jitter_px": 2.004,
+          "right_elbow_jitter_px": 1.315,
+          "left_wrist_jitter_px": 2.342,
+          "right_wrist_jitter_px": 1.491,
+          "left_shoulder_jitter_px": 0.811,
+          "right_shoulder_jitter_px": 0.903,
+          "left_hip_jitter_px": 0.711,
+          "right_hip_jitter_px": 0.664
+        }
+      },
+      "konfigurasi": {
+        "running_mode": "VIDEO",
+        "model_variant": "lite",
+        "roi_enabled": false,
+        "max_frames": 300,
+        "max_side": 720,
+        "stride": 1
+      }
+    },
+    "full_video": {
+      "pose_rate": 1.0,
+      "n_frame": 300,
+      "n_terdeteksi": 300,
+      "fps_proses": 32.35,
+      "detik_proses": 9.27,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "frames_rechecked": 0,
+      "frames_recovered": 0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "vis": {
+        "left_elbow": 0.9233,
+        "right_elbow": 0.9833,
+        "left_wrist": 0.9267,
+        "right_wrist": 0.98,
+        "left_shoulder": 1.0,
+        "right_shoulder": 1.0,
+        "left_hip": 1.0,
+        "right_hip": 1.0
+      },
+      "jitter": {
+        "jitter_px": 0.97,
+        "jitter_frac_h": 0.00076,
+        "spike_rate": 0.14799,
+        "per_landmark": {
+          "left_elbow_jitter_px": 1.17,
+          "right_elbow_jitter_px": 1.136,
+          "left_wrist_jitter_px": 1.842,
+          "right_wrist_jitter_px": 1.276,
+          "left_shoulder_jitter_px": 0.813,
+          "right_shoulder_jitter_px": 0.799,
+          "left_hip_jitter_px": 0.575,
+          "right_hip_jitter_px": 0.581
+        }
+      },
+      "konfigurasi": {
+        "running_mode": "VIDEO",
+        "model_variant": "full",
+        "roi_enabled": false,
+        "max_frames": 300,
+        "max_side": 720,
+        "stride": 1
+      }
+    },
+    "heavy_video": {
+      "pose_rate": 1.0,
+      "n_frame": 300,
+      "n_terdeteksi": 300,
+      "fps_proses": 15.48,
+      "detik_proses": 19.38,
+      "camera_mode": "moving",
+      "static_shift_px": 20.0,
+      "frames_rechecked": 0,
+      "frames_recovered": 0,
+      "warnings": [
+        "diklaim static tapi pergeseran terukur 20.00 px > 1.5 px -> mode bergeser ke 'moving'"
+      ],
+      "vis": {
+        "left_elbow": 0.9967,
+        "right_elbow": 1.0,
+        "left_wrist": 1.0,
+        "right_wrist": 0.9567,
+        "left_shoulder": 1.0,
+        "right_shoulder": 1.0,
+        "left_hip": 1.0,
+        "right_hip": 1.0
+      },
+      "jitter": {
+        "jitter_px": 0.9,
+        "jitter_frac_h": 0.0007,
+        "spike_rate": 0.17015,
+        "per_landmark": {
+          "left_elbow_jitter_px": 1.036,
+          "right_elbow_jitter_px": 1.023,
+          "left_wrist_jitter_px": 1.74,
+          "right_wrist_jitter_px": 1.18,
+          "left_shoulder_jitter_px": 0.772,
+          "right_shoulder_jitter_px": 0.634,
+          "left_hip_jitter_px": 0.546,
+          "right_hip_jitter_px": 0.56
+        }
+      },
+      "konfigurasi": {
+        "running_mode": "VIDEO",
+        "model_variant": "heavy",
+        "roi_enabled": false,
+        "max_frames": 300,
+        "max_side": 720,
+        "stride": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+clip,movement_id,label_asesor,skor_asesor,catatan,asesor_id,tanggal
+series_01,1,seri1,4,"sikap awal jelas, siku kurang tekuk",A1,2026-12-05
+series_01,2,seri1,3,"tempo terlalu cepat dibanding standar",A1,2026-12-05
+series_01,3,seri1,4,"kuda-kuda cukup dalam",A1,2026-12-05
+series_01,4,seri1,5,"kembali ke sikap awal rapi",A1,2026-12-05
+series_02,1,seri1,3,"tangkisan kurang tegas",A2,2026-12-05
+series_02,2,seri1,3,"perpindahan kaki tidak selesai",A2,2026-12-05
+series_02,3,seri1,2,"torso terlalu membungkuk",A2,2026-12-05
+series_02,4,seri1,3,"gerakan tersendat di akhir",A2,2026-12-05
+# CATATAN — hapus baris ini dan semua baris berawalan # sebelum dipakai.
+# 1. movement_id 1..4. Kosongkan atau tulis 0 untuk penilaian tingkat KLIP
+#    (kompatibel dengan berkas asesor lama yang hanya punya satu skor per klip).
+# 2. skor_asesor 1..5. 5 = sesuai kriteria penuh; 1 = tidak sesuai.
+#    Skor di luar 1..5 dibuang DAN dilaporkan jumlahnya oleh skrip validasi.
+# 3. label_asesor harus salah satu kelas yang ada di data (seri1..seri4).
+#    Baris dengan label lain dibuang dan dilaporkan.
+# 4. asesor_id WAJIB bila ada lebih dari satu penilai. ICC butuh dua penilai
+#    independen pada klip yang sama; tanpa id, dua penilai tidak bisa dipisahkan.
+# 5. Penilai TIDAK melihat hasil sistem sebelum mengisi. Kalau melihat, angka
+#    kesepakatan menjadi artefak.
+# 6. Minimal 30 klip berpasangan sebelum angka MAE/ICC boleh dilaporkan.

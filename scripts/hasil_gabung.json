@@ -1,0 +1,89 @@
+{
+ "klip": 68,
+ "baris": 521,
+ "klip_dengan_4_gerak": 44,
+ "klip_dengan_8_gerak": 24,
+ "gerak_total": 368,
+ "gerak_per_seri": {
+  "s1": 92,
+  "s2": 92,
+  "s3": 92,
+  "s4": 92
+ },
+ "durasi_total_s": 2481.2,
+ "durasi_gerak_s": 1116.4,
+ "pangsa_gerak": 0.45,
+ "gerak_panjang_f": {
+  "median": 81,
+  "p10": 60,
+  "p90": 150,
+  "max": 255
+ },
+ "gerak_lebih_48f": 0.978,
+ "non_gerak": {
+  "persiapan": {
+   "n": 68,
+   "median_s": 10.9,
+   "total_s": 916.7
+  },
+  "transisi": {
+   "n": 31,
+   "median_s": 4.3,
+   "total_s": 153.6
+  },
+  "penutupan": {
+   "n": 54,
+   "median_s": 4.8,
+   "total_s": 294.5
+  }
+ },
+ "label": {
+  "persiapan": 68,
+  "s1_g1": 23,
+  "s1_g2": 23,
+  "s1_g3": 23,
+  "s1_g4": 23,
+  "transisi": 31,
+  "penutupan": 54,
+  "s2_g1": 23,
+  "s2_g2": 23,
+  "s2_g3": 23,
+  "s2_g4": 23,
+  "s3_g1": 23,
+  "s3_g2": 23,
+  "s3_g3": 23,
+  "s3_g4": 23,
+  "s4_g1": 23,
+  "s4_g2": 23,
+  "s4_g3": 23,
+  "s4_g4": 23
+ },
+ "batas_interior": 453,
+ "batas_tepat_detik": 132,
+ "batas_tepat_setengah_detik": 212,
+ "puncak_gerak_manifest": {
+  "total": 950,
+  "per_gerak_median": 2.5,
+  "per_gerak_min": 1.0,
+  "per_gerak_max": 7.0
+ },
+ "ujung_dijepit": {
+  "D01_seri4": 0.001,
+  "D02_seri4": 0.02,
+  "D03_seri4": 0.001,
+  "D04_seri4": 0.008,
+  "D05_seri4": 0.023,
+  "D07_seri4": 0.001,
+  "D08_seri4": 0.219,
+  "WA_2026-11-26_1021_seri4": 0.001,
+  "WA_2026-11-26_1022_seri4": 0.001,
+  "WA_2026-11-26_1910_seri4": 0.044,
+  "WA_2026-11-27_0911_seri4": 0.005,
+  "WA_2026-11-28_0743_seri4": 0.022,
+  "WA_2026-11-28_0839_seri4": 0.019
+ },
+ "galat": [],
+ "peringatan": [
+  "13 klip: ujung digeser ke durasi stream (max 0.219 s) — anotator memakai durasi kontainer"
+ ]
+}

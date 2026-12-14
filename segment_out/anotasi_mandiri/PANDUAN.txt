@@ -1,0 +1,99 @@
+PANDUAN ANOTASI BATAS GERAKAN (mandiri)
+=======================================
+
+TUJUAN
+  Menandai batas tiap gerakan di video, TANPA melihat batas
+  draf AI. Jangan buka segment_out/batas.csv sebelum selesai.
+
+ATURAN
+1. Tiap baris = satu potongan kontigu. selesai_s baris ke-i
+   HARUS sama dengan mulai_s baris ke-(i+1). Tanpa celah,
+   tanpa tumpang tindih.
+2. Baris pertama mulai_s = 0. Baris terakhir selesai_s =
+   durasi klip (lihat kolom durasi di bawah).
+3. Label sah:
+     non-gerakan: persiapan, transisi, penutupan
+     gerakan    : s<N>_g<1..4>, dengan N = nomor seri klip
+   Gunakan huruf kecil, tanpa spasi.
+4. keyakinan: tinggi | sedang | rendah. Tulis 'rendah' kalau
+   Anda ragu -- baris ragu tidak boleh tampil sekuat baris
+   yakin, dan itu diukur, bukan dihias.
+5. Resolusi boleh 0,1 s; grid 0,1 s sudah 4,7x lebih halus
+   dari toleransi sebenarnya (0,47 s pada gerakan median).
+
+DEFINISI 'SATU GERAKAN'
+  Satu gerakan = satu unit yang dinilai rubrik, mulai saat
+  tubuh mulai bergerak menuju bentuk gerakan itu dan berakhir
+  saat bentuknya selesai (sebelum persiapan gerakan berikut).
+  Kalau ragu antara dua batas, pilih yang lebih lebar dan
+  tulis keyakinan=rendah.
+
+DAFTAR KLIP (durasi s)
+  D01_seri1        66.862  seri1
+  D01_seri2        47.674  seri2
+  D01_seri3        48.834  seri3
+  D01_seri4        59.560  seri4
+  D02_seri1        42.480  seri1
+  D02_seri2        29.146  seri2
+  D02_seri3        24.293  seri3
+  D02_seri4        28.061  seri4
+  D03_seri1        44.033  seri1
+  D03_seri2        28.300  seri2
+  D03_seri3        21.166  seri3
+  D03_seri4        20.799  seri4
+  D04_seri1        44.006  seri1
+  D04_seri2        32.084  seri2
+  D04_seri3        39.481  seri3
+  D04_seri4        43.782  seri4
+  D05_seri1        59.596  seri1
+  D05_seri2        43.342  seri2
+  D05_seri3        48.565  seri3
+  D05_seri4        51.438  seri4
+  D07_seri1        38.970  seri1
+  D07_seri2        27.507  seri2
+  D07_seri3        36.311  seri3
+  D07_seri4        39.098  seri4
+  D08_seri1        21.994  seri1
+  D08_seri2        22.162  seri2
+  D08_seri3        24.706  seri3
+  D08_seri4        16.035  seri4
+  WA_2026-11-26_1021_seri1   61.351  seri1
+  WA_2026-11-26_1021_seri2   44.988  seri2
+  WA_2026-11-26_1021_seri3   57.518  seri3
+  WA_2026-11-26_1021_seri4   38.223  seri4
+  WA_2026-11-26_1022_seri1   48.764  seri1
+  WA_2026-11-26_1022_seri2   55.662  seri2
+  WA_2026-11-26_1022_seri3   46.321  seri3
+  WA_2026-11-26_1022_seri4   37.290  seri4
+  WA_2026-11-26_1910_seri1   30.362  seri1
+  WA_2026-11-26_1910_seri2   18.097  seri2
+  WA_2026-11-26_1910_seri3   24.329  seri3
+  WA_2026-11-26_1910_seri4   20.063  seri4
+  WA_2026-11-27_0911_seri1   54.567  seri1
+  WA_2026-11-27_0911_seri2   36.675  seri2
+  WA_2026-11-27_0911_seri3   51.946  seri3
+  WA_2026-11-27_0911_seri4   39.039  seri4
+  WA_2026-11-27_0931_seri1   46.915  seri1
+  WA_2026-11-27_0931_seri2   21.296  seri2
+  WA_2026-11-27_0931_seri3   30.990  seri3
+  WA_2026-11-27_0931_seri4   37.067  seri4
+  WA_2026-11-27_1310_seri1   34.496  seri1
+  WA_2026-11-27_1310_seri2   17.631  seri2
+  WA_2026-11-27_1310_seri3   28.563  seri3
+  WA_2026-11-27_1310_seri4   19.998  seri4
+  WA_2026-11-28_0743_seri1   46.080  seri1
+  WA_2026-11-28_0743_seri2   27.565  seri2
+  WA_2026-11-28_0743_seri3   33.940  seri3
+  WA_2026-11-28_0743_seri4   27.775  seri4
+  WA_2026-11-28_0839_seri1   43.613  seri1
+  WA_2026-11-28_0839_seri2   24.511  seri2
+  WA_2026-11-28_0839_seri3   27.084  seri3
+  WA_2026-11-28_0839_seri4   23.938  seri4
+  WA_2026-11-28_1820_seri1   43.543  seri1
+  WA_2026-11-28_1820_seri2   24.265  seri2
+  WA_2026-11-28_1820_seri3   29.318  seri3
+  WA_2026-11-28_1820_seri4   19.995  seri4
+  WA_2026-11-28_1821_seri1   49.768  seri1
+  WA_2026-11-28_1821_seri2   30.775  seri2
+  WA_2026-11-28_1821_seri3   38.149  seri3
+  WA_2026-11-28_1821_seri4   38.478  seri4

@@ -1,0 +1,17 @@
+clip,series,movement_id,praktisi_id,lokasi,urutan_dalam_sesi,resolusi,fps_asli,jarak_kamera_m,sudut_kamera_deg,tinggi_kamera_m,pencahayaan,kesalahan_disengaja,label_benar,skor_asesor,catatan
+seri1_g1_p1_L1,seri1,1,P1,L1,3,720x1280,30,3.5,0,1.2,dalam,,seri1,,
+seri1_g2_p1_L1,seri1,2,P1,L1,1,720x1280,30,3.5,0,1.2,dalam,,seri1,,
+seri1_g3_p1_L1,seri1,3,P1,L1,4,720x1280,30,3.5,0,1.2,dalam,kuda_kuda_sempit,seri1,,
+seri1_g4_p1_L1,seri1,4,P1,L1,2,720x1280,30,3.5,0,1.2,dalam,,seri1,,
+# CATATAN — hapus baris berawalan # sebelum dipakai.
+# 1. Satu baris = satu BERKAS = satu GERAKAN. Jangan satu berkas berisi 4 gerakan.
+# 2. urutan_dalam_sesi WAJIB DIACAK tiap sesi. Kalau selalu 1,2,3,4, baseline
+#    "tebak = urutan rekam" kembali 1.000 dan keunggulan model tidak terbukti.
+# 3. resolusi & fps_asli: angka MENTAH dari ffprobe, bukan hasil autorotate.
+#    Jalankan scripts/stage8_guard_orientation.py --dir <folder> sebelum ekstraksi.
+# 4. kesalahan_disengaja: kosong = pelaksanaan standar. Isi SATU kode kesalahan
+#    saja per klip (mis. kuda_kuda_sempit, siku_terlalu_lurus, tempo_terlalu_cepat).
+#    Dua kesalahan sekaligus membuat penyebab tidak bisa diatribusikan.
+# 5. praktisi_id WAJIB. Satu praktisi tidak boleh muncul di train DAN holdout.
+# 6. label_benar & skor_asesor diisi asesor SETELAH rekaman, bukan saat rekam.
+#    Format skor mengikuti 07-validasi/kontrak-asesor.csv (1..5).

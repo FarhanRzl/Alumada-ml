@@ -1,0 +1,38 @@
+{
+ "L96_S16": {
+  "muat_penuh": 0.606,
+  "cakupan": 1.0,
+  "window": 4278,
+  "per_klip": 63.0
+ },
+ "L128_S16": {
+  "muat_penuh": 0.793,
+  "cakupan": 1.0,
+  "window": 4142,
+  "per_klip": 61.0
+ },
+ "L150_S25": {
+  "muat_penuh": 0.842,
+  "cakupan": 1.0,
+  "window": 2603,
+  "per_klip": 38.0
+ },
+ "L160_S16": {
+  "muat_penuh": 0.889,
+  "cakupan": 1.0,
+  "window": 4006,
+  "per_klip": 59.0
+ },
+ "L128_S32": {
+  "muat_penuh": 0.764,
+  "cakupan": 1.0,
+  "window": 2084,
+  "per_klip": 31.0
+ },
+ "L150_S30": {
+  "muat_penuh": 0.856,
+  "cakupan": 1.0,
+  "window": 2176,
+  "per_klip": 32.0
+ }
+}

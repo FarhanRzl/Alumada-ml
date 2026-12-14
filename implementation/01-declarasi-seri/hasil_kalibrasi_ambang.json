@@ -1,0 +1,140 @@
+{
+  "n_klip": 16,
+  "share_declared_semua": {
+    "min": 0.2667,
+    "median": 0.4333,
+    "max": 0.7148
+  },
+  "klip_benar": {
+    "n": 11,
+    "min": 0.3752,
+    "median": 0.5575,
+    "max": 0.7148
+  },
+  "klip_salah": {
+    "n": 5,
+    "min": 0.2667,
+    "median": 0.3117,
+    "max": 0.3934
+  },
+  "terpisah": false,
+  "tabel": [
+    {
+      "ambang": 0.0,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.05,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.1,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.15,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.2,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.25,
+      "benar_lolos": 11,
+      "salah_lolos": 5,
+      "akurasi_sistem": 0.6875,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.3,
+      "benar_lolos": 11,
+      "salah_lolos": 4,
+      "akurasi_sistem": 0.7333,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.35,
+      "benar_lolos": 11,
+      "salah_lolos": 1,
+      "akurasi_sistem": 0.9167,
+      "benar_ditolak": 0
+    },
+    {
+      "ambang": 0.4,
+      "benar_lolos": 10,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 1
+    },
+    {
+      "ambang": 0.45,
+      "benar_lolos": 8,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 3
+    },
+    {
+      "ambang": 0.5,
+      "benar_lolos": 6,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 5
+    },
+    {
+      "ambang": 0.55,
+      "benar_lolos": 6,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 5
+    },
+    {
+      "ambang": 0.6,
+      "benar_lolos": 4,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 7
+    },
+    {
+      "ambang": 0.65,
+      "benar_lolos": 2,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 9
+    },
+    {
+      "ambang": 0.7,
+      "benar_lolos": 1,
+      "salah_lolos": 0,
+      "akurasi_sistem": 1.0,
+      "benar_ditolak": 10
+    },
+    {
+      "ambang": 0.75,
+      "benar_lolos": 0,
+      "salah_lolos": 0,
+      "akurasi_sistem": null,
+      "benar_ditolak": 11
+    }
+  ],
+  "catatan": [
+    "Diukur dari hasil_konfusi_{val,test}.json, n kecil: satu klip menggeser ambang.",
+    "Ambang ini milik MODEL SERI (4 kelas). Model per gerakan (16 kelas) punya sebaran share berbeda -- kalibrasi ulang setelah model itu ada.",
+    "Jangan tanam angka ini di Go; simpan di model_config.json supaya bisa diubah tanpa rebuild."
+  ]
+}

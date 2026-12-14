@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arn-demo"
+version = "0.1.0"
+description = "Human action recognition untuk video apa pun: format bebas, label bebas, durasi bebas"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "av>=12.0",
+]
+
+[project.optional-dependencies]
+# Backend model (CPU wheel resmi: --index-url https://download.pytorch.org/whl/cpu)
+torch = ["torch>=2.4", "torchvision>=0.19"]
+hf = ["transformers>=4.57"]
+ui = ["gradio>=5.0"]
+url = ["yt-dlp>=2024.1"]
+all = ["arn-demo[torch,hf,ui,url]"]
+
+[project.scripts]
+arn = "arn.cli:main"
+
+[tool.setuptools]
+packages = ["arn"]

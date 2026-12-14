@@ -1,0 +1,23 @@
+{
+ "seri1_vs_seri3": {
+  "n": 184,
+  "kelas": 2,
+  "acc": 0.777,
+  "peluang": 0.5,
+  "null_p95": 0.571
+ },
+ "g4_vs_lain": {
+  "n": 368,
+  "kelas": 2,
+  "acc": 0.829,
+  "peluang": 0.5,
+  "null_p95": 0.674
+ },
+ "g4_vs_lain_s1_3": {
+  "n": 276,
+  "kelas": 2,
+  "acc": 0.88,
+  "peluang": 0.5,
+  "null_p95": 0.681
+ }
+}

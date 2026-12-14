@@ -1,0 +1,218 @@
+{
+  "sumber": "4 SILABUS & MODUL PENGGUNAAN TONGKAT BORGOL POLRI (GADA PRATAMA).pdf",
+  "halaman_pdf": "baris 181-218 (Bagian e. Langkah dan gerakan Drill tongkat Polri)",
+  "dasar_hukum": "KEP/54/I/2023 tanggal 16 Januari 2023",
+  "catatan": "Setiap seri berisi 4 gerakan yang dihitung/diucapkan (aba-aba hitungan). Gerakan diulang dalam siklus 1-2-3-4, bukan dilakukan sekali.",
+  "kategori": {
+    "tangkis": "gerakan menahan/menangkis (defensif)",
+    "pukul": "gerakan menyerang (ofensif)"
+  },
+  "gerakan": [
+    {
+      "kode": "s1_g1",
+      "seri": "seri1",
+      "urutan": 1,
+      "kategori": "tangkis",
+      "nama": "tangkisan luar bawah",
+      "proteksi": "kaki kanan",
+      "kuda_kuda": "segitiga kanan depan, rendah",
+      "pegangan": "satu tangan (kanan), ujung leter T",
+      "kutipan": "(1) Langsung bergerak maju kedepan dengan membentuk Tangkisan luar bawah untuk melindungi kaki kanan, posisi tongkat sejajar dengan lengan, tangan kanan memegang ujung leter T, kaki kanan maju satu langkah, kuda-kuda segitiga rendah depan."
+    },
+    {
+      "kode": "s1_g2",
+      "seri": "seri1",
+      "urutan": 2,
+      "kategori": "tangkis",
+      "nama": "tangkisan arah dalam",
+      "proteksi": "rusuk kiri",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(2) Kaki kiri melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kiri depan dan tangan kanan yang memegang tongkat melakukan tangkisan arah dalam untuk melindungi rusuk sebelah kiri."
+    },
+    {
+      "kode": "s1_g3",
+      "seri": "seri1",
+      "urutan": 3,
+      "kategori": "tangkis",
+      "nama": "tangkisan arah luar",
+      "proteksi": "rusuk kanan",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(3) Kaki kanan melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kanan depan dan tangan kanan yang memegang tongkat melakukan tangkisan arah luar untuk melindungi rusuk sebelah kanan."
+    },
+    {
+      "kode": "s1_g4",
+      "seri": "seri1",
+      "urutan": 4,
+      "kategori": "tangkis",
+      "nama": "tangkisan arah atas",
+      "proteksi": "kepala",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(4) Kaki kiri melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kiri depan dan tangan kanan yang memegang tongkat melakukan tangkisan arah atas untuk melindungi kepala."
+    },
+
+    {
+      "kode": "s2_g1",
+      "seri": "seri2",
+      "urutan": 1,
+      "kategori": "pukul",
+      "nama": "pukulan lurus depan",
+      "target": "ulu hati",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(1) Langsung kaki kiri melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kiri depan dan tangan kanan yang membawa tongkat langsung melakukan pukulan lurus depan arah uluhati."
+    },
+    {
+      "kode": "s2_g2",
+      "seri": "seri2",
+      "urutan": 2,
+      "kategori": "pukul",
+      "nama": "pukulan leher kiri",
+      "target": "leher lawan sebelah kiri",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(2) Kaki kanan melangkah kedepan dengan membentuk kuda-kuda segitiga/kanan depan dan tangan kanan yang membawa tongkat melakukan pukulan arah leher lawan sebelah kiri."
+    },
+    {
+      "kode": "s2_g3",
+      "seri": "seri2",
+      "urutan": 3,
+      "kategori": "pukul",
+      "nama": "pukulan leher kanan",
+      "target": "leher lawan sebelah kanan",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(3) Kaki kiri melangkah kedepan dengan membentuk kuda-kuda segitiga/kiri depan dan tangan kanan yang membawa tongkat melakukan pukulan arah leher lawan sebelah kanan."
+    },
+    {
+      "kode": "s2_g4",
+      "seri": "seri2",
+      "urutan": 4,
+      "kategori": "pukul",
+      "nama": "pukulan siku",
+      "target": "tumbukan siku dari atas ke bawah",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "satu tangan (kanan)",
+      "kutipan": "(4) Kaki kanan melangkah kedepan dengan membentuk kuda-kuda segitiga/kanan depan dan tangan kanan yang membawa tongkat dengan posisi tongkat lurus dari atas kebawah melakukan pukulan dengan siku seperti menumbuk dengan siku."
+    },
+
+    {
+      "kode": "s3_g1",
+      "seri": "seri3",
+      "urutan": 1,
+      "kategori": "tangkis",
+      "nama": "tangkisan bawah dua tangan",
+      "proteksi": "bawah",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "dua tangan, leter T ke depan",
+      "kutipan": "(1) Pegang tongkat dengan kedua tangan dengan leter T mengarah kedepan dekat dengan ibu jari kanan dan langsung kaki kanan melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kanan depan untuk melakukan tangkisan bawah."
+    },
+    {
+      "kode": "s3_g2",
+      "seri": "seri3",
+      "urutan": 2,
+      "kategori": "tangkis",
+      "nama": "tangkisan rusuk kiri dua tangan",
+      "proteksi": "rusuk kiri",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "dua tangan, kanan di bawah / kiri di atas",
+      "kutipan": "(2) Kaki kiri melangkah maju membentuk kuda-kuda segitiga/kiri depan dan melakukan tangkisan rusuk sebelah kiri dengan posisi kedua tangan memegang tongkat lurus berdiri dengan tangan kanan dibawah dan tangan kiri diatas."
+    },
+    {
+      "kode": "s3_g3",
+      "seri": "seri3",
+      "urutan": 3,
+      "kategori": "tangkis",
+      "nama": "tangkisan rusuk kanan dua tangan",
+      "proteksi": "rusuk kanan",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "dua tangan, kiri di bawah / kanan di atas",
+      "kutipan": "(3) Kaki kanan melangkah maju membentuk kuda-kuda segitiga/kanan depan dan melakukan tangkisan rusuk sebelah kanan dengan posisi kedua tangan memegang tongkat lurus berdiri dengan tangan kiri dibawah dan tangan kanan diatas."
+    },
+    {
+      "kode": "s3_g4",
+      "seri": "seri3",
+      "urutan": 4,
+      "kategori": "tangkis",
+      "nama": "tangkisan atas dua tangan",
+      "proteksi": "kepala",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "dua tangan",
+      "kutipan": "(4) kaki kiri melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kiri depan untuk melakukan tangkisan atas melindungi kepala."
+    },
+
+    {
+      "kode": "s4_g1",
+      "seri": "seri4",
+      "urutan": 1,
+      "kategori": "pukul",
+      "nama": "pukulan leher kanan dua tangan",
+      "target": "leher lawan sebelah kanan",
+      "kuda_kuda": "segitiga kiri depan",
+      "pegangan": "dua tangan, kiri depan / kanan belakang",
+      "kutipan": "(1) Pegang tongkat dengan kedua tangan dengan leter T mengarah kedepan dekat dengan ibu jari kanan dan langsung kaki kiri melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kiri depan untuk melakukan pukulan arah leher lawan sebelah kanan dengan posisi tangan kiri didepan dan tangan kanan dibelakang."
+    },
+    {
+      "kode": "s4_g2",
+      "seri": "seri4",
+      "urutan": 2,
+      "kategori": "pukul",
+      "nama": "pukulan leher kiri dua tangan",
+      "target": "leher lawan sebelah kiri",
+      "kuda_kuda": "segitiga kanan depan",
+      "pegangan": "dua tangan, kanan depan / kiri belakang",
+      "kutipan": "(2) Kaki kanan melangkah maju kedepan dengan membentuk kuda-kuda segitiga/kanan depan untuk melakukan pukulan arah leher lawan sebelah kiri dengan posisi tangan kanan didepan dan tangan kiri dibelakang."
+    },
+    {
+      "kode": "s4_g3",
+      "seri": "seri4",
+      "urutan": 3,
+      "kategori": "pukul",
+      "nama": "sodokan lurus depan",
+      "target": "ulu hati",
+      "kuda_kuda": "kaki kanan depan, dengan loncatan",
+      "pegangan": "dua tangan, kanan depan / kiri belakang",
+      "kutipan": "(3) Merapatkan kaki yang belakang kedepan dan langsung melakukan loncatan dengan posisi kaki kanan depan disertai melakukan sodokan lurus arah uluhati dengan posisi tongkat lurus kedepan dengan tangan kanan didepan dan tangan kiri dibelakang."
+    },
+    {
+      "kode": "s4_g4",
+      "seri": "seri4",
+      "urutan": 4,
+      "kategori": "pukul",
+      "nama": "pukulan atas-bawah memutar",
+      "target": "dari atas ke bawah",
+      "kuda_kuda": "kuda-kuda sejajar, dengan loncatan + putar badan kiri",
+      "pegangan": "dua tangan dirapatkan di ujung tongkat",
+      "kutipan": "(4) Dari gerakan 3 langsung memutar badan arah kiri yang disertai dengan loncatan dan langsung melakukan pukulan dari atas kebawah dengan posisi kedua tangan dirapatkan menggenggam ujung tongkat dengan kaki membentuk kuda kuda sejajar."
+    }
+  ],
+  "ringkasan_per_seri": {
+    "seri1": {
+      "jumlah_gerakan": 4,
+      "kategori_dominan": "tangkis",
+      "ciri": "satu tangan, belum pakai loncatan/putaran",
+      "klaim_skema_lama": "penangkis"
+    },
+    "seri2": {
+      "jumlah_gerakan": 4,
+      "kategori_dominan": "pukul",
+      "ciri": "satu tangan, sasaran leher/ulu hati + siku",
+      "klaim_skema_lama": "pemukul"
+    },
+    "seri3": {
+      "jumlah_gerakan": 4,
+      "kategori_dominan": "tangkis",
+      "ciri": "dua tangan, beda mekanik dari seri1",
+      "klaim_skema_lama": "penangkis"
+    },
+    "seri4": {
+      "jumlah_gerakan": 4,
+      "kategori_dominan": "pukul",
+      "ciri": "dua tangan + loncatan + putar badan",
+      "klaim_skema_lama": "pemukul"
+    }
+  },
+  "verifikasi_klaim_lama": "PDF mengonfirmasi seri1/seri3 = tangkisan dan seri2/seri4 = pukulan, sehingga klaim kategori di SKEMA-LABEL.md benar. Tetapi seri1 dan seri3 BUKAN gerakan yang sama: seri1 satu tangan, seri3 dua tangan. Menggabungkannya jadi satu kelas menghapus perbedaan mekanik yang nyata."
+}

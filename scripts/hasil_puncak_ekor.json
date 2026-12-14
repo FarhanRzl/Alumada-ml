@@ -1,0 +1,623 @@
+{
+  "n_klip": 68,
+  "ekor_frame": 10,
+  "puncak_di_ekor": 2,
+  "maks_global": 2.941,
+  "batas": 5.0,
+  "klip_frame_di_atas_2_4": 1,
+  "total_frame_di_atas_2_4": 3,
+  "per_klip": [
+    {
+      "clip": "series_52",
+      "frames": 600,
+      "maks": 2.941,
+      "puncak_frame": 593,
+      "dari_ekor": true,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 3
+    },
+    {
+      "clip": "series_29",
+      "frames": 1841,
+      "maks": 2.136,
+      "puncak_frame": 723,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_63",
+      "frames": 880,
+      "maks": 2.124,
+      "puncak_frame": 684,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_33",
+      "frames": 1463,
+      "maks": 2.076,
+      "puncak_frame": 935,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_09",
+      "frames": 1321,
+      "maks": 2.051,
+      "puncak_frame": 232,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_21",
+      "frames": 1169,
+      "maks": 2.05,
+      "puncak_frame": 586,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_62",
+      "frames": 728,
+      "maks": 2.045,
+      "puncak_frame": 419,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_37",
+      "frames": 911,
+      "maks": 2.03,
+      "puncak_frame": 48,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_35",
+      "frames": 1390,
+      "maks": 2.026,
+      "puncak_frame": 1302,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_61",
+      "frames": 1306,
+      "maks": 2.018,
+      "puncak_frame": 1013,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_22",
+      "frames": 825,
+      "maks": 2.015,
+      "puncak_frame": 229,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_54",
+      "frames": 827,
+      "maks": 2.004,
+      "puncak_frame": 600,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_10",
+      "frames": 849,
+      "maks": 1.958,
+      "puncak_frame": 496,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_03",
+      "frames": 1465,
+      "maks": 1.953,
+      "puncak_frame": 539,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_34",
+      "frames": 1670,
+      "maks": 1.943,
+      "puncak_frame": 1296,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_02",
+      "frames": 1430,
+      "maks": 1.926,
+      "puncak_frame": 555,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_06",
+      "frames": 874,
+      "maks": 1.908,
+      "puncak_frame": 723,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_23",
+      "frames": 1089,
+      "maks": 1.899,
+      "puncak_frame": 752,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_18",
+      "frames": 1300,
+      "maks": 1.87,
+      "puncak_frame": 498,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_19",
+      "frames": 1457,
+      "maks": 1.865,
+      "puncak_frame": 1236,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_67",
+      "frames": 1144,
+      "maks": 1.861,
+      "puncak_frame": 897,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_47",
+      "frames": 930,
+      "maks": 1.857,
+      "puncak_frame": 439,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_55",
+      "frames": 1018,
+      "maks": 1.85,
+      "puncak_frame": 756,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_12",
+      "frames": 624,
+      "maks": 1.847,
+      "puncak_frame": 171,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_46",
+      "frames": 639,
+      "maks": 1.838,
+      "puncak_frame": 157,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_43",
+      "frames": 1558,
+      "maks": 1.834,
+      "puncak_frame": 989,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_13",
+      "frames": 1320,
+      "maks": 1.829,
+      "puncak_frame": 270,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_24",
+      "frames": 1173,
+      "maks": 1.822,
+      "puncak_frame": 800,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_41",
+      "frames": 1637,
+      "maks": 1.82,
+      "puncak_frame": 998,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_57",
+      "frames": 1308,
+      "maks": 1.817,
+      "puncak_frame": 164,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_30",
+      "frames": 1350,
+      "maks": 1.802,
+      "puncak_frame": 1111,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_44",
+      "frames": 1171,
+      "maks": 1.801,
+      "puncak_frame": 328,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_17",
+      "frames": 1788,
+      "maks": 1.789,
+      "puncak_frame": 174,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_31",
+      "frames": 1726,
+      "maks": 1.772,
+      "puncak_frame": 88,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_20",
+      "frames": 1543,
+      "maks": 1.77,
+      "puncak_frame": 305,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_40",
+      "frames": 602,
+      "maks": 1.77,
+      "puncak_frame": 573,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_27",
+      "frames": 741,
+      "maks": 1.768,
+      "puncak_frame": 490,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_25",
+      "frames": 660,
+      "maks": 1.767,
+      "puncak_frame": 472,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_49",
+      "frames": 1035,
+      "maks": 1.767,
+      "puncak_frame": 768,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_66",
+      "frames": 923,
+      "maks": 1.765,
+      "puncak_frame": 648,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_53",
+      "frames": 1382,
+      "maks": 1.763,
+      "puncak_frame": 262,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_64",
+      "frames": 600,
+      "maks": 1.742,
+      "puncak_frame": 536,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_26",
+      "frames": 665,
+      "maks": 1.738,
+      "puncak_frame": 422,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_36",
+      "frames": 1119,
+      "maks": 1.734,
+      "puncak_frame": 688,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_48",
+      "frames": 1112,
+      "maks": 1.73,
+      "puncak_frame": 884,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_01",
+      "frames": 2006,
+      "maks": 1.728,
+      "puncak_frame": 826,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_45",
+      "frames": 1407,
+      "maks": 1.709,
+      "puncak_frame": 201,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_65",
+      "frames": 1493,
+      "maks": 1.704,
+      "puncak_frame": 251,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_32",
+      "frames": 1147,
+      "maks": 1.701,
+      "puncak_frame": 880,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_11",
+      "frames": 635,
+      "maks": 1.7,
+      "puncak_frame": 402,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_15",
+      "frames": 1184,
+      "maks": 1.7,
+      "puncak_frame": 1183,
+      "dari_ekor": true,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_28",
+      "frames": 481,
+      "maks": 1.696,
+      "puncak_frame": 376,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_51",
+      "frames": 857,
+      "maks": 1.689,
+      "puncak_frame": 645,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_07",
+      "frames": 729,
+      "maks": 1.684,
+      "puncak_frame": 612,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_68",
+      "frames": 1154,
+      "maks": 1.682,
+      "puncak_frame": 1127,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_58",
+      "frames": 735,
+      "maks": 1.666,
+      "puncak_frame": 273,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_14",
+      "frames": 963,
+      "maks": 1.661,
+      "puncak_frame": 419,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_05",
+      "frames": 1274,
+      "maks": 1.65,
+      "puncak_frame": 702,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_04",
+      "frames": 1787,
+      "maks": 1.649,
+      "puncak_frame": 904,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_16",
+      "frames": 1313,
+      "maks": 1.64,
+      "puncak_frame": 843,
+      "dari_ekor": false,
+      "landmark": "left_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_50",
+      "frames": 529,
+      "maks": 1.639,
+      "puncak_frame": 238,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_08",
+      "frames": 842,
+      "maks": 1.627,
+      "puncak_frame": 535,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_59",
+      "frames": 813,
+      "maks": 1.617,
+      "puncak_frame": 625,
+      "dari_ekor": false,
+      "landmark": "right_wrist",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_42",
+      "frames": 1100,
+      "maks": 1.6,
+      "puncak_frame": 417,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_39",
+      "frames": 730,
+      "maks": 1.541,
+      "puncak_frame": 668,
+      "dari_ekor": false,
+      "landmark": "right_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_60",
+      "frames": 718,
+      "maks": 1.536,
+      "puncak_frame": 272,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_56",
+      "frames": 833,
+      "maks": 1.516,
+      "puncak_frame": 289,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    },
+    {
+      "clip": "series_38",
+      "frames": 543,
+      "maks": 1.458,
+      "puncak_frame": 345,
+      "dari_ekor": false,
+      "landmark": "left_ankle",
+      "frame_di_atas_2_4": 0
+    }
+  ]
+}

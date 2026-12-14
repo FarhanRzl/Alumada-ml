@@ -1,0 +1,5 @@
+klip,n_frame_baru,frame_max_baru,pose_rate_baru,n_frame_baseline,frame_max_baseline,left_wrist_dx_median,left_wrist_dx_p95,left_wrist_vis_delta,right_wrist_dx_median,right_wrist_dx_p95,right_wrist_vis_delta,left_elbow_dx_median,left_elbow_dx_p95,left_elbow_vis_delta,right_elbow_dx_median,right_elbow_dx_p95,right_elbow_vis_delta,left_shoulder_dx_median,left_shoulder_dx_p95,left_shoulder_vis_delta,right_shoulder_dx_median,right_shoulder_dx_p95,right_shoulder_vis_delta
+series_01,879,878,1.0,300,299,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+series_02,744,743,1.0,300,299,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+series_03,882,881,1.0,300,299,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+series_04,1122,1121,1.0,300,299,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

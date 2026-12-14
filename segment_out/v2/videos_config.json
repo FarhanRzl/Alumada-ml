@@ -1,0 +1,3973 @@
+{
+  "catatan": [
+    "Satu berkas = SATU seri rekaman; BANYAK segmen = banyak gerakan.",
+    "Batas berasal dari anotasi manual batas.csv (grid 0,1 s).",
+    "expect_seconds = durasi manifest = gerbang anti-tertukar.",
+    "peta_series.csv memetakan series_NN global -> (sesi, gerakan ke-berapa)."
+  ],
+  "classes": [
+    "persiapan",
+    "transisi",
+    "penutupan",
+    "s1_g1",
+    "s1_g2",
+    "s1_g3",
+    "s1_g4",
+    "s2_g1",
+    "s2_g2",
+    "s2_g3",
+    "s2_g4",
+    "s3_g1",
+    "s3_g2",
+    "s3_g3",
+    "s3_g4",
+    "s4_g1",
+    "s4_g2",
+    "s4_g3",
+    "s4_g4"
+  ],
+  "videos": [
+    {
+      "name": "D01_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D01/Drill tongkat seri 1 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 66.862,
+      "durasi_terukur": 66.887,
+      "durasi_stream": 66.862,
+      "rot_display": 0,
+      "location": "D01",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 25.0,
+          "label": "persiapan",
+          "series": "series_01"
+        },
+        {
+          "start": 25.0,
+          "end": 28.0,
+          "label": "s1_g1",
+          "series": "series_02"
+        },
+        {
+          "start": 28.0,
+          "end": 30.8,
+          "label": "s1_g2",
+          "series": "series_03"
+        },
+        {
+          "start": 30.8,
+          "end": 33.5,
+          "label": "s1_g3",
+          "series": "series_04"
+        },
+        {
+          "start": 33.5,
+          "end": 38.0,
+          "label": "s1_g4",
+          "series": "series_05"
+        },
+        {
+          "start": 38.0,
+          "end": 45.8,
+          "label": "transisi",
+          "series": "series_06"
+        },
+        {
+          "start": 45.8,
+          "end": 48.5,
+          "label": "s1_g1",
+          "series": "series_07"
+        },
+        {
+          "start": 48.5,
+          "end": 50.8,
+          "label": "s1_g2",
+          "series": "series_08"
+        },
+        {
+          "start": 50.8,
+          "end": 53.0,
+          "label": "s1_g3",
+          "series": "series_09"
+        },
+        {
+          "start": 53.0,
+          "end": 58.0,
+          "label": "s1_g4",
+          "series": "series_10"
+        },
+        {
+          "start": 58.0,
+          "end": 66.862,
+          "label": "penutupan",
+          "series": "series_11"
+        }
+      ]
+    },
+    {
+      "name": "D01_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D01/Drill tongkat seri 2 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 47.674,
+      "durasi_terukur": 47.691,
+      "durasi_stream": 47.674,
+      "rot_display": 0,
+      "location": "D01",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.8,
+          "label": "persiapan",
+          "series": "series_12"
+        },
+        {
+          "start": 8.8,
+          "end": 11.2,
+          "label": "s2_g1",
+          "series": "series_13"
+        },
+        {
+          "start": 11.2,
+          "end": 13.8,
+          "label": "s2_g2",
+          "series": "series_14"
+        },
+        {
+          "start": 13.8,
+          "end": 16.5,
+          "label": "s2_g3",
+          "series": "series_15"
+        },
+        {
+          "start": 16.5,
+          "end": 22.0,
+          "label": "s2_g4",
+          "series": "series_16"
+        },
+        {
+          "start": 22.0,
+          "end": 28.0,
+          "label": "transisi",
+          "series": "series_17"
+        },
+        {
+          "start": 28.0,
+          "end": 30.8,
+          "label": "s2_g1",
+          "series": "series_18"
+        },
+        {
+          "start": 30.8,
+          "end": 33.0,
+          "label": "s2_g2",
+          "series": "series_19"
+        },
+        {
+          "start": 33.0,
+          "end": 35.8,
+          "label": "s2_g3",
+          "series": "series_20"
+        },
+        {
+          "start": 35.8,
+          "end": 41.2,
+          "label": "s2_g4",
+          "series": "series_21"
+        },
+        {
+          "start": 41.2,
+          "end": 47.674,
+          "label": "penutupan",
+          "series": "series_22"
+        }
+      ]
+    },
+    {
+      "name": "D01_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D01/Drill tongkat seri 3 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 48.834,
+      "durasi_terukur": 48.852,
+      "durasi_stream": 48.834,
+      "rot_display": 0,
+      "location": "D01",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 13.0,
+          "label": "persiapan",
+          "series": "series_23"
+        },
+        {
+          "start": 13.0,
+          "end": 15.8,
+          "label": "s3_g1",
+          "series": "series_24"
+        },
+        {
+          "start": 15.8,
+          "end": 18.2,
+          "label": "s3_g2",
+          "series": "series_25"
+        },
+        {
+          "start": 18.2,
+          "end": 21.0,
+          "label": "s3_g3",
+          "series": "series_26"
+        },
+        {
+          "start": 21.0,
+          "end": 26.2,
+          "label": "s3_g4",
+          "series": "series_27"
+        },
+        {
+          "start": 26.2,
+          "end": 32.0,
+          "label": "transisi",
+          "series": "series_28"
+        },
+        {
+          "start": 32.0,
+          "end": 34.8,
+          "label": "s3_g1",
+          "series": "series_29"
+        },
+        {
+          "start": 34.8,
+          "end": 37.0,
+          "label": "s3_g2",
+          "series": "series_30"
+        },
+        {
+          "start": 37.0,
+          "end": 39.2,
+          "label": "s3_g3",
+          "series": "series_31"
+        },
+        {
+          "start": 39.2,
+          "end": 44.0,
+          "label": "s3_g4",
+          "series": "series_32"
+        },
+        {
+          "start": 44.0,
+          "end": 48.834,
+          "label": "penutupan",
+          "series": "series_33"
+        }
+      ]
+    },
+    {
+      "name": "D01_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D01/Drill tongkat seri 4 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 59.56,
+      "durasi_terukur": 59.56,
+      "durasi_stream": 59.56,
+      "rot_display": 0,
+      "location": "D01",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.2,
+          "label": "persiapan",
+          "series": "series_34"
+        },
+        {
+          "start": 11.2,
+          "end": 14.0,
+          "label": "s4_g1",
+          "series": "series_35"
+        },
+        {
+          "start": 14.0,
+          "end": 16.2,
+          "label": "s4_g2",
+          "series": "series_36"
+        },
+        {
+          "start": 16.2,
+          "end": 18.0,
+          "label": "s4_g3",
+          "series": "series_37"
+        },
+        {
+          "start": 18.0,
+          "end": 24.5,
+          "label": "s4_g4",
+          "series": "series_38"
+        },
+        {
+          "start": 24.5,
+          "end": 28.5,
+          "label": "transisi",
+          "series": "series_39"
+        },
+        {
+          "start": 28.5,
+          "end": 30.5,
+          "label": "s4_g1",
+          "series": "series_40"
+        },
+        {
+          "start": 30.5,
+          "end": 32.5,
+          "label": "s4_g2",
+          "series": "series_41"
+        },
+        {
+          "start": 32.5,
+          "end": 35.0,
+          "label": "s4_g3",
+          "series": "series_42"
+        },
+        {
+          "start": 35.0,
+          "end": 41.2,
+          "label": "s4_g4",
+          "series": "series_43"
+        },
+        {
+          "start": 41.2,
+          "end": 59.56,
+          "label": "penutupan",
+          "series": "series_44"
+        }
+      ]
+    },
+    {
+      "name": "D02_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D02/Drill tongkat seri 1 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 42.48,
+      "durasi_terukur": 42.486,
+      "durasi_stream": 42.48,
+      "rot_display": 0,
+      "location": "D02",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "label": "persiapan",
+          "series": "series_45"
+        },
+        {
+          "start": 15.0,
+          "end": 17.5,
+          "label": "s1_g1",
+          "series": "series_46"
+        },
+        {
+          "start": 17.5,
+          "end": 19.5,
+          "label": "s1_g2",
+          "series": "series_47"
+        },
+        {
+          "start": 19.5,
+          "end": 21.5,
+          "label": "s1_g3",
+          "series": "series_48"
+        },
+        {
+          "start": 21.5,
+          "end": 24.5,
+          "label": "s1_g4",
+          "series": "series_49"
+        },
+        {
+          "start": 24.5,
+          "end": 30.5,
+          "label": "transisi",
+          "series": "series_50"
+        },
+        {
+          "start": 30.5,
+          "end": 33.0,
+          "label": "s1_g1",
+          "series": "series_51"
+        },
+        {
+          "start": 33.0,
+          "end": 35.0,
+          "label": "s1_g2",
+          "series": "series_52"
+        },
+        {
+          "start": 35.0,
+          "end": 37.0,
+          "label": "s1_g3",
+          "series": "series_53"
+        },
+        {
+          "start": 37.0,
+          "end": 39.0,
+          "label": "s1_g4",
+          "series": "series_54"
+        },
+        {
+          "start": 39.0,
+          "end": 42.48,
+          "label": "penutupan",
+          "series": "series_55"
+        }
+      ]
+    },
+    {
+      "name": "D02_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D02/Drill tongkat seri 2 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 29.146,
+      "durasi_terukur": 29.168,
+      "durasi_stream": 29.146,
+      "rot_display": 0,
+      "location": "D02",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.5,
+          "label": "persiapan",
+          "series": "series_56"
+        },
+        {
+          "start": 3.5,
+          "end": 5.8,
+          "label": "s2_g1",
+          "series": "series_57"
+        },
+        {
+          "start": 5.8,
+          "end": 7.8,
+          "label": "s2_g2",
+          "series": "series_58"
+        },
+        {
+          "start": 7.8,
+          "end": 9.8,
+          "label": "s2_g3",
+          "series": "series_59"
+        },
+        {
+          "start": 9.8,
+          "end": 12.2,
+          "label": "s2_g4",
+          "series": "series_60"
+        },
+        {
+          "start": 12.2,
+          "end": 16.8,
+          "label": "transisi",
+          "series": "series_61"
+        },
+        {
+          "start": 16.8,
+          "end": 19.0,
+          "label": "s2_g1",
+          "series": "series_62"
+        },
+        {
+          "start": 19.0,
+          "end": 21.0,
+          "label": "s2_g2",
+          "series": "series_63"
+        },
+        {
+          "start": 21.0,
+          "end": 23.0,
+          "label": "s2_g3",
+          "series": "series_64"
+        },
+        {
+          "start": 23.0,
+          "end": 25.5,
+          "label": "s2_g4",
+          "series": "series_65"
+        },
+        {
+          "start": 25.5,
+          "end": 29.146,
+          "label": "penutupan",
+          "series": "series_66"
+        }
+      ]
+    },
+    {
+      "name": "D02_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D02/Drill tongkat seri 3 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 24.293,
+      "durasi_terukur": 24.293,
+      "durasi_stream": 24.293,
+      "rot_display": 0,
+      "location": "D02",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.5,
+          "label": "persiapan",
+          "series": "series_67"
+        },
+        {
+          "start": 3.5,
+          "end": 5.5,
+          "label": "s3_g1",
+          "series": "series_68"
+        },
+        {
+          "start": 5.5,
+          "end": 7.0,
+          "label": "s3_g2",
+          "series": "series_69"
+        },
+        {
+          "start": 7.0,
+          "end": 8.8,
+          "label": "s3_g3",
+          "series": "series_70"
+        },
+        {
+          "start": 8.8,
+          "end": 11.0,
+          "label": "s3_g4",
+          "series": "series_71"
+        },
+        {
+          "start": 11.0,
+          "end": 15.2,
+          "label": "transisi",
+          "series": "series_72"
+        },
+        {
+          "start": 15.2,
+          "end": 17.0,
+          "label": "s3_g1",
+          "series": "series_73"
+        },
+        {
+          "start": 17.0,
+          "end": 18.8,
+          "label": "s3_g2",
+          "series": "series_74"
+        },
+        {
+          "start": 18.8,
+          "end": 20.8,
+          "label": "s3_g3",
+          "series": "series_75"
+        },
+        {
+          "start": 20.8,
+          "end": 24.293,
+          "label": "s3_g4",
+          "series": "series_76"
+        }
+      ]
+    },
+    {
+      "name": "D02_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D02/Drill tongkat seri 4 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 28.061,
+      "durasi_terukur": 28.081,
+      "durasi_stream": 28.061,
+      "rot_display": 0,
+      "location": "D02",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "label": "persiapan",
+          "series": "series_77"
+        },
+        {
+          "start": 3.2,
+          "end": 5.8,
+          "label": "s4_g1",
+          "series": "series_78"
+        },
+        {
+          "start": 5.8,
+          "end": 7.5,
+          "label": "s4_g2",
+          "series": "series_79"
+        },
+        {
+          "start": 7.5,
+          "end": 9.2,
+          "label": "s4_g3",
+          "series": "series_80"
+        },
+        {
+          "start": 9.2,
+          "end": 12.2,
+          "label": "s4_g4",
+          "series": "series_81"
+        },
+        {
+          "start": 12.2,
+          "end": 15.2,
+          "label": "transisi",
+          "series": "series_82"
+        },
+        {
+          "start": 15.2,
+          "end": 16.8,
+          "label": "s4_g1",
+          "series": "series_83"
+        },
+        {
+          "start": 16.8,
+          "end": 17.8,
+          "label": "s4_g2",
+          "series": "series_84"
+        },
+        {
+          "start": 17.8,
+          "end": 18.8,
+          "label": "s4_g3",
+          "series": "series_85"
+        },
+        {
+          "start": 18.8,
+          "end": 21.8,
+          "label": "s4_g4",
+          "series": "series_86"
+        },
+        {
+          "start": 21.8,
+          "end": 28.061,
+          "label": "penutupan",
+          "series": "series_87"
+        }
+      ]
+    },
+    {
+      "name": "D03_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D03/Drill tongkat seri 1 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 44.033,
+      "durasi_terukur": 44.033,
+      "durasi_stream": 44.033,
+      "rot_display": -90,
+      "location": "D03",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.8,
+          "label": "persiapan",
+          "series": "series_88"
+        },
+        {
+          "start": 22.8,
+          "end": 26.0,
+          "label": "s1_g1",
+          "series": "series_89"
+        },
+        {
+          "start": 26.0,
+          "end": 28.8,
+          "label": "s1_g2",
+          "series": "series_90"
+        },
+        {
+          "start": 28.8,
+          "end": 31.5,
+          "label": "s1_g3",
+          "series": "series_91"
+        },
+        {
+          "start": 31.5,
+          "end": 36.5,
+          "label": "s1_g4",
+          "series": "series_92"
+        },
+        {
+          "start": 36.5,
+          "end": 44.033,
+          "label": "penutupan",
+          "series": "series_93"
+        }
+      ]
+    },
+    {
+      "name": "D03_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D03/Drill tongkat seri 2 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 28.3,
+      "durasi_terukur": 28.3,
+      "durasi_stream": 28.3,
+      "rot_display": -90,
+      "location": "D03",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.2,
+          "label": "persiapan",
+          "series": "series_94"
+        },
+        {
+          "start": 4.2,
+          "end": 8.8,
+          "label": "s2_g1",
+          "series": "series_95"
+        },
+        {
+          "start": 8.8,
+          "end": 11.8,
+          "label": "s2_g2",
+          "series": "series_96"
+        },
+        {
+          "start": 11.8,
+          "end": 14.8,
+          "label": "s2_g3",
+          "series": "series_97"
+        },
+        {
+          "start": 14.8,
+          "end": 21.8,
+          "label": "s2_g4",
+          "series": "series_98"
+        },
+        {
+          "start": 21.8,
+          "end": 28.3,
+          "label": "penutupan",
+          "series": "series_99"
+        }
+      ]
+    },
+    {
+      "name": "D03_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D03/Drill tongkat seri 3 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 21.166,
+      "durasi_terukur": 21.166,
+      "durasi_stream": 21.166,
+      "rot_display": -90,
+      "location": "D03",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.2,
+          "label": "persiapan",
+          "series": "series_100"
+        },
+        {
+          "start": 4.2,
+          "end": 6.8,
+          "label": "s3_g1",
+          "series": "series_101"
+        },
+        {
+          "start": 6.8,
+          "end": 8.8,
+          "label": "s3_g2",
+          "series": "series_102"
+        },
+        {
+          "start": 8.8,
+          "end": 11.0,
+          "label": "s3_g3",
+          "series": "series_103"
+        },
+        {
+          "start": 11.0,
+          "end": 15.8,
+          "label": "s3_g4",
+          "series": "series_104"
+        },
+        {
+          "start": 15.8,
+          "end": 21.166,
+          "label": "penutupan",
+          "series": "series_105"
+        }
+      ]
+    },
+    {
+      "name": "D03_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D03/Drill tongkat seri 4 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 20.799,
+      "durasi_terukur": 20.799,
+      "durasi_stream": 20.799,
+      "rot_display": 0,
+      "location": "D03",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.8,
+          "label": "persiapan",
+          "series": "series_106"
+        },
+        {
+          "start": 4.8,
+          "end": 9.2,
+          "label": "s4_g1",
+          "series": "series_107"
+        },
+        {
+          "start": 9.2,
+          "end": 12.8,
+          "label": "s4_g2",
+          "series": "series_108"
+        },
+        {
+          "start": 12.8,
+          "end": 16.5,
+          "label": "s4_g3",
+          "series": "series_109"
+        },
+        {
+          "start": 16.5,
+          "end": 20.799,
+          "label": "s4_g4",
+          "series": "series_110"
+        }
+      ]
+    },
+    {
+      "name": "D04_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D04/Drill tongkat seri 1 (4).mp4",
+      "path_glob": null,
+      "expect_seconds": 44.006,
+      "durasi_terukur": 44.009,
+      "durasi_stream": 44.006,
+      "rot_display": 0,
+      "location": "D04",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 16.5,
+          "label": "persiapan",
+          "series": "series_111"
+        },
+        {
+          "start": 16.5,
+          "end": 19.5,
+          "label": "s1_g1",
+          "series": "series_112"
+        },
+        {
+          "start": 19.5,
+          "end": 22.0,
+          "label": "s1_g2",
+          "series": "series_113"
+        },
+        {
+          "start": 22.0,
+          "end": 24.8,
+          "label": "s1_g3",
+          "series": "series_114"
+        },
+        {
+          "start": 24.8,
+          "end": 29.8,
+          "label": "s1_g4",
+          "series": "series_115"
+        },
+        {
+          "start": 29.8,
+          "end": 33.8,
+          "label": "transisi",
+          "series": "series_116"
+        },
+        {
+          "start": 33.8,
+          "end": 36.0,
+          "label": "s1_g1",
+          "series": "series_117"
+        },
+        {
+          "start": 36.0,
+          "end": 38.2,
+          "label": "s1_g2",
+          "series": "series_118"
+        },
+        {
+          "start": 38.2,
+          "end": 40.8,
+          "label": "s1_g3",
+          "series": "series_119"
+        },
+        {
+          "start": 40.8,
+          "end": 44.006,
+          "label": "s1_g4",
+          "series": "series_120"
+        }
+      ]
+    },
+    {
+      "name": "D04_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D04/Drill tongkat seri 2 (4).mp4",
+      "path_glob": null,
+      "expect_seconds": 32.084,
+      "durasi_terukur": 32.12,
+      "durasi_stream": 32.084,
+      "rot_display": 0,
+      "location": "D04",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": "persiapan",
+          "series": "series_121"
+        },
+        {
+          "start": 5.0,
+          "end": 8.0,
+          "label": "s2_g1",
+          "series": "series_122"
+        },
+        {
+          "start": 8.0,
+          "end": 10.2,
+          "label": "s2_g2",
+          "series": "series_123"
+        },
+        {
+          "start": 10.2,
+          "end": 12.5,
+          "label": "s2_g3",
+          "series": "series_124"
+        },
+        {
+          "start": 12.5,
+          "end": 18.0,
+          "label": "s2_g4",
+          "series": "series_125"
+        },
+        {
+          "start": 18.0,
+          "end": 21.8,
+          "label": "transisi",
+          "series": "series_126"
+        },
+        {
+          "start": 21.8,
+          "end": 24.0,
+          "label": "s2_g1",
+          "series": "series_127"
+        },
+        {
+          "start": 24.0,
+          "end": 26.2,
+          "label": "s2_g2",
+          "series": "series_128"
+        },
+        {
+          "start": 26.2,
+          "end": 28.8,
+          "label": "s2_g3",
+          "series": "series_129"
+        },
+        {
+          "start": 28.8,
+          "end": 32.084,
+          "label": "s2_g4",
+          "series": "series_130"
+        }
+      ]
+    },
+    {
+      "name": "D04_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D04/Drill tongkat seri 3 (4).mp4",
+      "path_glob": null,
+      "expect_seconds": 39.481,
+      "durasi_terukur": 39.481,
+      "durasi_stream": 39.481,
+      "rot_display": 0,
+      "location": "D04",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.2,
+          "label": "persiapan",
+          "series": "series_131"
+        },
+        {
+          "start": 11.2,
+          "end": 14.2,
+          "label": "s3_g1",
+          "series": "series_132"
+        },
+        {
+          "start": 14.2,
+          "end": 16.5,
+          "label": "s3_g2",
+          "series": "series_133"
+        },
+        {
+          "start": 16.5,
+          "end": 19.0,
+          "label": "s3_g3",
+          "series": "series_134"
+        },
+        {
+          "start": 19.0,
+          "end": 25.0,
+          "label": "s3_g4",
+          "series": "series_135"
+        },
+        {
+          "start": 25.0,
+          "end": 29.2,
+          "label": "transisi",
+          "series": "series_136"
+        },
+        {
+          "start": 29.2,
+          "end": 31.8,
+          "label": "s3_g1",
+          "series": "series_137"
+        },
+        {
+          "start": 31.8,
+          "end": 34.0,
+          "label": "s3_g2",
+          "series": "series_138"
+        },
+        {
+          "start": 34.0,
+          "end": 36.2,
+          "label": "s3_g3",
+          "series": "series_139"
+        },
+        {
+          "start": 36.2,
+          "end": 39.481,
+          "label": "s3_g4",
+          "series": "series_140"
+        }
+      ]
+    },
+    {
+      "name": "D04_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D04/Drill tongkat seri 4 (4).mp4",
+      "path_glob": null,
+      "expect_seconds": 43.782,
+      "durasi_terukur": 43.79,
+      "durasi_stream": 43.782,
+      "rot_display": 0,
+      "location": "D04",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.8,
+          "label": "persiapan",
+          "series": "series_141"
+        },
+        {
+          "start": 5.8,
+          "end": 9.0,
+          "label": "s4_g1",
+          "series": "series_142"
+        },
+        {
+          "start": 9.0,
+          "end": 12.0,
+          "label": "s4_g2",
+          "series": "series_143"
+        },
+        {
+          "start": 12.0,
+          "end": 14.0,
+          "label": "s4_g3",
+          "series": "series_144"
+        },
+        {
+          "start": 14.0,
+          "end": 16.5,
+          "label": "s4_g4",
+          "series": "series_145"
+        },
+        {
+          "start": 16.5,
+          "end": 19.2,
+          "label": "transisi",
+          "series": "series_146"
+        },
+        {
+          "start": 19.2,
+          "end": 22.2,
+          "label": "s4_g1",
+          "series": "series_147"
+        },
+        {
+          "start": 22.2,
+          "end": 25.2,
+          "label": "s4_g2",
+          "series": "series_148"
+        },
+        {
+          "start": 25.2,
+          "end": 27.5,
+          "label": "s4_g3",
+          "series": "series_149"
+        },
+        {
+          "start": 27.5,
+          "end": 31.2,
+          "label": "s4_g4",
+          "series": "series_150"
+        },
+        {
+          "start": 31.2,
+          "end": 43.782,
+          "label": "penutupan",
+          "series": "series_151"
+        }
+      ]
+    },
+    {
+      "name": "D05_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D05/Drill tongkat seri 1 (5).mp4",
+      "path_glob": null,
+      "expect_seconds": 59.596,
+      "durasi_terukur": 59.596,
+      "durasi_stream": 59.596,
+      "rot_display": 0,
+      "location": "D05",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 23.5,
+          "label": "persiapan",
+          "series": "series_152"
+        },
+        {
+          "start": 23.5,
+          "end": 26.5,
+          "label": "s1_g1",
+          "series": "series_153"
+        },
+        {
+          "start": 26.5,
+          "end": 29.5,
+          "label": "s1_g2",
+          "series": "series_154"
+        },
+        {
+          "start": 29.5,
+          "end": 32.8,
+          "label": "s1_g3",
+          "series": "series_155"
+        },
+        {
+          "start": 32.8,
+          "end": 38.0,
+          "label": "s1_g4",
+          "series": "series_156"
+        },
+        {
+          "start": 38.0,
+          "end": 42.0,
+          "label": "transisi",
+          "series": "series_157"
+        },
+        {
+          "start": 42.0,
+          "end": 45.0,
+          "label": "s1_g1",
+          "series": "series_158"
+        },
+        {
+          "start": 45.0,
+          "end": 47.5,
+          "label": "s1_g2",
+          "series": "series_159"
+        },
+        {
+          "start": 47.5,
+          "end": 50.0,
+          "label": "s1_g3",
+          "series": "series_160"
+        },
+        {
+          "start": 50.0,
+          "end": 54.5,
+          "label": "s1_g4",
+          "series": "series_161"
+        },
+        {
+          "start": 54.5,
+          "end": 59.596,
+          "label": "penutupan",
+          "series": "series_162"
+        }
+      ]
+    },
+    {
+      "name": "D05_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D05/Drill tongkat seri 2 (5).mp4",
+      "path_glob": null,
+      "expect_seconds": 43.342,
+      "durasi_terukur": 43.372,
+      "durasi_stream": 43.342,
+      "rot_display": 0,
+      "location": "D05",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.8,
+          "label": "persiapan",
+          "series": "series_163"
+        },
+        {
+          "start": 6.8,
+          "end": 9.8,
+          "label": "s2_g1",
+          "series": "series_164"
+        },
+        {
+          "start": 9.8,
+          "end": 12.2,
+          "label": "s2_g2",
+          "series": "series_165"
+        },
+        {
+          "start": 12.2,
+          "end": 15.0,
+          "label": "s2_g3",
+          "series": "series_166"
+        },
+        {
+          "start": 15.0,
+          "end": 20.0,
+          "label": "s2_g4",
+          "series": "series_167"
+        },
+        {
+          "start": 20.0,
+          "end": 25.8,
+          "label": "transisi",
+          "series": "series_168"
+        },
+        {
+          "start": 25.8,
+          "end": 28.2,
+          "label": "s2_g1",
+          "series": "series_169"
+        },
+        {
+          "start": 28.2,
+          "end": 30.8,
+          "label": "s2_g2",
+          "series": "series_170"
+        },
+        {
+          "start": 30.8,
+          "end": 33.2,
+          "label": "s2_g3",
+          "series": "series_171"
+        },
+        {
+          "start": 33.2,
+          "end": 38.2,
+          "label": "s2_g4",
+          "series": "series_172"
+        },
+        {
+          "start": 38.2,
+          "end": 43.342,
+          "label": "penutupan",
+          "series": "series_173"
+        }
+      ]
+    },
+    {
+      "name": "D05_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D05/Drill tongkat seri 3 (5).mp4",
+      "path_glob": null,
+      "expect_seconds": 48.565,
+      "durasi_terukur": 48.565,
+      "durasi_stream": 48.565,
+      "rot_display": 0,
+      "location": "D05",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.0,
+          "label": "persiapan",
+          "series": "series_174"
+        },
+        {
+          "start": 11.0,
+          "end": 14.0,
+          "label": "s3_g1",
+          "series": "series_175"
+        },
+        {
+          "start": 14.0,
+          "end": 17.2,
+          "label": "s3_g2",
+          "series": "series_176"
+        },
+        {
+          "start": 17.2,
+          "end": 20.2,
+          "label": "s3_g3",
+          "series": "series_177"
+        },
+        {
+          "start": 20.2,
+          "end": 25.2,
+          "label": "s3_g4",
+          "series": "series_178"
+        },
+        {
+          "start": 25.2,
+          "end": 31.8,
+          "label": "transisi",
+          "series": "series_179"
+        },
+        {
+          "start": 31.8,
+          "end": 34.2,
+          "label": "s3_g1",
+          "series": "series_180"
+        },
+        {
+          "start": 34.2,
+          "end": 36.8,
+          "label": "s3_g2",
+          "series": "series_181"
+        },
+        {
+          "start": 36.8,
+          "end": 39.0,
+          "label": "s3_g3",
+          "series": "series_182"
+        },
+        {
+          "start": 39.0,
+          "end": 43.8,
+          "label": "s3_g4",
+          "series": "series_183"
+        },
+        {
+          "start": 43.8,
+          "end": 48.565,
+          "label": "penutupan",
+          "series": "series_184"
+        }
+      ]
+    },
+    {
+      "name": "D05_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D05/Drill tongkat seri 4 (5).mp4",
+      "path_glob": null,
+      "expect_seconds": 51.438,
+      "durasi_terukur": 51.461,
+      "durasi_stream": 51.438,
+      "rot_display": 0,
+      "location": "D05",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.8,
+          "label": "persiapan",
+          "series": "series_185"
+        },
+        {
+          "start": 8.8,
+          "end": 12.0,
+          "label": "s4_g1",
+          "series": "series_186"
+        },
+        {
+          "start": 12.0,
+          "end": 15.0,
+          "label": "s4_g2",
+          "series": "series_187"
+        },
+        {
+          "start": 15.0,
+          "end": 17.8,
+          "label": "s4_g3",
+          "series": "series_188"
+        },
+        {
+          "start": 17.8,
+          "end": 23.2,
+          "label": "s4_g4",
+          "series": "series_189"
+        },
+        {
+          "start": 23.2,
+          "end": 27.5,
+          "label": "transisi",
+          "series": "series_190"
+        },
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "label": "s4_g1",
+          "series": "series_191"
+        },
+        {
+          "start": 30.0,
+          "end": 32.5,
+          "label": "s4_g2",
+          "series": "series_192"
+        },
+        {
+          "start": 32.5,
+          "end": 35.0,
+          "label": "s4_g3",
+          "series": "series_193"
+        },
+        {
+          "start": 35.0,
+          "end": 41.0,
+          "label": "s4_g4",
+          "series": "series_194"
+        },
+        {
+          "start": 41.0,
+          "end": 51.438,
+          "label": "penutupan",
+          "series": "series_195"
+        }
+      ]
+    },
+    {
+      "name": "D07_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D07/Drill tongkat seri 1 (7).mp4",
+      "path_glob": null,
+      "expect_seconds": 38.97,
+      "durasi_terukur": 38.981,
+      "durasi_stream": 38.97,
+      "rot_display": 0,
+      "location": "D07",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 13.0,
+          "label": "persiapan",
+          "series": "series_196"
+        },
+        {
+          "start": 13.0,
+          "end": 15.8,
+          "label": "s1_g1",
+          "series": "series_197"
+        },
+        {
+          "start": 15.8,
+          "end": 18.0,
+          "label": "s1_g2",
+          "series": "series_198"
+        },
+        {
+          "start": 18.0,
+          "end": 20.2,
+          "label": "s1_g3",
+          "series": "series_199"
+        },
+        {
+          "start": 20.2,
+          "end": 23.0,
+          "label": "s1_g4",
+          "series": "series_200"
+        },
+        {
+          "start": 23.0,
+          "end": 28.0,
+          "label": "transisi",
+          "series": "series_201"
+        },
+        {
+          "start": 28.0,
+          "end": 30.8,
+          "label": "s1_g1",
+          "series": "series_202"
+        },
+        {
+          "start": 30.8,
+          "end": 33.0,
+          "label": "s1_g2",
+          "series": "series_203"
+        },
+        {
+          "start": 33.0,
+          "end": 35.5,
+          "label": "s1_g3",
+          "series": "series_204"
+        },
+        {
+          "start": 35.5,
+          "end": 38.97,
+          "label": "s1_g4",
+          "series": "series_205"
+        }
+      ]
+    },
+    {
+      "name": "D07_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D07/Drill tongkat seri 2 (7).mp4",
+      "path_glob": null,
+      "expect_seconds": 27.507,
+      "durasi_terukur": 27.507,
+      "durasi_stream": 27.507,
+      "rot_display": 0,
+      "location": "D07",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.8,
+          "label": "persiapan",
+          "series": "series_206"
+        },
+        {
+          "start": 5.8,
+          "end": 7.8,
+          "label": "s2_g1",
+          "series": "series_207"
+        },
+        {
+          "start": 7.8,
+          "end": 9.8,
+          "label": "s2_g2",
+          "series": "series_208"
+        },
+        {
+          "start": 9.8,
+          "end": 11.8,
+          "label": "s2_g3",
+          "series": "series_209"
+        },
+        {
+          "start": 11.8,
+          "end": 13.8,
+          "label": "s2_g4",
+          "series": "series_210"
+        },
+        {
+          "start": 13.8,
+          "end": 19.2,
+          "label": "transisi",
+          "series": "series_211"
+        },
+        {
+          "start": 19.2,
+          "end": 21.8,
+          "label": "s2_g1",
+          "series": "series_212"
+        },
+        {
+          "start": 21.8,
+          "end": 23.8,
+          "label": "s2_g2",
+          "series": "series_213"
+        },
+        {
+          "start": 23.8,
+          "end": 25.5,
+          "label": "s2_g3",
+          "series": "series_214"
+        },
+        {
+          "start": 25.5,
+          "end": 27.507,
+          "label": "s2_g4",
+          "series": "series_215"
+        }
+      ]
+    },
+    {
+      "name": "D07_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D07/Drill tongkat seri 3 (7).mp4",
+      "path_glob": null,
+      "expect_seconds": 36.311,
+      "durasi_terukur": 36.316,
+      "durasi_stream": 36.311,
+      "rot_display": 0,
+      "location": "D07",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.2,
+          "label": "persiapan",
+          "series": "series_216"
+        },
+        {
+          "start": 12.2,
+          "end": 14.8,
+          "label": "s3_g1",
+          "series": "series_217"
+        },
+        {
+          "start": 14.8,
+          "end": 17.2,
+          "label": "s3_g2",
+          "series": "series_218"
+        },
+        {
+          "start": 17.2,
+          "end": 19.5,
+          "label": "s3_g3",
+          "series": "series_219"
+        },
+        {
+          "start": 19.5,
+          "end": 22.0,
+          "label": "s3_g4",
+          "series": "series_220"
+        },
+        {
+          "start": 22.0,
+          "end": 27.8,
+          "label": "transisi",
+          "series": "series_221"
+        },
+        {
+          "start": 27.8,
+          "end": 30.0,
+          "label": "s3_g1",
+          "series": "series_222"
+        },
+        {
+          "start": 30.0,
+          "end": 32.0,
+          "label": "s3_g2",
+          "series": "series_223"
+        },
+        {
+          "start": 32.0,
+          "end": 33.8,
+          "label": "s3_g3",
+          "series": "series_224"
+        },
+        {
+          "start": 33.8,
+          "end": 36.311,
+          "label": "s3_g4",
+          "series": "series_225"
+        }
+      ]
+    },
+    {
+      "name": "D07_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D07/Drill tongkat seri 4 (7).mp4",
+      "path_glob": null,
+      "expect_seconds": 39.098,
+      "durasi_terukur": 39.098,
+      "durasi_stream": 39.098,
+      "rot_display": 0,
+      "location": "D07",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": "persiapan",
+          "series": "series_226"
+        },
+        {
+          "start": 5.0,
+          "end": 6.8,
+          "label": "s4_g1",
+          "series": "series_227"
+        },
+        {
+          "start": 6.8,
+          "end": 8.5,
+          "label": "s4_g2",
+          "series": "series_228"
+        },
+        {
+          "start": 8.5,
+          "end": 10.2,
+          "label": "s4_g3",
+          "series": "series_229"
+        },
+        {
+          "start": 10.2,
+          "end": 14.0,
+          "label": "s4_g4",
+          "series": "series_230"
+        },
+        {
+          "start": 14.0,
+          "end": 19.8,
+          "label": "transisi",
+          "series": "series_231"
+        },
+        {
+          "start": 19.8,
+          "end": 22.0,
+          "label": "s4_g1",
+          "series": "series_232"
+        },
+        {
+          "start": 22.0,
+          "end": 24.5,
+          "label": "s4_g2",
+          "series": "series_233"
+        },
+        {
+          "start": 24.5,
+          "end": 26.8,
+          "label": "s4_g3",
+          "series": "series_234"
+        },
+        {
+          "start": 26.8,
+          "end": 31.8,
+          "label": "s4_g4",
+          "series": "series_235"
+        },
+        {
+          "start": 31.8,
+          "end": 39.098,
+          "label": "penutupan",
+          "series": "series_236"
+        }
+      ]
+    },
+    {
+      "name": "D08_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D08/Drill tongkat seri 1 (8).mp4",
+      "path_glob": null,
+      "expect_seconds": 21.994,
+      "durasi_terukur": 22.215,
+      "durasi_stream": 21.994,
+      "rot_display": 0,
+      "location": "D08",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.2,
+          "label": "persiapan",
+          "series": "series_237"
+        },
+        {
+          "start": 10.2,
+          "end": 12.8,
+          "label": "s1_g1",
+          "series": "series_238"
+        },
+        {
+          "start": 12.8,
+          "end": 14.8,
+          "label": "s1_g2",
+          "series": "series_239"
+        },
+        {
+          "start": 14.8,
+          "end": 17.0,
+          "label": "s1_g3",
+          "series": "series_240"
+        },
+        {
+          "start": 17.0,
+          "end": 19.2,
+          "label": "s1_g4",
+          "series": "series_241"
+        },
+        {
+          "start": 19.2,
+          "end": 21.994,
+          "label": "penutupan",
+          "series": "series_242"
+        }
+      ]
+    },
+    {
+      "name": "D08_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D08/Drill tongkat seri 2 (8).mp4",
+      "path_glob": null,
+      "expect_seconds": 22.162,
+      "durasi_terukur": 22.37,
+      "durasi_stream": 22.162,
+      "rot_display": 0,
+      "location": "D08",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.5,
+          "label": "persiapan",
+          "series": "series_243"
+        },
+        {
+          "start": 10.5,
+          "end": 12.8,
+          "label": "s2_g1",
+          "series": "series_244"
+        },
+        {
+          "start": 12.8,
+          "end": 14.8,
+          "label": "s2_g2",
+          "series": "series_245"
+        },
+        {
+          "start": 14.8,
+          "end": 16.8,
+          "label": "s2_g3",
+          "series": "series_246"
+        },
+        {
+          "start": 16.8,
+          "end": 19.0,
+          "label": "s2_g4",
+          "series": "series_247"
+        },
+        {
+          "start": 19.0,
+          "end": 22.162,
+          "label": "penutupan",
+          "series": "series_248"
+        }
+      ]
+    },
+    {
+      "name": "D08_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D08/Drill tongkat seri 3 (8).mp4",
+      "path_glob": null,
+      "expect_seconds": 24.706,
+      "durasi_terukur": 24.93,
+      "durasi_stream": 24.706,
+      "rot_display": 0,
+      "location": "D08",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.8,
+          "label": "persiapan",
+          "series": "series_249"
+        },
+        {
+          "start": 11.8,
+          "end": 14.2,
+          "label": "s3_g1",
+          "series": "series_250"
+        },
+        {
+          "start": 14.2,
+          "end": 16.5,
+          "label": "s3_g2",
+          "series": "series_251"
+        },
+        {
+          "start": 16.5,
+          "end": 18.8,
+          "label": "s3_g3",
+          "series": "series_252"
+        },
+        {
+          "start": 18.8,
+          "end": 21.0,
+          "label": "s3_g4",
+          "series": "series_253"
+        },
+        {
+          "start": 21.0,
+          "end": 24.706,
+          "label": "penutupan",
+          "series": "series_254"
+        }
+      ]
+    },
+    {
+      "name": "D08_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/D08/Drill tongkat seri 4 (8).mp4",
+      "path_glob": null,
+      "expect_seconds": 16.035,
+      "durasi_terukur": 16.253,
+      "durasi_stream": 16.035,
+      "rot_display": 0,
+      "location": "D08",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.5,
+          "label": "persiapan",
+          "series": "series_255"
+        },
+        {
+          "start": 6.5,
+          "end": 9.0,
+          "label": "s4_g1",
+          "series": "series_256"
+        },
+        {
+          "start": 9.0,
+          "end": 11.2,
+          "label": "s4_g2",
+          "series": "series_257"
+        },
+        {
+          "start": 11.2,
+          "end": 13.2,
+          "label": "s4_g3",
+          "series": "series_258"
+        },
+        {
+          "start": 13.2,
+          "end": 16.035,
+          "label": "s4_g4",
+          "series": "series_259"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1021_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.26 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 61.351,
+      "durasi_terukur": 61.351,
+      "durasi_stream": 61.351,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1021",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 26.8,
+          "label": "persiapan",
+          "series": "series_260"
+        },
+        {
+          "start": 26.8,
+          "end": 31.8,
+          "label": "s1_g1",
+          "series": "series_261"
+        },
+        {
+          "start": 31.8,
+          "end": 35.0,
+          "label": "s1_g2",
+          "series": "series_262"
+        },
+        {
+          "start": 35.0,
+          "end": 38.8,
+          "label": "s1_g3",
+          "series": "series_263"
+        },
+        {
+          "start": 38.8,
+          "end": 44.5,
+          "label": "s1_g4",
+          "series": "series_264"
+        },
+        {
+          "start": 44.5,
+          "end": 52.0,
+          "label": "transisi",
+          "series": "series_265"
+        },
+        {
+          "start": 52.0,
+          "end": 61.351,
+          "label": "penutupan",
+          "series": "series_266"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1021_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27.mp4",
+      "path_glob": null,
+      "expect_seconds": 44.988,
+      "durasi_terukur": 44.988,
+      "durasi_stream": 44.988,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1021",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 23.0,
+          "label": "persiapan",
+          "series": "series_267"
+        },
+        {
+          "start": 23.0,
+          "end": 27.8,
+          "label": "s2_g1",
+          "series": "series_268"
+        },
+        {
+          "start": 27.8,
+          "end": 31.2,
+          "label": "s2_g2",
+          "series": "series_269"
+        },
+        {
+          "start": 31.2,
+          "end": 35.5,
+          "label": "s2_g3",
+          "series": "series_270"
+        },
+        {
+          "start": 35.5,
+          "end": 40.5,
+          "label": "s2_g4",
+          "series": "series_271"
+        },
+        {
+          "start": 40.5,
+          "end": 44.988,
+          "label": "penutupan",
+          "series": "series_272"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1021_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 57.518,
+      "durasi_terukur": 57.518,
+      "durasi_stream": 57.518,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1021",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 33.2,
+          "label": "persiapan",
+          "series": "series_273"
+        },
+        {
+          "start": 33.2,
+          "end": 37.8,
+          "label": "s3_g1",
+          "series": "series_274"
+        },
+        {
+          "start": 37.8,
+          "end": 41.2,
+          "label": "s3_g2",
+          "series": "series_275"
+        },
+        {
+          "start": 41.2,
+          "end": 44.0,
+          "label": "s3_g3",
+          "series": "series_276"
+        },
+        {
+          "start": 44.0,
+          "end": 51.0,
+          "label": "s3_g4",
+          "series": "series_277"
+        },
+        {
+          "start": 51.0,
+          "end": 57.518,
+          "label": "penutupan",
+          "series": "series_278"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1021_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1021/WhatsApp Video 2026-11-26 at 10.21.27 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 38.223,
+      "durasi_terukur": 38.223,
+      "durasi_stream": 38.223,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1021",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.5,
+          "label": "persiapan",
+          "series": "series_279"
+        },
+        {
+          "start": 21.5,
+          "end": 24.8,
+          "label": "s4_g1",
+          "series": "series_280"
+        },
+        {
+          "start": 24.8,
+          "end": 27.8,
+          "label": "s4_g2",
+          "series": "series_281"
+        },
+        {
+          "start": 27.8,
+          "end": 30.8,
+          "label": "s4_g3",
+          "series": "series_282"
+        },
+        {
+          "start": 30.8,
+          "end": 34.8,
+          "label": "s4_g4",
+          "series": "series_283"
+        },
+        {
+          "start": 34.8,
+          "end": 38.223,
+          "label": "penutupan",
+          "series": "series_284"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1022_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.17 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 48.764,
+      "durasi_terukur": 48.764,
+      "durasi_stream": 48.764,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1022",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.8,
+          "label": "persiapan",
+          "series": "series_285"
+        },
+        {
+          "start": 21.8,
+          "end": 26.0,
+          "label": "s1_g1",
+          "series": "series_286"
+        },
+        {
+          "start": 26.0,
+          "end": 29.2,
+          "label": "s1_g2",
+          "series": "series_287"
+        },
+        {
+          "start": 29.2,
+          "end": 32.5,
+          "label": "s1_g3",
+          "series": "series_288"
+        },
+        {
+          "start": 32.5,
+          "end": 39.2,
+          "label": "s1_g4",
+          "series": "series_289"
+        },
+        {
+          "start": 39.2,
+          "end": 43.5,
+          "label": "transisi",
+          "series": "series_290"
+        },
+        {
+          "start": 43.5,
+          "end": 48.764,
+          "label": "penutupan",
+          "series": "series_291"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1022_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18.mp4",
+      "path_glob": null,
+      "expect_seconds": 55.662,
+      "durasi_terukur": 55.662,
+      "durasi_stream": 55.662,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1022",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 29.8,
+          "label": "persiapan",
+          "series": "series_292"
+        },
+        {
+          "start": 29.8,
+          "end": 34.0,
+          "label": "s2_g1",
+          "series": "series_293"
+        },
+        {
+          "start": 34.0,
+          "end": 38.0,
+          "label": "s2_g2",
+          "series": "series_294"
+        },
+        {
+          "start": 38.0,
+          "end": 41.2,
+          "label": "s2_g3",
+          "series": "series_295"
+        },
+        {
+          "start": 41.2,
+          "end": 47.0,
+          "label": "s2_g4",
+          "series": "series_296"
+        },
+        {
+          "start": 47.0,
+          "end": 51.0,
+          "label": "transisi",
+          "series": "series_297"
+        },
+        {
+          "start": 51.0,
+          "end": 55.662,
+          "label": "penutupan",
+          "series": "series_298"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1022_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 46.321,
+      "durasi_terukur": 46.321,
+      "durasi_stream": 46.321,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1022",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.0,
+          "label": "persiapan",
+          "series": "series_299"
+        },
+        {
+          "start": 22.0,
+          "end": 27.0,
+          "label": "s3_g1",
+          "series": "series_300"
+        },
+        {
+          "start": 27.0,
+          "end": 30.8,
+          "label": "s3_g2",
+          "series": "series_301"
+        },
+        {
+          "start": 30.8,
+          "end": 33.2,
+          "label": "s3_g3",
+          "series": "series_302"
+        },
+        {
+          "start": 33.2,
+          "end": 37.0,
+          "label": "s3_g4",
+          "series": "series_303"
+        },
+        {
+          "start": 37.0,
+          "end": 41.2,
+          "label": "transisi",
+          "series": "series_304"
+        },
+        {
+          "start": 41.2,
+          "end": 46.321,
+          "label": "penutupan",
+          "series": "series_305"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1022_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1022/WhatsApp Video 2026-11-26 at 10.22.18 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 37.29,
+      "durasi_terukur": 37.29,
+      "durasi_stream": 37.29,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1022",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 18.5,
+          "label": "persiapan",
+          "series": "series_306"
+        },
+        {
+          "start": 18.5,
+          "end": 22.0,
+          "label": "s4_g1",
+          "series": "series_307"
+        },
+        {
+          "start": 22.0,
+          "end": 26.0,
+          "label": "s4_g2",
+          "series": "series_308"
+        },
+        {
+          "start": 26.0,
+          "end": 30.2,
+          "label": "s4_g3",
+          "series": "series_309"
+        },
+        {
+          "start": 30.2,
+          "end": 33.8,
+          "label": "s4_g4",
+          "series": "series_310"
+        },
+        {
+          "start": 33.8,
+          "end": 37.29,
+          "label": "penutupan",
+          "series": "series_311"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1910_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.24.mp4",
+      "path_glob": null,
+      "expect_seconds": 30.362,
+      "durasi_terukur": 30.383,
+      "durasi_stream": 30.362,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1910",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 18.0,
+          "label": "persiapan",
+          "series": "series_312"
+        },
+        {
+          "start": 18.0,
+          "end": 20.8,
+          "label": "s1_g1",
+          "series": "series_313"
+        },
+        {
+          "start": 20.8,
+          "end": 23.0,
+          "label": "s1_g2",
+          "series": "series_314"
+        },
+        {
+          "start": 23.0,
+          "end": 25.0,
+          "label": "s1_g3",
+          "series": "series_315"
+        },
+        {
+          "start": 25.0,
+          "end": 27.5,
+          "label": "s1_g4",
+          "series": "series_316"
+        },
+        {
+          "start": 27.5,
+          "end": 30.362,
+          "label": "penutupan",
+          "series": "series_317"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1910_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 18.097,
+      "durasi_terukur": 18.118,
+      "durasi_stream": 18.097,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1910",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.2,
+          "label": "persiapan",
+          "series": "series_318"
+        },
+        {
+          "start": 5.2,
+          "end": 7.8,
+          "label": "s2_g1",
+          "series": "series_319"
+        },
+        {
+          "start": 7.8,
+          "end": 10.2,
+          "label": "s2_g2",
+          "series": "series_320"
+        },
+        {
+          "start": 10.2,
+          "end": 12.8,
+          "label": "s2_g3",
+          "series": "series_321"
+        },
+        {
+          "start": 12.8,
+          "end": 15.8,
+          "label": "s2_g4",
+          "series": "series_322"
+        },
+        {
+          "start": 15.8,
+          "end": 18.097,
+          "label": "penutupan",
+          "series": "series_323"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1910_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 24.329,
+      "durasi_terukur": 24.329,
+      "durasi_stream": 24.329,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1910",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.2,
+          "label": "persiapan",
+          "series": "series_324"
+        },
+        {
+          "start": 10.2,
+          "end": 12.8,
+          "label": "s3_g1",
+          "series": "series_325"
+        },
+        {
+          "start": 12.8,
+          "end": 15.5,
+          "label": "s3_g2",
+          "series": "series_326"
+        },
+        {
+          "start": 15.5,
+          "end": 18.2,
+          "label": "s3_g3",
+          "series": "series_327"
+        },
+        {
+          "start": 18.2,
+          "end": 21.5,
+          "label": "s3_g4",
+          "series": "series_328"
+        },
+        {
+          "start": 21.5,
+          "end": 24.329,
+          "label": "penutupan",
+          "series": "series_329"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-26_1910_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-26_1910/WhatsApp Video 2026-11-26 at 19.10.23.mp4",
+      "path_glob": null,
+      "expect_seconds": 20.063,
+      "durasi_terukur": 20.107,
+      "durasi_stream": 20.063,
+      "rot_display": 0,
+      "location": "WA_2026-11-26_1910",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.8,
+          "label": "persiapan",
+          "series": "series_330"
+        },
+        {
+          "start": 10.8,
+          "end": 13.2,
+          "label": "s4_g1",
+          "series": "series_331"
+        },
+        {
+          "start": 13.2,
+          "end": 16.0,
+          "label": "s4_g2",
+          "series": "series_332"
+        },
+        {
+          "start": 16.0,
+          "end": 18.8,
+          "label": "s4_g3",
+          "series": "series_333"
+        },
+        {
+          "start": 18.8,
+          "end": 20.063,
+          "label": "s4_g4",
+          "series": "series_334"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0911_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41.mp4",
+      "path_glob": null,
+      "expect_seconds": 54.567,
+      "durasi_terukur": 54.57,
+      "durasi_stream": 54.567,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0911",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 31.8,
+          "label": "persiapan",
+          "series": "series_335"
+        },
+        {
+          "start": 31.8,
+          "end": 34.8,
+          "label": "s1_g1",
+          "series": "series_336"
+        },
+        {
+          "start": 34.8,
+          "end": 37.2,
+          "label": "s1_g2",
+          "series": "series_337"
+        },
+        {
+          "start": 37.2,
+          "end": 39.5,
+          "label": "s1_g3",
+          "series": "series_338"
+        },
+        {
+          "start": 39.5,
+          "end": 42.2,
+          "label": "s1_g4",
+          "series": "series_339"
+        },
+        {
+          "start": 42.2,
+          "end": 49.0,
+          "label": "transisi",
+          "series": "series_340"
+        },
+        {
+          "start": 49.0,
+          "end": 54.567,
+          "label": "penutupan",
+          "series": "series_341"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0911_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.41 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 36.675,
+      "durasi_terukur": 36.714,
+      "durasi_stream": 36.675,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0911",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.2,
+          "label": "persiapan",
+          "series": "series_342"
+        },
+        {
+          "start": 12.2,
+          "end": 14.8,
+          "label": "s2_g1",
+          "series": "series_343"
+        },
+        {
+          "start": 14.8,
+          "end": 17.2,
+          "label": "s2_g2",
+          "series": "series_344"
+        },
+        {
+          "start": 17.2,
+          "end": 19.5,
+          "label": "s2_g3",
+          "series": "series_345"
+        },
+        {
+          "start": 19.5,
+          "end": 22.8,
+          "label": "s2_g4",
+          "series": "series_346"
+        },
+        {
+          "start": 22.8,
+          "end": 30.8,
+          "label": "transisi",
+          "series": "series_347"
+        },
+        {
+          "start": 30.8,
+          "end": 36.675,
+          "label": "penutupan",
+          "series": "series_348"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0911_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42.mp4",
+      "path_glob": null,
+      "expect_seconds": 51.946,
+      "durasi_terukur": 51.946,
+      "durasi_stream": 51.946,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0911",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 28.8,
+          "label": "persiapan",
+          "series": "series_349"
+        },
+        {
+          "start": 28.8,
+          "end": 31.2,
+          "label": "s3_g1",
+          "series": "series_350"
+        },
+        {
+          "start": 31.2,
+          "end": 33.8,
+          "label": "s3_g2",
+          "series": "series_351"
+        },
+        {
+          "start": 33.8,
+          "end": 36.0,
+          "label": "s3_g3",
+          "series": "series_352"
+        },
+        {
+          "start": 36.0,
+          "end": 38.8,
+          "label": "s3_g4",
+          "series": "series_353"
+        },
+        {
+          "start": 38.8,
+          "end": 45.0,
+          "label": "transisi",
+          "series": "series_354"
+        },
+        {
+          "start": 45.0,
+          "end": 51.946,
+          "label": "penutupan",
+          "series": "series_355"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0911_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0911/WhatsApp Video 2026-11-27 at 09.11.42 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 39.039,
+      "durasi_terukur": 39.043,
+      "durasi_stream": 39.039,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0911",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.0,
+          "label": "persiapan",
+          "series": "series_356"
+        },
+        {
+          "start": 8.0,
+          "end": 10.5,
+          "label": "s4_g1",
+          "series": "series_357"
+        },
+        {
+          "start": 10.5,
+          "end": 13.2,
+          "label": "s4_g2",
+          "series": "series_358"
+        },
+        {
+          "start": 13.2,
+          "end": 16.0,
+          "label": "s4_g3",
+          "series": "series_359"
+        },
+        {
+          "start": 16.0,
+          "end": 24.5,
+          "label": "s4_g4",
+          "series": "series_360"
+        },
+        {
+          "start": 24.5,
+          "end": 39.039,
+          "label": "penutupan",
+          "series": "series_361"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0931_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 46.915,
+      "durasi_terukur": 46.915,
+      "durasi_stream": 46.915,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0931",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.8,
+          "label": "persiapan",
+          "series": "series_362"
+        },
+        {
+          "start": 22.8,
+          "end": 26.0,
+          "label": "s1_g1",
+          "series": "series_363"
+        },
+        {
+          "start": 26.0,
+          "end": 28.8,
+          "label": "s1_g2",
+          "series": "series_364"
+        },
+        {
+          "start": 28.8,
+          "end": 31.8,
+          "label": "s1_g3",
+          "series": "series_365"
+        },
+        {
+          "start": 31.8,
+          "end": 34.2,
+          "label": "s1_g4",
+          "series": "series_366"
+        },
+        {
+          "start": 34.2,
+          "end": 37.5,
+          "label": "transisi",
+          "series": "series_367"
+        },
+        {
+          "start": 37.5,
+          "end": 40.5,
+          "label": "s1_g1",
+          "series": "series_368"
+        },
+        {
+          "start": 40.5,
+          "end": 42.8,
+          "label": "s1_g2",
+          "series": "series_369"
+        },
+        {
+          "start": 42.8,
+          "end": 44.8,
+          "label": "s1_g3",
+          "series": "series_370"
+        },
+        {
+          "start": 44.8,
+          "end": 46.915,
+          "label": "s1_g4",
+          "series": "series_371"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0931_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.56.mp4",
+      "path_glob": null,
+      "expect_seconds": 21.296,
+      "durasi_terukur": 21.303,
+      "durasi_stream": 21.296,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0931",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.8,
+          "label": "persiapan",
+          "series": "series_372"
+        },
+        {
+          "start": 2.8,
+          "end": 5.0,
+          "label": "s2_g1",
+          "series": "series_373"
+        },
+        {
+          "start": 5.0,
+          "end": 7.0,
+          "label": "s2_g2",
+          "series": "series_374"
+        },
+        {
+          "start": 7.0,
+          "end": 9.0,
+          "label": "s2_g3",
+          "series": "series_375"
+        },
+        {
+          "start": 9.0,
+          "end": 10.8,
+          "label": "s2_g4",
+          "series": "series_376"
+        },
+        {
+          "start": 10.8,
+          "end": 13.0,
+          "label": "transisi",
+          "series": "series_377"
+        },
+        {
+          "start": 13.0,
+          "end": 15.0,
+          "label": "s2_g1",
+          "series": "series_378"
+        },
+        {
+          "start": 15.0,
+          "end": 17.0,
+          "label": "s2_g2",
+          "series": "series_379"
+        },
+        {
+          "start": 17.0,
+          "end": 19.0,
+          "label": "s2_g3",
+          "series": "series_380"
+        },
+        {
+          "start": 19.0,
+          "end": 21.296,
+          "label": "s2_g4",
+          "series": "series_381"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0931_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 30.99,
+      "durasi_terukur": 31.025,
+      "durasi_stream": 30.99,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0931",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.2,
+          "label": "persiapan",
+          "series": "series_382"
+        },
+        {
+          "start": 9.2,
+          "end": 11.8,
+          "label": "s3_g1",
+          "series": "series_383"
+        },
+        {
+          "start": 11.8,
+          "end": 14.2,
+          "label": "s3_g2",
+          "series": "series_384"
+        },
+        {
+          "start": 14.2,
+          "end": 16.5,
+          "label": "s3_g3",
+          "series": "series_385"
+        },
+        {
+          "start": 16.5,
+          "end": 18.8,
+          "label": "s3_g4",
+          "series": "series_386"
+        },
+        {
+          "start": 18.8,
+          "end": 22.8,
+          "label": "transisi",
+          "series": "series_387"
+        },
+        {
+          "start": 22.8,
+          "end": 25.0,
+          "label": "s3_g1",
+          "series": "series_388"
+        },
+        {
+          "start": 25.0,
+          "end": 27.2,
+          "label": "s3_g2",
+          "series": "series_389"
+        },
+        {
+          "start": 27.2,
+          "end": 29.0,
+          "label": "s3_g3",
+          "series": "series_390"
+        },
+        {
+          "start": 29.0,
+          "end": 30.99,
+          "label": "s3_g4",
+          "series": "series_391"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_0931_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_0931/WhatsApp Video 2026-11-27 at 09.31.55 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 37.067,
+      "durasi_terukur": 37.067,
+      "durasi_stream": 37.067,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_0931",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.2,
+          "label": "persiapan",
+          "series": "series_392"
+        },
+        {
+          "start": 4.2,
+          "end": 6.0,
+          "label": "s4_g1",
+          "series": "series_393"
+        },
+        {
+          "start": 6.0,
+          "end": 8.2,
+          "label": "s4_g2",
+          "series": "series_394"
+        },
+        {
+          "start": 8.2,
+          "end": 9.5,
+          "label": "s4_g3",
+          "series": "series_395"
+        },
+        {
+          "start": 9.5,
+          "end": 14.5,
+          "label": "s4_g4",
+          "series": "series_396"
+        },
+        {
+          "start": 14.5,
+          "end": 18.8,
+          "label": "transisi",
+          "series": "series_397"
+        },
+        {
+          "start": 18.8,
+          "end": 20.5,
+          "label": "s4_g1",
+          "series": "series_398"
+        },
+        {
+          "start": 20.5,
+          "end": 22.0,
+          "label": "s4_g2",
+          "series": "series_399"
+        },
+        {
+          "start": 22.0,
+          "end": 23.2,
+          "label": "s4_g3",
+          "series": "series_400"
+        },
+        {
+          "start": 23.2,
+          "end": 28.8,
+          "label": "s4_g4",
+          "series": "series_401"
+        },
+        {
+          "start": 28.8,
+          "end": 37.067,
+          "label": "penutupan",
+          "series": "series_402"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_1310_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.15.mp4",
+      "path_glob": null,
+      "expect_seconds": 34.496,
+      "durasi_terukur": 34.496,
+      "durasi_stream": 34.496,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_1310",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 20.5,
+          "label": "persiapan",
+          "series": "series_403"
+        },
+        {
+          "start": 20.5,
+          "end": 23.2,
+          "label": "s1_g1",
+          "series": "series_404"
+        },
+        {
+          "start": 23.2,
+          "end": 25.5,
+          "label": "s1_g2",
+          "series": "series_405"
+        },
+        {
+          "start": 25.5,
+          "end": 27.8,
+          "label": "s1_g3",
+          "series": "series_406"
+        },
+        {
+          "start": 27.8,
+          "end": 30.8,
+          "label": "s1_g4",
+          "series": "series_407"
+        },
+        {
+          "start": 30.8,
+          "end": 34.496,
+          "label": "penutupan",
+          "series": "series_408"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_1310_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 17.631,
+      "durasi_terukur": 17.631,
+      "durasi_stream": 17.631,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_1310",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.5,
+          "label": "persiapan",
+          "series": "series_409"
+        },
+        {
+          "start": 5.5,
+          "end": 8.0,
+          "label": "s2_g1",
+          "series": "series_410"
+        },
+        {
+          "start": 8.0,
+          "end": 10.2,
+          "label": "s2_g2",
+          "series": "series_411"
+        },
+        {
+          "start": 10.2,
+          "end": 12.5,
+          "label": "s2_g3",
+          "series": "series_412"
+        },
+        {
+          "start": 12.5,
+          "end": 14.8,
+          "label": "s2_g4",
+          "series": "series_413"
+        },
+        {
+          "start": 14.8,
+          "end": 17.631,
+          "label": "penutupan",
+          "series": "series_414"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_1310_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 28.563,
+      "durasi_terukur": 28.563,
+      "durasi_stream": 28.563,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_1310",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.8,
+          "label": "persiapan",
+          "series": "series_415"
+        },
+        {
+          "start": 15.8,
+          "end": 18.8,
+          "label": "s3_g1",
+          "series": "series_416"
+        },
+        {
+          "start": 18.8,
+          "end": 20.8,
+          "label": "s3_g2",
+          "series": "series_417"
+        },
+        {
+          "start": 20.8,
+          "end": 22.8,
+          "label": "s3_g3",
+          "series": "series_418"
+        },
+        {
+          "start": 22.8,
+          "end": 25.2,
+          "label": "s3_g4",
+          "series": "series_419"
+        },
+        {
+          "start": 25.2,
+          "end": 28.563,
+          "label": "penutupan",
+          "series": "series_420"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-27_1310_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-27_1310/WhatsApp Video 2026-11-27 at 13.10.16.mp4",
+      "path_glob": null,
+      "expect_seconds": 19.998,
+      "durasi_terukur": 19.998,
+      "durasi_stream": 19.998,
+      "rot_display": 0,
+      "location": "WA_2026-11-27_1310",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.8,
+          "label": "persiapan",
+          "series": "series_421"
+        },
+        {
+          "start": 9.8,
+          "end": 12.2,
+          "label": "s4_g1",
+          "series": "series_422"
+        },
+        {
+          "start": 12.2,
+          "end": 14.5,
+          "label": "s4_g2",
+          "series": "series_423"
+        },
+        {
+          "start": 14.5,
+          "end": 16.8,
+          "label": "s4_g3",
+          "series": "series_424"
+        },
+        {
+          "start": 16.8,
+          "end": 19.998,
+          "label": "s4_g4",
+          "series": "series_425"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0743_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 46.08,
+      "durasi_terukur": 46.08,
+      "durasi_stream": 46.08,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0743",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 26.8,
+          "label": "persiapan",
+          "series": "series_426"
+        },
+        {
+          "start": 26.8,
+          "end": 29.8,
+          "label": "s1_g1",
+          "series": "series_427"
+        },
+        {
+          "start": 29.8,
+          "end": 32.8,
+          "label": "s1_g2",
+          "series": "series_428"
+        },
+        {
+          "start": 32.8,
+          "end": 35.5,
+          "label": "s1_g3",
+          "series": "series_429"
+        },
+        {
+          "start": 35.5,
+          "end": 41.2,
+          "label": "s1_g4",
+          "series": "series_430"
+        },
+        {
+          "start": 41.2,
+          "end": 46.08,
+          "label": "penutupan",
+          "series": "series_431"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0743_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53.mp4",
+      "path_glob": null,
+      "expect_seconds": 27.565,
+      "durasi_terukur": 27.565,
+      "durasi_stream": 27.565,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0743",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.2,
+          "label": "persiapan",
+          "series": "series_432"
+        },
+        {
+          "start": 8.2,
+          "end": 11.8,
+          "label": "s2_g1",
+          "series": "series_433"
+        },
+        {
+          "start": 11.8,
+          "end": 15.0,
+          "label": "s2_g2",
+          "series": "series_434"
+        },
+        {
+          "start": 15.0,
+          "end": 18.2,
+          "label": "s2_g3",
+          "series": "series_435"
+        },
+        {
+          "start": 18.2,
+          "end": 23.2,
+          "label": "s2_g4",
+          "series": "series_436"
+        },
+        {
+          "start": 23.2,
+          "end": 27.565,
+          "label": "penutupan",
+          "series": "series_437"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0743_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.52.mp4",
+      "path_glob": null,
+      "expect_seconds": 33.94,
+      "durasi_terukur": 33.941,
+      "durasi_stream": 33.94,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0743",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 13.0,
+          "label": "persiapan",
+          "series": "series_438"
+        },
+        {
+          "start": 13.0,
+          "end": 16.5,
+          "label": "s3_g1",
+          "series": "series_439"
+        },
+        {
+          "start": 16.5,
+          "end": 19.8,
+          "label": "s3_g2",
+          "series": "series_440"
+        },
+        {
+          "start": 19.8,
+          "end": 23.0,
+          "label": "s3_g3",
+          "series": "series_441"
+        },
+        {
+          "start": 23.0,
+          "end": 28.8,
+          "label": "s3_g4",
+          "series": "series_442"
+        },
+        {
+          "start": 28.8,
+          "end": 33.94,
+          "label": "penutupan",
+          "series": "series_443"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0743_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0743/WhatsApp Video 2026-11-28 at 07.43.53 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 27.775,
+      "durasi_terukur": 27.797,
+      "durasi_stream": 27.775,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0743",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.5,
+          "label": "persiapan",
+          "series": "series_444"
+        },
+        {
+          "start": 8.5,
+          "end": 12.5,
+          "label": "s4_g1",
+          "series": "series_445"
+        },
+        {
+          "start": 12.5,
+          "end": 15.5,
+          "label": "s4_g2",
+          "series": "series_446"
+        },
+        {
+          "start": 15.5,
+          "end": 19.2,
+          "label": "s4_g3",
+          "series": "series_447"
+        },
+        {
+          "start": 19.2,
+          "end": 24.5,
+          "label": "s4_g4",
+          "series": "series_448"
+        },
+        {
+          "start": 24.5,
+          "end": 27.775,
+          "label": "penutupan",
+          "series": "series_449"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0839_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 43.613,
+      "durasi_terukur": 43.613,
+      "durasi_stream": 43.613,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0839",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 25.8,
+          "label": "persiapan",
+          "series": "series_450"
+        },
+        {
+          "start": 25.8,
+          "end": 28.5,
+          "label": "s1_g1",
+          "series": "series_451"
+        },
+        {
+          "start": 28.5,
+          "end": 31.8,
+          "label": "s1_g2",
+          "series": "series_452"
+        },
+        {
+          "start": 31.8,
+          "end": 34.8,
+          "label": "s1_g3",
+          "series": "series_453"
+        },
+        {
+          "start": 34.8,
+          "end": 40.0,
+          "label": "s1_g4",
+          "series": "series_454"
+        },
+        {
+          "start": 40.0,
+          "end": 43.613,
+          "label": "penutupan",
+          "series": "series_455"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0839_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 24.511,
+      "durasi_terukur": 24.512,
+      "durasi_stream": 24.511,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0839",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.2,
+          "label": "persiapan",
+          "series": "series_456"
+        },
+        {
+          "start": 7.2,
+          "end": 10.5,
+          "label": "s2_g1",
+          "series": "series_457"
+        },
+        {
+          "start": 10.5,
+          "end": 13.5,
+          "label": "s2_g2",
+          "series": "series_458"
+        },
+        {
+          "start": 13.5,
+          "end": 16.5,
+          "label": "s2_g3",
+          "series": "series_459"
+        },
+        {
+          "start": 16.5,
+          "end": 21.8,
+          "label": "s2_g4",
+          "series": "series_460"
+        },
+        {
+          "start": 21.8,
+          "end": 24.511,
+          "label": "penutupan",
+          "series": "series_461"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0839_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.17.mp4",
+      "path_glob": null,
+      "expect_seconds": 27.084,
+      "durasi_terukur": 27.084,
+      "durasi_stream": 27.084,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0839",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "label": "persiapan",
+          "series": "series_462"
+        },
+        {
+          "start": 10.0,
+          "end": 13.0,
+          "label": "s3_g1",
+          "series": "series_463"
+        },
+        {
+          "start": 13.0,
+          "end": 16.0,
+          "label": "s3_g2",
+          "series": "series_464"
+        },
+        {
+          "start": 16.0,
+          "end": 19.0,
+          "label": "s3_g3",
+          "series": "series_465"
+        },
+        {
+          "start": 19.0,
+          "end": 24.0,
+          "label": "s3_g4",
+          "series": "series_466"
+        },
+        {
+          "start": 24.0,
+          "end": 27.084,
+          "label": "penutupan",
+          "series": "series_467"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_0839_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_0839/WhatsApp Video 2026-11-28 at 08.39.16 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 23.938,
+      "durasi_terukur": 23.957,
+      "durasi_stream": 23.938,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_0839",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.2,
+          "label": "persiapan",
+          "series": "series_468"
+        },
+        {
+          "start": 8.2,
+          "end": 12.0,
+          "label": "s4_g1",
+          "series": "series_469"
+        },
+        {
+          "start": 12.0,
+          "end": 14.8,
+          "label": "s4_g2",
+          "series": "series_470"
+        },
+        {
+          "start": 14.8,
+          "end": 17.8,
+          "label": "s4_g3",
+          "series": "series_471"
+        },
+        {
+          "start": 17.8,
+          "end": 22.2,
+          "label": "s4_g4",
+          "series": "series_472"
+        },
+        {
+          "start": 22.2,
+          "end": 23.938,
+          "label": "penutupan",
+          "series": "series_473"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1820_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 43.543,
+      "durasi_terukur": 43.543,
+      "durasi_stream": 43.543,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1820",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 25.0,
+          "label": "persiapan",
+          "series": "series_474"
+        },
+        {
+          "start": 25.0,
+          "end": 28.0,
+          "label": "s1_g1",
+          "series": "series_475"
+        },
+        {
+          "start": 28.0,
+          "end": 30.8,
+          "label": "s1_g2",
+          "series": "series_476"
+        },
+        {
+          "start": 30.8,
+          "end": 33.8,
+          "label": "s1_g3",
+          "series": "series_477"
+        },
+        {
+          "start": 33.8,
+          "end": 39.2,
+          "label": "s1_g4",
+          "series": "series_478"
+        },
+        {
+          "start": 39.2,
+          "end": 43.543,
+          "label": "penutupan",
+          "series": "series_479"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1820_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (2).mp4",
+      "path_glob": null,
+      "expect_seconds": 24.265,
+      "durasi_terukur": 24.265,
+      "durasi_stream": 24.265,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1820",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.2,
+          "label": "persiapan",
+          "series": "series_480"
+        },
+        {
+          "start": 6.2,
+          "end": 9.8,
+          "label": "s2_g1",
+          "series": "series_481"
+        },
+        {
+          "start": 9.8,
+          "end": 12.8,
+          "label": "s2_g2",
+          "series": "series_482"
+        },
+        {
+          "start": 12.8,
+          "end": 15.8,
+          "label": "s2_g3",
+          "series": "series_483"
+        },
+        {
+          "start": 15.8,
+          "end": 20.8,
+          "label": "s2_g4",
+          "series": "series_484"
+        },
+        {
+          "start": 20.8,
+          "end": 24.265,
+          "label": "penutupan",
+          "series": "series_485"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1820_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.55 (3).mp4",
+      "path_glob": null,
+      "expect_seconds": 29.318,
+      "durasi_terukur": 29.318,
+      "durasi_stream": 29.318,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1820",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.0,
+          "label": "persiapan",
+          "series": "series_486"
+        },
+        {
+          "start": 12.0,
+          "end": 15.0,
+          "label": "s3_g1",
+          "series": "series_487"
+        },
+        {
+          "start": 15.0,
+          "end": 17.8,
+          "label": "s3_g2",
+          "series": "series_488"
+        },
+        {
+          "start": 17.8,
+          "end": 20.8,
+          "label": "s3_g3",
+          "series": "series_489"
+        },
+        {
+          "start": 20.8,
+          "end": 25.0,
+          "label": "s3_g4",
+          "series": "series_490"
+        },
+        {
+          "start": 25.0,
+          "end": 29.318,
+          "label": "penutupan",
+          "series": "series_491"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1820_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1820/WhatsApp Video 2026-11-28 at 18.20.56.mp4",
+      "path_glob": null,
+      "expect_seconds": 19.995,
+      "durasi_terukur": 19.995,
+      "durasi_stream": 19.995,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1820",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.8,
+          "label": "persiapan",
+          "series": "series_492"
+        },
+        {
+          "start": 6.8,
+          "end": 9.2,
+          "label": "s4_g1",
+          "series": "series_493"
+        },
+        {
+          "start": 9.2,
+          "end": 11.2,
+          "label": "s4_g2",
+          "series": "series_494"
+        },
+        {
+          "start": 11.2,
+          "end": 13.5,
+          "label": "s4_g3",
+          "series": "series_495"
+        },
+        {
+          "start": 13.5,
+          "end": 18.0,
+          "label": "s4_g4",
+          "series": "series_496"
+        },
+        {
+          "start": 18.0,
+          "end": 19.995,
+          "label": "penutupan",
+          "series": "series_497"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1821_seri1",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12.mp4",
+      "path_glob": null,
+      "expect_seconds": 49.768,
+      "durasi_terukur": 49.768,
+      "durasi_stream": 49.768,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1821",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 28.8,
+          "label": "persiapan",
+          "series": "series_498"
+        },
+        {
+          "start": 28.8,
+          "end": 32.0,
+          "label": "s1_g1",
+          "series": "series_499"
+        },
+        {
+          "start": 32.0,
+          "end": 35.0,
+          "label": "s1_g2",
+          "series": "series_500"
+        },
+        {
+          "start": 35.0,
+          "end": 38.8,
+          "label": "s1_g3",
+          "series": "series_501"
+        },
+        {
+          "start": 38.8,
+          "end": 44.8,
+          "label": "s1_g4",
+          "series": "series_502"
+        },
+        {
+          "start": 44.8,
+          "end": 49.768,
+          "label": "penutupan",
+          "series": "series_503"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1821_seri2",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.12 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 30.775,
+      "durasi_terukur": 30.775,
+      "durasi_stream": 30.775,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1821",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.0,
+          "label": "persiapan",
+          "series": "series_504"
+        },
+        {
+          "start": 9.0,
+          "end": 13.0,
+          "label": "s2_g1",
+          "series": "series_505"
+        },
+        {
+          "start": 13.0,
+          "end": 16.2,
+          "label": "s2_g2",
+          "series": "series_506"
+        },
+        {
+          "start": 16.2,
+          "end": 20.0,
+          "label": "s2_g3",
+          "series": "series_507"
+        },
+        {
+          "start": 20.0,
+          "end": 27.0,
+          "label": "s2_g4",
+          "series": "series_508"
+        },
+        {
+          "start": 27.0,
+          "end": 30.775,
+          "label": "penutupan",
+          "series": "series_509"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1821_seri3",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.13.mp4",
+      "path_glob": null,
+      "expect_seconds": 38.149,
+      "durasi_terukur": 38.149,
+      "durasi_stream": 38.149,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1821",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 16.0,
+          "label": "persiapan",
+          "series": "series_510"
+        },
+        {
+          "start": 16.0,
+          "end": 19.5,
+          "label": "s3_g1",
+          "series": "series_511"
+        },
+        {
+          "start": 19.5,
+          "end": 23.0,
+          "label": "s3_g2",
+          "series": "series_512"
+        },
+        {
+          "start": 23.0,
+          "end": 26.8,
+          "label": "s3_g3",
+          "series": "series_513"
+        },
+        {
+          "start": 26.8,
+          "end": 32.5,
+          "label": "s3_g4",
+          "series": "series_514"
+        },
+        {
+          "start": 32.5,
+          "end": 38.149,
+          "label": "penutupan",
+          "series": "series_515"
+        }
+      ]
+    },
+    {
+      "name": "WA_2026-11-28_1821_seri4",
+      "path": "/home/farharzl/Alumada/Machine Learning Project/annotasi/dataset03/video/WA_2026-11-28_1821/WhatsApp Video 2026-11-28 at 18.21.14 (1).mp4",
+      "path_glob": null,
+      "expect_seconds": 38.478,
+      "durasi_terukur": 38.478,
+      "durasi_stream": 38.478,
+      "rot_display": 0,
+      "location": "WA_2026-11-28_1821",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.2,
+          "label": "persiapan",
+          "series": "series_516"
+        },
+        {
+          "start": 10.2,
+          "end": 14.8,
+          "label": "s4_g1",
+          "series": "series_517"
+        },
+        {
+          "start": 14.8,
+          "end": 18.5,
+          "label": "s4_g2",
+          "series": "series_518"
+        },
+        {
+          "start": 18.5,
+          "end": 22.8,
+          "label": "s4_g3",
+          "series": "series_519"
+        },
+        {
+          "start": 22.8,
+          "end": 29.0,
+          "label": "s4_g4",
+          "series": "series_520"
+        },
+        {
+          "start": 29.0,
+          "end": 38.478,
+          "label": "penutupan",
+          "series": "series_521"
+        }
+      ]
+    }
+  ]
+}

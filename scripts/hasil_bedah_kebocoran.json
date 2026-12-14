@@ -1,0 +1,131 @@
+{
+  "n_klip": 68,
+  "n_ruangan": 14,
+  "n_kelas": 4,
+  "peluang_ruangan": 0.0714,
+  "peluang_kelas": 0.25,
+  "subset": {
+    "xy_only": {
+      "blok": [
+        "body_xy"
+      ],
+      "statistik": "median+std",
+      "dim": 52,
+      "acc_ruangan": 0.4853,
+      "lift_ruangan": 6.794,
+      "acc_kelas": 0.5882,
+      "lift_kelas": 2.353
+    },
+    "dxy_only": {
+      "blok": [
+        "body_dxy"
+      ],
+      "statistik": "median+std",
+      "dim": 52,
+      "acc_ruangan": 0.2059,
+      "lift_ruangan": 2.882,
+      "acc_kelas": 0.4412,
+      "lift_kelas": 1.765
+    },
+    "angles_only": {
+      "blok": [
+        "body_angles"
+      ],
+      "statistik": "median+std",
+      "dim": 40,
+      "acc_ruangan": 0.3529,
+      "lift_ruangan": 4.941,
+      "acc_kelas": 0.6029,
+      "lift_kelas": 2.412
+    },
+    "vis_only": {
+      "blok": [
+        "body_vis"
+      ],
+      "statistik": "median+std",
+      "dim": 26,
+      "acc_ruangan": 0.3529,
+      "lift_ruangan": 4.941,
+      "acc_kelas": 0.4265,
+      "lift_kelas": 1.706
+    },
+    "tanpa_xy": {
+      "blok": [
+        "body_vis",
+        "body_dxy",
+        "body_angles"
+      ],
+      "statistik": "median+std",
+      "dim": 118,
+      "acc_ruangan": 0.4118,
+      "lift_ruangan": 5.765,
+      "acc_kelas": 0.5294,
+      "lift_kelas": 2.118
+    },
+    "lengkap": {
+      "blok": [
+        "body_xy",
+        "body_vis",
+        "body_dxy",
+        "body_angles"
+      ],
+      "statistik": "median+std",
+      "dim": 170,
+      "acc_ruangan": 0.5,
+      "lift_ruangan": 7.0,
+      "acc_kelas": 0.5294,
+      "lift_kelas": 2.118
+    },
+    "std_lengkap": {
+      "blok": [
+        "body_xy",
+        "body_vis",
+        "body_dxy",
+        "body_angles"
+      ],
+      "statistik": "std",
+      "dim": 85,
+      "acc_ruangan": 0.4412,
+      "lift_ruangan": 6.176,
+      "acc_kelas": 0.5294,
+      "lift_kelas": 2.118
+    },
+    "std_dxy_angles": {
+      "blok": [
+        "body_dxy",
+        "body_angles"
+      ],
+      "statistik": "std",
+      "dim": 46,
+      "acc_ruangan": 0.3529,
+      "lift_ruangan": 4.941,
+      "acc_kelas": 0.5,
+      "lift_kelas": 2.0
+    },
+    "std_angles": {
+      "blok": [
+        "body_angles"
+      ],
+      "statistik": "std",
+      "dim": 20,
+      "acc_ruangan": 0.3382,
+      "lift_ruangan": 4.735,
+      "acc_kelas": 0.5735,
+      "lift_kelas": 2.294
+    },
+    "median_lengkap": {
+      "blok": [
+        "body_xy",
+        "body_vis",
+        "body_dxy",
+        "body_angles"
+      ],
+      "statistik": "median",
+      "dim": 85,
+      "acc_ruangan": 0.3676,
+      "lift_ruangan": 5.147,
+      "acc_kelas": 0.6029,
+      "lift_kelas": 2.412
+    }
+  }
+}

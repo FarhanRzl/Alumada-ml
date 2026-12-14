@@ -1,0 +1,124 @@
+{
+ "panjang_f": {
+  "0": 30,
+  "10": 60,
+  "50": 81,
+  "90": 150,
+  "95": 163,
+  "99": 203,
+  "100": 255
+ },
+ "n_gerak": 368,
+ "lebih_48f": 0.978,
+ "tabel_window": [
+  {
+   "L": 48,
+   "stride": 8,
+   "muat_penuh": 0.014,
+   "cakupan_median": 0.593,
+   "n_window": 8938,
+   "window_per_klip": 131
+  },
+  {
+   "L": 96,
+   "stride": 16,
+   "muat_penuh": 0.606,
+   "cakupan_median": 1.0,
+   "n_window": 4280,
+   "window_per_klip": 63
+  },
+  {
+   "L": 128,
+   "stride": 16,
+   "muat_penuh": 0.796,
+   "cakupan_median": 1.0,
+   "n_window": 4144,
+   "window_per_klip": 61
+  },
+  {
+   "L": 150,
+   "stride": 25,
+   "muat_penuh": 0.848,
+   "cakupan_median": 1.0,
+   "n_window": 2606,
+   "window_per_klip": 38
+  },
+  {
+   "L": 160,
+   "stride": 16,
+   "muat_penuh": 0.894,
+   "cakupan_median": 1.0,
+   "n_window": 4008,
+   "window_per_klip": 59
+  },
+  {
+   "L": 128,
+   "stride": 32,
+   "muat_penuh": 0.766,
+   "cakupan_median": 1.0,
+   "n_window": 2084,
+   "window_per_klip": 31
+  },
+  {
+   "L": 150,
+   "stride": 30,
+   "muat_penuh": 0.864,
+   "cakupan_median": 1.0,
+   "n_window": 2181,
+   "window_per_klip": 32
+  }
+ ],
+ "geser_bebas": [
+  {
+   "L": 48,
+   "cakupan_median": 0.593,
+   "muat_penuh": 0.019
+  },
+  {
+   "L": 64,
+   "cakupan_median": 0.79,
+   "muat_penuh": 0.166
+  },
+  {
+   "L": 81,
+   "cakupan_median": 0.97,
+   "muat_penuh": 0.495
+  },
+  {
+   "L": 96,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.726
+  },
+  {
+   "L": 112,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.802
+  },
+  {
+   "L": 128,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.848
+  },
+  {
+   "L": 150,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.927
+  },
+  {
+   "L": 160,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.94
+  },
+  {
+   "L": 210,
+   "cakupan_median": 1.0,
+   "muat_penuh": 0.997
+  }
+ ],
+ "window_sentuh_gerakan": {
+  "median": 16.0,
+  "min": 5,
+  "max": 37,
+  "per_gerakan": 17.0
+ }
+}

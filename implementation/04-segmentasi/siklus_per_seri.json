@@ -1,0 +1,36 @@
+{
+ "n_klip_8": 24,
+ "semua": -3.8,
+ "seri1": {
+  "klip": 6,
+  "efek_persen": 0.9,
+  "null_p5_persen": -7.5,
+  "null_p95_persen": 7.6,
+  "p_value": 0.884
+ },
+ "seri2": {
+  "klip": 6,
+  "efek_persen": -7.3,
+  "null_p5_persen": -5.4,
+  "null_p95_persen": 4.6,
+  "p_value": 0.017
+ },
+ "seri3": {
+  "klip": 6,
+  "efek_persen": -6.8,
+  "null_p5_persen": -5.4,
+  "null_p95_persen": 5.2,
+  "p_value": 0.035
+ },
+ "seri4": {
+  "klip": 6,
+  "efek_persen": -0.0,
+  "null_p5_persen": -4.9,
+  "null_p95_persen": 7.0,
+  "p_value": 0.991
+ },
+ "tanpa_seri4": {
+  "klip": 18,
+  "efek_persen": -5.6
+ }
+}

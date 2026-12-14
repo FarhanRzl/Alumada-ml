@@ -1,0 +1,43 @@
+{
+  "versi": 1,
+  "keterangan": "Kosakata bersama untuk rubrics/seriN.json. Bukan rubrik — rubrik per seri ada di rubrics/. Berkas ini sengaja diletakkan di luar rubrics/ supaya validate_rubric.py tidak memperlakukannya sebagai rubrik.",
+  "satuan": {
+    "derajat": "Sudut sendi dalam derajat, dihitung dari vektor tiga landmark. Disimpan sebagai (sin, cos) di matriks fitur, tapi rubrik menyebut derajat karena itu yang dipakai instruktur.",
+    "torso": "Panjang relatif terhadap panjang torso klip itu sendiri. 1.0 = sepanjang torso. TIDAK PERNAH piksel dan TIDAK PERNAH meter — supaya skor tidak bergantung jarak kamera.",
+    "detik": "Selisih waktu absolut.",
+    "rasio": "Perbandingan dua besaran tanpa satuan (mis. panjang tongkat / lebar bahu).",
+    "persen": "Porsi 0-100."
+  },
+  "sumber": {
+    "body": "MediaPipe 13 landmark (nose, bahu, siku, pergelangan, pinggul, lutut, pergelangan kaki). Tersedia hari ini.",
+    "stick": "Deteksi/tracking tongkat. BELUM tersedia — menunggu E4 (OpenCV) dan E3 (keypoint 3 titik). Indikator bersumber 'stick' WAJIB dilaporkan unobservable selama modul ini belum ada.",
+    "fusion": "Gabungan body + stick. Ikut tidak tersedia sampai modul stick ada."
+  },
+  "arah": {
+    "makin_besar_makin_baik": "Nilai lebih besar = lebih baik. Contoh: kedalaman kuda-kuda.",
+    "makin_kecil_makin_baik": "Nilai lebih kecil = lebih baik. Contoh: simpangan dari referensi.",
+    "dua_arah": "Menyimpang ke dua arah sama-sama salah. Contoh: sudut siku terhadap target (terlalu lurus dan terlalu tekuk sama buruknya)."
+  },
+  "status": {
+    "compliant": "Indikator memenuhi standar.",
+    "needs_improvement": "Ada penyimpangan terukur di luar toleransi.",
+    "unobservable": "Indikator tidak dapat dinilai secara andal (landmark hilang, tongkat tidak terdeteksi, atau kamera di luar rentang kalibrasi). TIDAK diberi nilai nol."
+  },
+  "status_job": {
+    "completed": "Semua gerakan dinilai, coverage memadai.",
+    "low_quality": "Coverage memadai tetapi confidence pengukuran rendah.",
+    "incomplete": "Cakupan indikator di bawah ambang; skor tidak diterbitkan (null).",
+    "series_mismatch": "Seri yang dideklarasikan tidak cocok dengan hasil model; skor teknik tidak diterbitkan.",
+    "failed": "Pemrosesan gagal; tidak ada skor."
+  },
+  "aturan_skor": {
+    "bobot_indikator": "Jumlah bobot seluruh indikator dalam satu gerakan HARUS 1.0.",
+    "bobot_gerakan": "Jumlah bobot seluruh gerakan dalam satu seri HARUS 1.0.",
+    "unobservable": "Indikator unobservable DIKELUARKAN dari perhitungan, bobot yang tersisa dinormalisasi ulang, dan coverage dilaporkan bersama skor. Skor tidak boleh diterbitkan tanpa coverage.",
+    "coverage": "coverage = jumlah bobot indikator yang teramati / 1.0. Bila coverage < ambang.coverage_minimum, technical_score = null dan status = incomplete.",
+    "penalti_nol": "Indikator unobservable tidak pernah diberi nilai 0. Nilai 0 hanya sah bila memang terukur dan memang nol."
+  },
+  "provenance_toleransi": {
+    "usulan_teknis_belum_divalidasi": "Angka toleransi di berkas rubrik adalah USULAN untuk memberi bentuk yang bisa diuji, bukan standar. Wajib diganti setelah instruktur mengesahkan. assessment_engine menolak menerbitkan skor bila status_pengesahan != 'disahkan_instruktur'."
+  }
+}

@@ -1,0 +1,60 @@
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Node / frontend build ---
+node_modules/
+dist/
+build/
+.vite/
+
+# --- Klon repo lain (punya .git sendiri) ---
+# action-recognition/repo/ = clone Visary-project (github.com/FarhanRzl/Visary-project).
+# Kalau di-commit jadi gitlink rusak; clone ulang di tempat, jangan disalin.
+action-recognition/repo/
+action-recognition/**/.git/
+
+# --- Media & arsip besar (bukan sumber) ---
+# Video mentah & olahan tidak masuk repo. Simpan di storage terpisah /
+# unduh ulang dari sumber; semuanya bisa direproduksi dari skrip di repo.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+!web/frontend/package-lock.json
+
+# Dataset video per-sesi: hanya metadata & CSV yang di-commit
+annotasi/*/video/
+annotasi/**/video/
+annotasi/frames_for_annotation/
+segment_out/video/
+
+# --- Artefak hasil jalan (bisa dibuat ulang) ---
+*.log
+*.tmp
+output_batch/
+out/
+hasil_dataset*.zip
+kaggle-upload/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Rahasia ---
+.env
+.env.*
+!.env.example
+*.pem
+*_rsa
+*_ed25519

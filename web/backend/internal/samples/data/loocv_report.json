@@ -1,0 +1,91 @@
+{
+  "body": {
+    "basis": "split tersimpan 24/8/8 (lokasi train {2,3,4,8,9,10}, val {1,7}, uji {5,6})",
+    "n_fold": 8,
+    "n_fold_dipakai": 8,
+    "n_fold_dilewati": 0,
+    "n_kelas": 4,
+    "peluang_tebak": 0.25,
+    "acc_mean": 0.5,
+    "acc_std": 0.5,
+    "acc_min": 0.0,
+    "acc_max": 1.0,
+    "acc_median": 0.5,
+    "lift_vs_peluang": 2.0,
+    "n_fold_benar": 4,
+    "n_fold_salah": 4,
+    "n_fold_tanpa_benar": 0,
+    "klip_benar": [
+      "series_17",
+      "series_19",
+      "series_33",
+      "series_34"
+    ],
+    "klip_salah": [
+      "series_18",
+      "series_20",
+      "series_35",
+      "series_36"
+    ],
+    "detail": [
+      {
+        "clip": "series_17",
+        "true": "seri1",
+        "pred": "seri1",
+        "p": 0.4163,
+        "n_window": 219
+      },
+      {
+        "clip": "series_18",
+        "true": "seri2",
+        "pred": "seri3",
+        "p": 0.3797,
+        "n_window": 158
+      },
+      {
+        "clip": "series_19",
+        "true": "seri3",
+        "pred": "seri3",
+        "p": 0.6265,
+        "n_window": 178
+      },
+      {
+        "clip": "series_20",
+        "true": "seri4",
+        "pred": "seri3",
+        "p": 0.4138,
+        "n_window": 188
+      },
+      {
+        "clip": "series_33",
+        "true": "seri1",
+        "pred": "seri1",
+        "p": 0.6526,
+        "n_window": 148
+      },
+      {
+        "clip": "series_34",
+        "true": "seri2",
+        "pred": "seri2",
+        "p": 0.6016,
+        "n_window": 84
+      },
+      {
+        "clip": "series_35",
+        "true": "seri3",
+        "pred": "seri2",
+        "p": 0.5358,
+        "n_window": 89
+      },
+      {
+        "clip": "series_36",
+        "true": "seri4",
+        "pred": "seri3",
+        "p": 0.5044,
+        "n_window": 93
+      }
+    ],
+    "n_window_uji": 1157,
+    "verdict": "INDIKATIF SAJA"
+  }
+}

@@ -1,0 +1,294 @@
+{
+ "pose": "/home/farharzl/.hermes/cache/scratch/ds03_pose.csv",
+ "seq_len": 48,
+ "stride": 8,
+ "ringkas": {
+  "n_klip": 68,
+  "n_window": 8938,
+  "detektor": {
+   "jarak_min": 45,
+   "ambang_rel": 0.3,
+   "halus": 5,
+   "fps": 30.0
+  },
+  "anotasi_total": 950,
+  "anotasi_median": 13.0,
+  "detektor_total": 902,
+  "detektor_mae": 2.8529411764705883,
+  "segmen_antar_puncak": 834,
+  "unit_median_frame": 51.0,
+  "unit_p10_frame": 45.0,
+  "unit_p90_frame": 117.0,
+  "unit_median_detik": 1.7,
+  "unit_lebin_window": 0.3225419664268585,
+  "window_kotor_1batas": 0.5348837209302325,
+  "window_kotor_2batas": 0.0,
+  "purity_median": 0.953125,
+  "purity_p10": 0.6,
+  "purity_ge_090": 0.5595823095823096
+ },
+ "sapuan_parameter": [
+  {
+   "jarak_min": 45,
+   "ambang_rel": 0.3,
+   "total": 902,
+   "median_galat": -0.5,
+   "mae": 2.8529411764705883
+  },
+  {
+   "jarak_min": 38,
+   "ambang_rel": 0.3,
+   "total": 1005,
+   "median_galat": 1.0,
+   "mae": 3.0441176470588234
+  },
+  {
+   "jarak_min": 38,
+   "ambang_rel": 0.4,
+   "total": 890,
+   "median_galat": 0.0,
+   "mae": 3.0588235294117645
+  },
+  {
+   "jarak_min": 52,
+   "ambang_rel": 0.3,
+   "total": 804,
+   "median_galat": -1.0,
+   "mae": 3.1470588235294117
+  },
+  {
+   "jarak_min": 30,
+   "ambang_rel": 0.5,
+   "total": 906,
+   "median_galat": -0.5,
+   "mae": 3.2058823529411766
+  },
+  {
+   "jarak_min": 38,
+   "ambang_rel": 0.5,
+   "total": 793,
+   "median_galat": -2.0,
+   "mae": 3.2205882352941178
+  },
+  {
+   "jarak_min": 45,
+   "ambang_rel": 0.4,
+   "total": 799,
+   "median_galat": -2.0,
+   "mae": 3.2794117647058822
+  },
+  {
+   "jarak_min": 30,
+   "ambang_rel": 0.6,
+   "total": 810,
+   "median_galat": -1.5,
+   "mae": 3.323529411764706
+  },
+  {
+   "jarak_min": 30,
+   "ambang_rel": 0.4,
+   "total": 1038,
+   "median_galat": 2.0,
+   "mae": 3.3529411764705883
+  },
+  {
+   "jarak_min": 20,
+   "ambang_rel": 0.6,
+   "total": 1028,
+   "median_galat": 2.0,
+   "mae": 3.4411764705882355
+  },
+  {
+   "jarak_min": 60,
+   "ambang_rel": 0.3,
+   "total": 733,
+   "median_galat": -3.0,
+   "mae": 3.6029411764705883
+  },
+  {
+   "jarak_min": 52,
+   "ambang_rel": 0.4,
+   "total": 724,
+   "median_galat": -3.0,
+   "mae": 3.8529411764705883
+  },
+  {
+   "jarak_min": 38,
+   "ambang_rel": 0.6,
+   "total": 714,
+   "median_galat": -3.0,
+   "mae": 3.8823529411764706
+  },
+  {
+   "jarak_min": 45,
+   "ambang_rel": 0.5,
+   "total": 711,
+   "median_galat": -3.0,
+   "mae": 4.044117647058823
+  },
+  {
+   "jarak_min": 30,
+   "ambang_rel": 0.3,
+   "total": 1186,
+   "median_galat": 3.5,
+   "mae": 4.470588235294118
+  },
+  {
+   "jarak_min": 60,
+   "ambang_rel": 0.4,
+   "total": 661,
+   "median_galat": -4.0,
+   "mae": 4.514705882352941
+  },
+  {
+   "jarak_min": 20,
+   "ambang_rel": 0.5,
+   "total": 1176,
+   "median_galat": 3.0,
+   "mae": 4.705882352941177
+  },
+  {
+   "jarak_min": 52,
+   "ambang_rel": 0.5,
+   "total": 650,
+   "median_galat": -4.0,
+   "mae": 4.735294117647059
+  },
+  {
+   "jarak_min": 45,
+   "ambang_rel": 0.6,
+   "total": 642,
+   "median_galat": -4.0,
+   "mae": 4.794117647058823
+  },
+  {
+   "jarak_min": 75,
+   "ambang_rel": 0.3,
+   "total": 631,
+   "median_galat": -5.0,
+   "mae": 4.8088235294117645
+  },
+  {
+   "jarak_min": 60,
+   "ambang_rel": 0.5,
+   "total": 601,
+   "median_galat": -4.0,
+   "mae": 5.25
+  },
+  {
+   "jarak_min": 52,
+   "ambang_rel": 0.6,
+   "total": 590,
+   "median_galat": -5.0,
+   "mae": 5.411764705882353
+  },
+  {
+   "jarak_min": 75,
+   "ambang_rel": 0.4,
+   "total": 572,
+   "median_galat": -5.0,
+   "mae": 5.647058823529412
+  },
+  {
+   "jarak_min": 60,
+   "ambang_rel": 0.6,
+   "total": 544,
+   "median_galat": -5.0,
+   "mae": 5.970588235294118
+  },
+  {
+   "jarak_min": 75,
+   "ambang_rel": 0.5,
+   "total": 524,
+   "median_galat": -6.0,
+   "mae": 6.294117647058823
+  },
+  {
+   "jarak_min": 12,
+   "ambang_rel": 0.6,
+   "total": 1356,
+   "median_galat": 5.0,
+   "mae": 6.5588235294117645
+  },
+  {
+   "jarak_min": 20,
+   "ambang_rel": 0.4,
+   "total": 1357,
+   "median_galat": 6.0,
+   "mae": 6.720588235294118
+  },
+  {
+   "jarak_min": 75,
+   "ambang_rel": 0.6,
+   "total": 490,
+   "median_galat": -6.0,
+   "mae": 6.764705882352941
+  },
+  {
+   "jarak_min": 20,
+   "ambang_rel": 0.3,
+   "total": 1594,
+   "median_galat": 8.0,
+   "mae": 9.794117647058824
+  },
+  {
+   "jarak_min": 12,
+   "ambang_rel": 0.5,
+   "total": 1599,
+   "median_galat": 8.0,
+   "mae": 9.867647058823529
+  },
+  {
+   "jarak_min": 12,
+   "ambang_rel": 0.4,
+   "total": 1881,
+   "median_galat": 12.0,
+   "mae": 13.955882352941176
+  },
+  {
+   "jarak_min": 12,
+   "ambang_rel": 0.3,
+   "total": 2233,
+   "median_galat": 15.0,
+   "mae": 18.985294117647058
+  }
+ ],
+ "analitik": {
+  "16": {
+   "kotor": 1.0,
+   "purity": 0.8330845904597787
+  },
+  "30": {
+   "kotor": 1.0,
+   "purity": 0.7129362712809392
+  },
+  "48": {
+   "kotor": 1.0,
+   "purity": 0.7497759193495093
+  },
+  "64": {
+   "kotor": 0.75112,
+   "purity": 0.812313619441352
+  },
+  "72": {
+   "kotor": 0.6658533333333333,
+   "purity": 0.8334125749376913
+  },
+  "79": {
+   "kotor": 0.6070733333333334,
+   "purity": 0.8479298393760005
+  },
+  "96": {
+   "kotor": 0.49910333333333334,
+   "purity": 0.8751536729623138
+  },
+  "128": {
+   "kotor": 0.37395666666666666,
+   "purity": 0.9066074472929369
+  },
+  "255": {
+   "kotor": 0.18761,
+   "purity": 0.9532286391842006
+  }
+ }
+}

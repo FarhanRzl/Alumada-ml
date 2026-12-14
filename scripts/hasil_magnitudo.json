@@ -1,0 +1,623 @@
+{
+  "n_klip": 68,
+  "batas_torso": 5.0,
+  "median": 1.771,
+  "maks": 2.941,
+  "total_frame": 74436,
+  "total_torso_dilantai": 5604,
+  "korelasi_lantai": -0.048,
+  "per_klip": [
+    {
+      "clip": "series_52",
+      "label": "seri4",
+      "maks_torso": 2.941,
+      "frames": 600,
+      "torso_dilantai": 0,
+      "pinggul": 590,
+      "bahu": 590
+    },
+    {
+      "clip": "series_29",
+      "label": "seri1",
+      "maks_torso": 2.136,
+      "frames": 1841,
+      "torso_dilantai": 145,
+      "pinggul": 1757,
+      "bahu": 1757
+    },
+    {
+      "clip": "series_63",
+      "label": "seri3",
+      "maks_torso": 2.124,
+      "frames": 880,
+      "torso_dilantai": 0,
+      "pinggul": 868,
+      "bahu": 868
+    },
+    {
+      "clip": "series_33",
+      "label": "seri1",
+      "maks_torso": 2.076,
+      "frames": 1463,
+      "torso_dilantai": 2,
+      "pinggul": 1458,
+      "bahu": 1458
+    },
+    {
+      "clip": "series_09",
+      "label": "seri1",
+      "maks_torso": 2.051,
+      "frames": 1321,
+      "torso_dilantai": 3,
+      "pinggul": 1287,
+      "bahu": 1287
+    },
+    {
+      "clip": "series_21",
+      "label": "seri1",
+      "maks_torso": 2.05,
+      "frames": 1169,
+      "torso_dilantai": 203,
+      "pinggul": 1166,
+      "bahu": 1166
+    },
+    {
+      "clip": "series_62",
+      "label": "seri2",
+      "maks_torso": 2.045,
+      "frames": 728,
+      "torso_dilantai": 302,
+      "pinggul": 727,
+      "bahu": 727
+    },
+    {
+      "clip": "series_37",
+      "label": "seri1",
+      "maks_torso": 2.03,
+      "frames": 911,
+      "torso_dilantai": 0,
+      "pinggul": 911,
+      "bahu": 911
+    },
+    {
+      "clip": "series_35",
+      "label": "seri3",
+      "maks_torso": 2.026,
+      "frames": 1390,
+      "torso_dilantai": 159,
+      "pinggul": 1384,
+      "bahu": 1384
+    },
+    {
+      "clip": "series_61",
+      "label": "seri1",
+      "maks_torso": 2.018,
+      "frames": 1306,
+      "torso_dilantai": 0,
+      "pinggul": 1296,
+      "bahu": 1296
+    },
+    {
+      "clip": "series_22",
+      "label": "seri2",
+      "maks_torso": 2.015,
+      "frames": 825,
+      "torso_dilantai": 65,
+      "pinggul": 823,
+      "bahu": 823
+    },
+    {
+      "clip": "series_54",
+      "label": "seri2",
+      "maks_torso": 2.004,
+      "frames": 827,
+      "torso_dilantai": 0,
+      "pinggul": 827,
+      "bahu": 827
+    },
+    {
+      "clip": "series_10",
+      "label": "seri2",
+      "maks_torso": 1.958,
+      "frames": 849,
+      "torso_dilantai": 327,
+      "pinggul": 849,
+      "bahu": 849
+    },
+    {
+      "clip": "series_03",
+      "label": "seri3",
+      "maks_torso": 1.953,
+      "frames": 1465,
+      "torso_dilantai": 61,
+      "pinggul": 1465,
+      "bahu": 1465
+    },
+    {
+      "clip": "series_34",
+      "label": "seri2",
+      "maks_torso": 1.943,
+      "frames": 1670,
+      "torso_dilantai": 23,
+      "pinggul": 1654,
+      "bahu": 1654
+    },
+    {
+      "clip": "series_02",
+      "label": "seri2",
+      "maks_torso": 1.926,
+      "frames": 1430,
+      "torso_dilantai": 6,
+      "pinggul": 1430,
+      "bahu": 1430
+    },
+    {
+      "clip": "series_06",
+      "label": "seri2",
+      "maks_torso": 1.908,
+      "frames": 874,
+      "torso_dilantai": 264,
+      "pinggul": 874,
+      "bahu": 874
+    },
+    {
+      "clip": "series_23",
+      "label": "seri3",
+      "maks_torso": 1.899,
+      "frames": 1089,
+      "torso_dilantai": 91,
+      "pinggul": 1089,
+      "bahu": 1089
+    },
+    {
+      "clip": "series_18",
+      "label": "seri2",
+      "maks_torso": 1.87,
+      "frames": 1300,
+      "torso_dilantai": 4,
+      "pinggul": 1300,
+      "bahu": 1300
+    },
+    {
+      "clip": "series_19",
+      "label": "seri3",
+      "maks_torso": 1.865,
+      "frames": 1457,
+      "torso_dilantai": 470,
+      "pinggul": 1453,
+      "bahu": 1453
+    },
+    {
+      "clip": "series_67",
+      "label": "seri3",
+      "maks_torso": 1.861,
+      "frames": 1144,
+      "torso_dilantai": 0,
+      "pinggul": 1144,
+      "bahu": 1144
+    },
+    {
+      "clip": "series_47",
+      "label": "seri3",
+      "maks_torso": 1.857,
+      "frames": 930,
+      "torso_dilantai": 216,
+      "pinggul": 928,
+      "bahu": 928
+    },
+    {
+      "clip": "series_55",
+      "label": "seri3",
+      "maks_torso": 1.85,
+      "frames": 1018,
+      "torso_dilantai": 0,
+      "pinggul": 1018,
+      "bahu": 1018
+    },
+    {
+      "clip": "series_12",
+      "label": "seri4",
+      "maks_torso": 1.847,
+      "frames": 624,
+      "torso_dilantai": 40,
+      "pinggul": 581,
+      "bahu": 581
+    },
+    {
+      "clip": "series_46",
+      "label": "seri2",
+      "maks_torso": 1.838,
+      "frames": 639,
+      "torso_dilantai": 139,
+      "pinggul": 629,
+      "bahu": 629
+    },
+    {
+      "clip": "series_43",
+      "label": "seri3",
+      "maks_torso": 1.834,
+      "frames": 1558,
+      "torso_dilantai": 0,
+      "pinggul": 1523,
+      "bahu": 1523
+    },
+    {
+      "clip": "series_13",
+      "label": "seri1",
+      "maks_torso": 1.829,
+      "frames": 1320,
+      "torso_dilantai": 0,
+      "pinggul": 1316,
+      "bahu": 1316
+    },
+    {
+      "clip": "series_24",
+      "label": "seri4",
+      "maks_torso": 1.822,
+      "frames": 1173,
+      "torso_dilantai": 87,
+      "pinggul": 1173,
+      "bahu": 1173
+    },
+    {
+      "clip": "series_41",
+      "label": "seri1",
+      "maks_torso": 1.82,
+      "frames": 1637,
+      "torso_dilantai": 53,
+      "pinggul": 1616,
+      "bahu": 1616
+    },
+    {
+      "clip": "series_57",
+      "label": "seri1",
+      "maks_torso": 1.817,
+      "frames": 1308,
+      "torso_dilantai": 0,
+      "pinggul": 1308,
+      "bahu": 1308
+    },
+    {
+      "clip": "series_30",
+      "label": "seri2",
+      "maks_torso": 1.802,
+      "frames": 1350,
+      "torso_dilantai": 0,
+      "pinggul": 1332,
+      "bahu": 1332
+    },
+    {
+      "clip": "series_44",
+      "label": "seri4",
+      "maks_torso": 1.801,
+      "frames": 1171,
+      "torso_dilantai": 243,
+      "pinggul": 1162,
+      "bahu": 1162
+    },
+    {
+      "clip": "series_17",
+      "label": "seri1",
+      "maks_torso": 1.789,
+      "frames": 1788,
+      "torso_dilantai": 2,
+      "pinggul": 1788,
+      "bahu": 1788
+    },
+    {
+      "clip": "series_31",
+      "label": "seri3",
+      "maks_torso": 1.772,
+      "frames": 1726,
+      "torso_dilantai": 3,
+      "pinggul": 1722,
+      "bahu": 1722
+    },
+    {
+      "clip": "series_20",
+      "label": "seri4",
+      "maks_torso": 1.77,
+      "frames": 1543,
+      "torso_dilantai": 176,
+      "pinggul": 1540,
+      "bahu": 1540
+    },
+    {
+      "clip": "series_40",
+      "label": "seri4",
+      "maks_torso": 1.77,
+      "frames": 602,
+      "torso_dilantai": 0,
+      "pinggul": 602,
+      "bahu": 602
+    },
+    {
+      "clip": "series_27",
+      "label": "seri3",
+      "maks_torso": 1.768,
+      "frames": 741,
+      "torso_dilantai": 0,
+      "pinggul": 741,
+      "bahu": 741
+    },
+    {
+      "clip": "series_25",
+      "label": "seri1",
+      "maks_torso": 1.767,
+      "frames": 660,
+      "torso_dilantai": 0,
+      "pinggul": 660,
+      "bahu": 660
+    },
+    {
+      "clip": "series_49",
+      "label": "seri1",
+      "maks_torso": 1.767,
+      "frames": 1035,
+      "torso_dilantai": 7,
+      "pinggul": 994,
+      "bahu": 994
+    },
+    {
+      "clip": "series_66",
+      "label": "seri2",
+      "maks_torso": 1.765,
+      "frames": 923,
+      "torso_dilantai": 0,
+      "pinggul": 923,
+      "bahu": 923
+    },
+    {
+      "clip": "series_53",
+      "label": "seri1",
+      "maks_torso": 1.763,
+      "frames": 1382,
+      "torso_dilantai": 0,
+      "pinggul": 1382,
+      "bahu": 1382
+    },
+    {
+      "clip": "series_64",
+      "label": "seri4",
+      "maks_torso": 1.742,
+      "frames": 600,
+      "torso_dilantai": 274,
+      "pinggul": 599,
+      "bahu": 599
+    },
+    {
+      "clip": "series_26",
+      "label": "seri2",
+      "maks_torso": 1.738,
+      "frames": 665,
+      "torso_dilantai": 0,
+      "pinggul": 665,
+      "bahu": 665
+    },
+    {
+      "clip": "series_36",
+      "label": "seri4",
+      "maks_torso": 1.734,
+      "frames": 1119,
+      "torso_dilantai": 0,
+      "pinggul": 1101,
+      "bahu": 1101
+    },
+    {
+      "clip": "series_48",
+      "label": "seri4",
+      "maks_torso": 1.73,
+      "frames": 1112,
+      "torso_dilantai": 0,
+      "pinggul": 1106,
+      "bahu": 1106
+    },
+    {
+      "clip": "series_01",
+      "label": "seri1",
+      "maks_torso": 1.728,
+      "frames": 2006,
+      "torso_dilantai": 1,
+      "pinggul": 2006,
+      "bahu": 2006
+    },
+    {
+      "clip": "series_45",
+      "label": "seri1",
+      "maks_torso": 1.709,
+      "frames": 1407,
+      "torso_dilantai": 174,
+      "pinggul": 1398,
+      "bahu": 1398
+    },
+    {
+      "clip": "series_65",
+      "label": "seri1",
+      "maks_torso": 1.704,
+      "frames": 1493,
+      "torso_dilantai": 6,
+      "pinggul": 1481,
+      "bahu": 1481
+    },
+    {
+      "clip": "series_32",
+      "label": "seri4",
+      "maks_torso": 1.701,
+      "frames": 1147,
+      "torso_dilantai": 0,
+      "pinggul": 1142,
+      "bahu": 1142
+    },
+    {
+      "clip": "series_11",
+      "label": "seri3",
+      "maks_torso": 1.7,
+      "frames": 635,
+      "torso_dilantai": 242,
+      "pinggul": 628,
+      "bahu": 628
+    },
+    {
+      "clip": "series_15",
+      "label": "seri3",
+      "maks_torso": 1.7,
+      "frames": 1184,
+      "torso_dilantai": 63,
+      "pinggul": 1166,
+      "bahu": 1166
+    },
+    {
+      "clip": "series_28",
+      "label": "seri4",
+      "maks_torso": 1.696,
+      "frames": 481,
+      "torso_dilantai": 0,
+      "pinggul": 481,
+      "bahu": 481
+    },
+    {
+      "clip": "series_51",
+      "label": "seri3",
+      "maks_torso": 1.689,
+      "frames": 857,
+      "torso_dilantai": 0,
+      "pinggul": 825,
+      "bahu": 825
+    },
+    {
+      "clip": "series_07",
+      "label": "seri3",
+      "maks_torso": 1.684,
+      "frames": 729,
+      "torso_dilantai": 257,
+      "pinggul": 729,
+      "bahu": 729
+    },
+    {
+      "clip": "series_68",
+      "label": "seri4",
+      "maks_torso": 1.682,
+      "frames": 1154,
+      "torso_dilantai": 454,
+      "pinggul": 1137,
+      "bahu": 1137
+    },
+    {
+      "clip": "series_58",
+      "label": "seri2",
+      "maks_torso": 1.666,
+      "frames": 735,
+      "torso_dilantai": 25,
+      "pinggul": 735,
+      "bahu": 735
+    },
+    {
+      "clip": "series_14",
+      "label": "seri2",
+      "maks_torso": 1.661,
+      "frames": 963,
+      "torso_dilantai": 2,
+      "pinggul": 962,
+      "bahu": 962
+    },
+    {
+      "clip": "series_05",
+      "label": "seri1",
+      "maks_torso": 1.65,
+      "frames": 1274,
+      "torso_dilantai": 241,
+      "pinggul": 1274,
+      "bahu": 1274
+    },
+    {
+      "clip": "series_04",
+      "label": "seri4",
+      "maks_torso": 1.649,
+      "frames": 1787,
+      "torso_dilantai": 470,
+      "pinggul": 1785,
+      "bahu": 1785
+    },
+    {
+      "clip": "series_16",
+      "label": "seri4",
+      "maks_torso": 1.64,
+      "frames": 1313,
+      "torso_dilantai": 125,
+      "pinggul": 1268,
+      "bahu": 1268
+    },
+    {
+      "clip": "series_50",
+      "label": "seri2",
+      "maks_torso": 1.639,
+      "frames": 529,
+      "torso_dilantai": 0,
+      "pinggul": 526,
+      "bahu": 526
+    },
+    {
+      "clip": "series_08",
+      "label": "seri4",
+      "maks_torso": 1.627,
+      "frames": 842,
+      "torso_dilantai": 7,
+      "pinggul": 842,
+      "bahu": 842
+    },
+    {
+      "clip": "series_59",
+      "label": "seri3",
+      "maks_torso": 1.617,
+      "frames": 813,
+      "torso_dilantai": 0,
+      "pinggul": 813,
+      "bahu": 813
+    },
+    {
+      "clip": "series_42",
+      "label": "seri2",
+      "maks_torso": 1.6,
+      "frames": 1100,
+      "torso_dilantai": 0,
+      "pinggul": 1093,
+      "bahu": 1093
+    },
+    {
+      "clip": "series_39",
+      "label": "seri3",
+      "maks_torso": 1.541,
+      "frames": 730,
+      "torso_dilantai": 0,
+      "pinggul": 730,
+      "bahu": 730
+    },
+    {
+      "clip": "series_60",
+      "label": "seri4",
+      "maks_torso": 1.536,
+      "frames": 718,
+      "torso_dilantai": 0,
+      "pinggul": 718,
+      "bahu": 718
+    },
+    {
+      "clip": "series_56",
+      "label": "seri4",
+      "maks_torso": 1.516,
+      "frames": 833,
+      "torso_dilantai": 0,
+      "pinggul": 833,
+      "bahu": 833
+    },
+    {
+      "clip": "series_38",
+      "label": "seri2",
+      "maks_torso": 1.458,
+      "frames": 543,
+      "torso_dilantai": 172,
+      "pinggul": 543,
+      "bahu": 543
+    }
+  ]
+}

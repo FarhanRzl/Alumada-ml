@@ -1,0 +1,13 @@
+clip,flag,n_flag,nan_rate_flag,nan_rate_clean,rasio
+series_01,anomali,53,0.981,0.318,3.08
+series_01,vis_rendah,315,1.0,0.0,
+series_01,kandidat,193,0.544,0.306,1.78
+series_02,anomali,37,1.0,0.505,1.98
+series_02,vis_rendah,394,1.0,0.0,
+series_02,kandidat,149,0.53,0.529,1.0
+series_03,anomali,59,0.39,0.362,1.08
+series_03,vis_rendah,321,1.0,0.0,
+series_03,kandidat,227,0.476,0.325,1.46
+series_04,anomali,94,1.0,0.36,2.78
+series_04,vis_rendah,444,1.0,0.029,34.48
+series_04,kandidat,254,0.732,0.32,2.29

@@ -1,0 +1,42 @@
+{
+  "n_klip": 68,
+  "n_sesi": 17,
+  "n_ruangan": 14,
+  "peluang": 0.0714,
+  "per_klip": {
+    "akurasi": 0.5,
+    "lift": 7.0,
+    "catatan": "artefak: 4 klip satu sesi saling menjadi tetangga di train; bukan kebocoran yang bisa digeneralisasi"
+  },
+  "per_sesi": {
+    "akurasi": 0.1471,
+    "lift": 2.059,
+    "per_fold": [
+      0.0,
+      0.75,
+      0.0,
+      0.25,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "catatan": "uji jujur: sesi ditahan utuh"
+  },
+  "per_ruangan": {
+    "akurasi": null,
+    "catatan": "mustahil secara struktural: kelas target tidak ada di train, angka 0.000 bukan bukti lulus"
+  },
+  "ruangan_satu_sesi": 13,
+  "lift_jujur": 2.059,
+  "gerbang_lulus": true
+}

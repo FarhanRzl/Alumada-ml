@@ -1,0 +1,67 @@
+{
+  "prd": "PRD_Video_Preprocessing_Series_Segmentation_v0.1",
+  "video_path": "/kaggle/input/datasets/faruqfarhan/video-dataset-drill-tongkat/Drill tongkat dataset.mp4",
+  "segments": [
+    {
+      "series": 1,
+      "start": 14.2,
+      "end": 43.5
+    },
+    {
+      "series": 2,
+      "start": 46.0,
+      "end": 70.8
+    },
+    {
+      "series": 3,
+      "start": 74.8,
+      "end": 104.2
+    },
+    {
+      "series": 4,
+      "start": 106.7,
+      "end": 144.1
+    }
+  ],
+  "cut_mode": "reencode",
+  "keep_audio": true,
+  "write_copy_clip": false,
+  "target_fps": null,
+  "cover_crop": false,
+  "cover_size": [
+    1280,
+    720
+  ],
+  "allow_overlap": false,
+  "min_clip_seconds": 1.0,
+  "max_drift_seconds": 0.15,
+  "preview_frames": 8,
+  "pause_detection": {
+    "enabled": true,
+    "threshold": 0.06,
+    "min_seconds": 0.5
+  },
+  "segmentation": {
+    "allow_overlap": false,
+    "covered_seconds": 120.9,
+    "coverage_ratio": 0.8388,
+    "validation_notes": []
+  },
+  "arn_available": false,
+  "arn_module": null,
+  "video_info": {
+    "path": "/kaggle/input/datasets/faruqfarhan/video-dataset-drill-tongkat/Drill tongkat dataset.mp4",
+    "duration_video": 144.133333,
+    "duration_container": 144.252472,
+    "duration_audio": 144.252472,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "nb_frames_declared": 0,
+    "has_audio": true,
+    "rotation": 0
+  }
+}

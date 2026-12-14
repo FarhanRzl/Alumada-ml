@@ -1,0 +1,69 @@
+{
+ "klip": 51,
+ "baris": 393,
+ "klip_dengan_4_gerak": 33,
+ "klip_dengan_8_gerak": 18,
+ "gerak_total": 276,
+ "gerak_per_seri": {
+  "s1": 92,
+  "s2": 92,
+  "s3": 92
+ },
+ "durasi_total_s": 1920.6,
+ "durasi_gerak_s": 832.9,
+ "pangsa_gerak": 0.434,
+ "gerak_panjang_f": {
+  "median": 81,
+  "p10": 60,
+  "p90": 150,
+  "max": 210
+ },
+ "gerak_lebih_48f": 0.996,
+ "non_gerak": {
+  "persiapan": {
+   "n": 51,
+   "median_s": 12.2,
+   "total_s": 764.9
+  },
+  "transisi": {
+   "n": 25,
+   "median_s": 5.0,
+   "total_s": 129.5
+  },
+  "penutupan": {
+   "n": 41,
+   "median_s": 4.66,
+   "total_s": 193.3
+  }
+ },
+ "label": {
+  "persiapan": 51,
+  "s1_g1": 23,
+  "s1_g2": 23,
+  "s1_g3": 23,
+  "s1_g4": 23,
+  "transisi": 25,
+  "penutupan": 41,
+  "s2_g1": 23,
+  "s2_g2": 23,
+  "s2_g3": 23,
+  "s2_g4": 23,
+  "s3_g1": 23,
+  "s3_g2": 23,
+  "s3_g3": 23,
+  "s3_g4": 23
+ },
+ "batas_interior": 342,
+ "batas_tepat_detik": 107,
+ "batas_tepat_setengah_detik": 160,
+ "puncak_gerak_manifest": {
+  "total": 735,
+  "per_gerak_median": 2.5,
+  "per_gerak_min": 1.0,
+  "per_gerak_max": 7.0
+ },
+ "galat": [],
+ "peringatan": [
+  "seri4 belum dianotasi: 17 klip"
+ ]
+}

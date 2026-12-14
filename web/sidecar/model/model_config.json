@@ -1,0 +1,35 @@
+{
+  "share_minimum_deklarasi": 0.4,
+  "sumber": "diukur pada VIDEO UTUH yang benar-benar diunggah pengguna: web/sidecar/uji_video_utuh.py --semua menjalankan sidecar atas 68 berkas sumber, lalu agregasi durasi per seri. Angka klip terpotong (kalibrasi_gerakan.py) dipakai sebagai pembanding, bukan dasar ambang.",
+  "terukur": {
+    "model": "lstm_body.pt 16 kelas (s1_g1..s4_g4), 368 gerakan / 68 berkas / 14 ruangan",
+    "n_berkas_utuh": 68,
+    "seri_dominan_benar": "62/68 = 91%",
+    "share_seri_benar_utuh": {
+      "min": 0.279,
+      "p10": 0.412,
+      "median": 0.653,
+      "maks": 1.0,
+      "di_bawah_0_40": "5/68 = 7%"
+    },
+    "share_seri_salah_utuh": {
+      "maks": 0.660,
+      "catatan": "6 berkas dengan seri dominan salah; share seri yang DIDeKLARASIKAN pada berkas itu 0.279-0.492 -- berada di sekitar ambang, bukan jauh di bawahnya."
+    },
+    "pembanding_klip_terpotong": {
+      "n_berkas": 24,
+      "seri_dominan_benar": "24/24 = 100%",
+      "share_benar": {"min": 0.478, "median": 0.797},
+      "share_salah": {"maks": 0.476, "p95": 0.292},
+      "catatan": "klip terpotong tepat pada batas gerakan, jadi angka ini BATAS ATAS, bukan yang dialami pengguna"
+    },
+    "terpisah_sempurna": false,
+    "catatan_tumpang_tindih": "Pada klip terpotong: share benar terendah 0.478 vs salah tertinggi 0.476, selisih 0.001. Pada video utuh populasi lebih lebar (benar 0.279-1.0). Tidak ada ambang yang memisahkan sempurna pada kedua populasi; yang memisahkan adalah SERI DOMINAN.",
+    "konsekuensi": "Status 'match' ditentukan kesamaan seri dominan, bukan ambang. Ambang hanya menentukan apakah deklarasi yang SALAH disebut 'ambiguous' atau langsung 'mismatch'."
+  },
+  "tanggal": "2026-12-03",
+  "model_dinilai": "lstm_body.pt (16 kelas gerakan, 368 gerakan / 68 berkas / 14 ruangan)",
+  "berlaku_untuk": "model GERAKAN 16 kelas (model aktif web). Model seri 4 kelas lama (lstm_body_seri4.pt) memakai kalibrasi 16 klip: share benar 0.375-0.715 vs salah 0.267-0.393.",
+  "alasan_tetap_0_40": "Tiga alasan terukur. (1) Menurunkan ambang tidak menambah 'match' satu pun, karena match ditentukan seri dominan; ia hanya menyebut lebih banyak deklarasi salah sebagai 'ambiguous'. (2) Menaikkan ke 0.48-0.50 akan menolak 5 dari 68 berkas yang seri dominannya BENAR -- 7% pengguna dengan jawaban benar diminta mengunggah ulang. (3) Model seri 4 kelas berbagi berkas konfigurasi ini dan kalibrasinya (0.375-0.715 vs 0.267-0.393) memilih 0.40; mengubahnya untuk model 16 kelas akan membuat model lama salah tanpa diukur ulang.",
+  "batasan_yang_harus_dibaca_ui": "Ambang tidak memisahkan populasi. Pengguna yang deklarasinya benar tetapi share < 0.40 akan melihat 'mismatch' meski seri dominan cocok; itu sebabnya status 'match' didahulukan dari ambang di BandingkanDeklarasi."
+}

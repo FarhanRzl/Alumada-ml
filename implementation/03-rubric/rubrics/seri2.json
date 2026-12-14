@@ -1,0 +1,241 @@
+{
+  "series": "seri2",
+  "nama_manusiawi": "Seri 2 — rangkaian pukulan",
+  "versi": 1,
+  "status_pengesahan": "draf",
+  "disahkan_oleh": null,
+  "tanggal_pengesahan": null,
+  "keterangan": "SELURUH angka toleransi adalah USULAN TEKNIS, bukan standar Polri. assessment_engine menolak menerbitkan skor selama status_pengesahan != 'disahkan_instruktur'.",
+  "gerakan": {
+    "jumlah": 4,
+    "definisi": "Empat pukulan berturut-turut dalam satu rangkaian seri 2. Nama resmi menunggu SOP divalidasi instruktur; nama di bawah penanda sementara.",
+    "durasi_usulan_detik": {
+      "min": 0.8,
+      "max": 2.5
+    }
+  },
+  "movements": [
+    {
+      "movement_id": 1,
+      "nama": "pukulan_1",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sudut vektor pinggul-tengah ke bahu-tengah terhadap vertikal, rata-rata frame segmen."
+        },
+        {
+          "id": "rotasi_torso",
+          "nama": "Perubahan lebar bahu sebagai proksi rotasi",
+          "satuan": "rasio",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.25,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "lebar bahu minimum / maksimum dalam segmen. Nilai jauh di bawah 1 berarti torso berputar.",
+          "risiko_observasi": "PROKSI LEMAH. Dari kamera depan, lebar bahu menyusut bila badan berputar DAN bila subjek bergerak menjauh. Tidak dapat memisahkan keduanya tanpa kedalaman."
+        },
+        {
+          "id": "sudut_siku_pukulan",
+          "nama": "Sudut siku lengan pemukul pada saat kontak",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 20.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Sudut bahu-siku-pergelangan pada frame kecepatan pergelangan tertinggi dalam segmen.",
+          "risiko_observasi": "Lengan pemukul belum ditetapkan di SOP; indikator tidak dapat dihitung sampai sisi acuan disahkan."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat saat kontak",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 0.8,
+        "max": 2.5
+      }
+    },
+    {
+      "movement_id": 2,
+      "nama": "pukulan_2",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "koordinasi_tangan_kaki",
+          "nama": "Selisih waktu puncak kecepatan tangan dan kaki",
+          "satuan": "detik",
+          "sumber": "body",
+          "bobot": 0.35,
+          "toleransi": 0.2,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "|t_puncak v_pergelangan - t_puncak v_pergelangan_kaki|; puncak pada sinyal dihaluskan 0.25 s."
+        },
+        {
+          "id": "stabilitas_pinggul",
+          "nama": "Variasi posisi pinggul-tengah",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.15,
+          "toleransi": 0.12,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 0.8,
+        "max": 2.5
+      }
+    },
+    {
+      "movement_id": 3,
+      "nama": "pukulan_3",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kedalaman_kuda_kuda",
+          "nama": "Jarak horizontal pergelangan kaki / torso",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.15,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kecepatan_puncak_tangan",
+          "nama": "Kecepatan puncak pergelangan tangan",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.25,
+          "toleransi": 0.4,
+          "arah": "makin_besar_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Puncak kecepatan pergelangan tangan ternormalisasi torso per detik dalam segmen.",
+          "risiko_observasi": "Kecepatan puncak bergantung fps efektif dan motion blur. Bila frame hilang di puncak, nilai turun tanpa gerakan lebih lambat."
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 0.8,
+        "max": 2.5
+      }
+    },
+    {
+      "movement_id": 4,
+      "nama": "pukulan_4",
+      "bobot": 0.25,
+      "indicators": [
+        {
+          "id": "postur_torso_tegak",
+          "nama": "Kemiringan torso",
+          "satuan": "derajat",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 15.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "kelancaran_segmen",
+          "nama": "Kekasaran lintasan pergelangan (jerk ternormalisasi)",
+          "satuan": "rasio",
+          "sumber": "body",
+          "bobot": 0.3,
+          "toleransi": 2.0,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement",
+          "definisi_ukur": "Rata-rata norma turunan ketiga posisi pergelangan / kecepatan rata-rata segmen."
+        },
+        {
+          "id": "kembali_ke_posisi_awal",
+          "nama": "Kembali ke sikap awal",
+          "satuan": "torso",
+          "sumber": "body",
+          "bobot": 0.2,
+          "toleransi": 0.3,
+          "arah": "makin_kecil_makin_baik",
+          "status_bila_lewat": "needs_improvement"
+        },
+        {
+          "id": "orientasi_tongkat",
+          "nama": "Arah sumbu tongkat",
+          "satuan": "derajat",
+          "sumber": "stick",
+          "bobot": 0.2,
+          "toleransi": 15.0,
+          "arah": "dua_arah",
+          "status_bila_lewat": "needs_improvement",
+          "risiko_observasi": "BELUM TERUKUR. Modul deteksi tongkat belum ada di repo (stick_all.csv dan bobot YOLO tidak tersedia). Indikator ini akan selalu unobservable sampai E3 keypoint 3 titik selesai."
+        }
+      ],
+      "durasi_usulan_detik": {
+        "min": 0.8,
+        "max": 2.5
+      }
+    }
+  ],
+  "ambang": {
+    "coverage_minimum": 0.75,
+    "share_minimum_deklarasi": 0.5,
+    "confidence_segmen_minimum": 0.4
+  }
+}

@@ -1,0 +1,355 @@
+{
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "name": "python",
+   "version": "3.13.16",
+   "mimetype": "text/x-python",
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "pygments_lexer": "ipython3",
+   "nbconvert_exporter": "python",
+   "file_extension": ".py"
+  },
+  "kaggle": {
+   "accelerator": "none",
+   "dataSources": [],
+   "isInternetEnabled": true,
+   "language": "python",
+   "sourceType": "notebook"
+  },
+  "title": "02 Extract Pose Landmarks"
+ },
+ "nbformat_minor": 5,
+ "nbformat": 4,
+ "cells": [
+  {
+   "id": "410cdd78-f27c-4db1-8d76-d78993de5065",
+   "cell_type": "markdown",
+   "source": "# 02 — Ekstraksi Landmark MediaPipe Pose (Tahap 1)\n\nNotebook ini mengubah setiap klip seri menjadi tabel landmark tubuh:\n33 titik × (x, y, z, visibility, presence) + timestamp. Keluarannya CSV per klip\nplus satu CSV gabungan, dengan header yang didefinisikan di\n`mpstick.schema.POSE_CSV_COLUMNS` — satu sumber kebenaran yang dipakai juga oleh\nnotebook 05.\n\n**Yang diukur dan disimpan dalam piksel**, bukan koordinat ternormalisasi.\nNormalisasi baru dilakukan di Tahap 5 setelah skala tubuh diketahui; menyimpan\nnilai ternormalisasi lebih dulu akan membuang informasi yang dibutuhkan untuk\nmenghitung kecepatan dalam satuan yang bisa dibandingkan antar kamera.\n\n**Model complexity**: `1` (full) dipakai default. Kalau waktu sesi Kaggle\nterbatas, turunkan ke `0`; konsekuensinya akurasi sendi tangan menurun dan itu\nakan terlihat pada `visibility` di CSV, bukan tersembunyi.",
+   "metadata": {}
+  },
+  {
+   "id": "a2054994-b94c-49f0-9575-2625f9f2d706",
+   "cell_type": "markdown",
+   "source": "## 02.0 — Setup",
+   "metadata": {}
+  },
+  {
+   "id": "9d20c6ad-6c75-4d77-9662-8a467700e1e5",
+   "cell_type": "code",
+   "source": [
+    "# ============================== SETUP PAKET ==============================\n",
+    "# Paket `mpstick` (+ opsional `arn`) dicari di beberapa lokasi, berurutan.\n",
+    "#\n",
+    "# KENAPA BUKAN `git clone` SAJA:\n",
+    "#   1. Kaggle tanpa akses jaringan -> clone gagal. Kalau `check=True`, notebook\n",
+    "#      mati dengan exception mentah, bukan pesan yang bisa ditindaklanjuti.\n",
+    "#   2. Repo GitHub proyek ini TIDAK punya folder `action-recognition/` di root.\n",
+    "#      Jadi clone berhasil pun, `mpstick/` tidak ketemu di sana.\n",
+    "#\n",
+    "# ALUR YANG BENAR (sekali saja, lalu dipakai terus):\n",
+    "#   1. Di laptop, buat dataset dari folder `action-recognition/`:\n",
+    "#         kaggle datasets init -p ./action-recognition\n",
+    "#         kaggle datasets create -p ./action-recognition\n",
+    "#   2. Di tiap notebook Kaggle: panel kanan -> Add Input -> pilih dataset itu.\n",
+    "#   3. Nama dataset menentukan path. Notebook ini mencari otomatis di bawah\n",
+    "#      /kaggle/input, jadi Anda TIDAK perlu mengubah kode apa pun.\n",
+    "#\n",
+    "# GANTI SESI: /kaggle/input dihapus saat sesi berakhir, jadi dataset harus\n",
+    "# di-attach ULANG di tiap sesi baru (satu klik di panel Add Input). Datasetnya\n",
+    "# sendiri tersimpan permanen di akun Kaggle, tidak perlu upload ulang.\n",
+    "import importlib, os, subprocess, sys\n",
+    "\n",
+    "REPO_URL    = \"https://github.com/FarhanRzl/Visary-project.git\"\n",
+    "REPO_SUBDIR = \"action-recognition\"\n",
+    "WORK        = \"/kaggle/working\"\n",
+    "SRC_PARENT  = os.path.join(WORK, \"src\")\n",
+    "\n",
+    "\n",
+    "def _cari_paket(nama=\"mpstick\"):\n",
+    "    \"\"\"Cari folder berisi paket `nama` di semua lokasi yang masuk akal.\n",
+    "\n",
+    "    Mengembalikan (parent, asal) atau (None, alasan_gagal).\n",
+    "    \"\"\"\n",
+    "    def _cocok(rel):\n",
+    "        return os.path.isdir(os.path.join(rel, nama))\n",
+    "\n",
+    "    # 1. Path kandidat langsung (nama dataset sudah diketahui)\n",
+    "    for c in (\"/kaggle/input/mpstick-src/action-recognition\",\n",
+    "              \"/kaggle/input/action-recognition\",\n",
+    "              \"/kaggle/input/action-recognition/action-recognition\",\n",
+    "              os.path.join(SRC_PARENT, REPO_SUBDIR)):\n",
+    "        if _cocok(c):\n",
+    "            return c, \"path kandidat\"\n",
+    "\n",
+    "    # 2. Sapuan /kaggle/input: cocokkan nama dataset apa pun.\n",
+    "    #    Ini yang menyelamatkan Anda kalau slug dataset berbeda dari dugaan --\n",
+    "    #    mis. Kaggle menambahkan sufiks versi atau nama diambil dari judul.\n",
+    "    #    Menelusuri 3 level: cukup untuk pola yang muncul dalam praktik,\n",
+    "    #    termasuk dataset yang membungkus folder di dalam folder.\n",
+    "    akar = \"/kaggle/input\"\n",
+    "    if os.path.isdir(akar):\n",
+    "        for d in sorted(os.listdir(akar)):\n",
+    "            top = os.path.join(akar, d)\n",
+    "            if not os.path.isdir(top):\n",
+    "                continue\n",
+    "            if _cocok(top):\n",
+    "                return top, f\"disapu dari /kaggle/input/{d}\"\n",
+    "            for sub, dirs, _files in os.walk(top):\n",
+    "                dalam = sub[len(top):].count(os.sep)\n",
+    "                if dalam >= 3:            # sudah 3 level turun -> jangan lebih\n",
+    "                    dirs[:] = []\n",
+    "                    continue\n",
+    "                if _cocok(sub):\n",
+    "                    return sub, f\"disapu dari {sub}\"\n",
+    "\n",
+    "    # 3. Sudah terpasang sebagai paket?\n",
+    "    try:\n",
+    "        importlib.import_module(nama)\n",
+    "        return \"\", \"sudah terpasang di lingkungan Python\"\n",
+    "    except Exception:\n",
+    "        pass\n",
+    "\n",
+    "    return None, \"tidak ditemukan\"\n",
+    "\n",
+    "\n",
+    "pkg_parent, asal = _cari_paket(\"mpstick\")\n",
+    "\n",
+    "if pkg_parent is None:\n",
+    "    # Percobaan terakhir: git clone. check=False -- kegagalan jaringan tidak\n",
+    "    # boleh mematikan notebook sebelum pesan jelas dicetak.\n",
+    "    print(\"mpstick tidak ditemukan. Mencoba git clone (butuh jaringan)...\")\n",
+    "    os.makedirs(SRC_PARENT, exist_ok=True)\n",
+    "    r = subprocess.run([\"git\", \"clone\", \"--depth\", \"1\", REPO_URL,\n",
+    "                        os.path.join(SRC_PARENT, \"repo\")],\n",
+    "                       capture_output=True, text=True)\n",
+    "    if r.returncode != 0:\n",
+    "        print(r.stderr.strip()[:400])\n",
+    "    for c in (os.path.join(SRC_PARENT, \"repo\", REPO_SUBDIR),\n",
+    "              os.path.join(SRC_PARENT, \"repo\")):\n",
+    "        if os.path.isdir(os.path.join(c, \"mpstick\")):\n",
+    "            pkg_parent, asal = c, \"git clone\"\n",
+    "            break\n",
+    "\n",
+    "if pkg_parent is None:\n",
+    "    # BERHENTI dengan instruksi, bukan stack trace.\n",
+    "    # Laporan isi /kaggle/input, tahan terhadap FILE (bukan hanya direktori).\n",
+    "    # Versi sebelumnya memanggil os.listdir pada path apa pun; kalau yang\n",
+    "    # ditemukan ternyata file (mis. README.txt), hasilnya NotADirectoryError\n",
+    "    # -- dan itu menutupi pesan diagnostik yang justru ingin ditampilkan.\n",
+    "    isi = []\n",
+    "    akar = \"/kaggle/input\"\n",
+    "    if os.path.isdir(akar):\n",
+    "        for d in sorted(os.listdir(akar)):\n",
+    "            top = os.path.join(akar, d)\n",
+    "            if os.path.isdir(top):\n",
+    "                anak = []\n",
+    "                for x in sorted(os.listdir(top))[:6]:\n",
+    "                    anak.append(x + \"/\" if os.path.isdir(os.path.join(top, x)) else x)\n",
+    "                isi.append(f\"    {top}/  ->  {anak}\")\n",
+    "            else:\n",
+    "                isi.append(f\"    {top}  (file)\")\n",
+    "        jejak = []\n",
+    "        for sub, _dirs, _files in os.walk(akar):\n",
+    "            if sub.count(os.sep) - akar.count(os.sep) > 3:\n",
+    "                continue\n",
+    "            if os.path.basename(sub) == \"mpstick\":\n",
+    "                jejak.append(sub)\n",
+    "        if jejak:\n",
+    "            isi.append(\"\")\n",
+    "            isi.append(\"  CATATAN: folder bernama 'mpstick' ADA di:\")\n",
+    "            for j in jejak[:5]:\n",
+    "                isi.append(f\"    {j}\")\n",
+    "            isi.append(\"  Berarti penelusuran gagal menjangkaunya. Laporkan ini.\")\n",
+    "    raise SystemExit(\n",
+    "        \"\\n\" + \"=\" * 72 +\n",
+    "        \"\\nmpstick TIDAK DITEMUKAN -- notebook dihentikan dengan sengaja.\"\n",
+    "        \"\\n\" + \"=\" * 72 +\n",
+    "        \"\\n\\nIni hampir pasti karena dataset kode belum di-attach di sesi ini.\"\n",
+    "        \"\\n(/kaggle/input dihapus setiap sesi baru.)\"\n",
+    "        \"\\n\\nYang terlihat di /kaggle/input sekarang:\\n\" + (\"\\n\".join(isi) or \"    (kosong)\") +\n",
+    "        \"\\n\\nCARA MEMPERBAIKI:\"\n",
+    "        \"\\n  1. Panel kanan notebook -> Add Input -> tab 'Your Datasets'\"\n",
+    "        \"\\n  2. Pilih dataset yang berisi folder action-recognition/\"\n",
+    "        \"\\n  3. Jalankan ulang sel ini\"\n",
+    "        \"\\n\\nKalau datasetnya belum ada:\"\n",
+    "        \"\\n  (di laptop, dari dalam folder action-recognition/)\"\n",
+    "        \"\\n    kaggle datasets init -p .\"\n",
+    "        \"\\n    kaggle datasets create -p .\"\n",
+    "        \"\\n\\n\"\n",
+    "    )\n",
+    "\n",
+    "if pkg_parent and pkg_parent not in sys.path:\n",
+    "    sys.path.insert(0, pkg_parent)\n",
+    "\n",
+    "import mpstick\n",
+    "from mpstick import schema\n",
+    "print(f\"mpstick {mpstick.__version__}\")\n",
+    "print(f\"  dari : {pkg_parent or '(lingkungan Python)'}\")\n",
+    "print(f\"  asal : {asal}\")\n",
+    "print(\"mode fitur:\", list(schema.FEATURE_SETS), \"| titik tubuh:\", len(schema.BODY_POINTS))\n"
+   ],
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:22.424270Z",
+     "iopub.execute_input": "2026-11-17T08:11:22.424556Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.722322Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:22.424535Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.721043Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": 6
+  },
+  {
+   "id": "e4f6da40-40aa-4de1-8675-705e5f3a76e7",
+   "cell_type": "code",
+   "source": "# ============================== KONFIGURASI ==============================\n# mediapipe dipasang di sini, bukan di level modul paket: kalau dipasang lebih\n# awal dan versinya bentrok dengan numpy bawaan Kaggle, kernel harus restart.\nimport subprocess, sys\nsubprocess.run([sys.executable, \"-m\", \"pip\", \"install\", \"-q\",\n                \"mediapipe>=0.10.9\", \"opencv-python-headless\"], check=False)\nprint(\"mediapipe terpasang\")",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.723175Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.723531Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.723356Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.723376Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "50b8453f-f2a5-4a45-b892-d146cdff66ef",
+   "cell_type": "code",
+   "source": "# ============================== INPUT & OUTPUT ==============================\n# Struktur keluaran notebook 01:\n#   /kaggle/working/output/clips/series_01.mp4 ... series_04.mp4\n#   /kaggle/working/output/metadata/segments.csv\n# Kalau notebook 01 dijalankan di sesi lain, unggah ZIP-nya sebagai dataset dan\n# arahkan CLIP_DIR ke /kaggle/input/<dataset>/output/clips.\nCLIP_DIR   = \"/kaggle/working/output/clips\"\nMETA_CSV   = \"/kaggle/working/output/metadata/segments.csv\"\nOUT_DIR    = \"/kaggle/working/out\"\nos.makedirs(OUT_DIR, exist_ok=True)\n\n\ndef find_clips(clip_dir: str) -> list[str]:\n    \"\"\"Cari klip seri_XX.mp4, urut berdasarkan nomor seri.\n\n    Diurutkan secara numerik, bukan alfabetis: `series_10` harus setelah\n    `series_9`, dan urutan alfabetis menaruhnya sebelum `series_2` — itu akan\n    menukar label kelas tanpa error apa pun.\n    \"\"\"\n    import re\n    found = [f for f in os.listdir(clip_dir) if f.lower().endswith((\".mp4\", \".mov\", \".mkv\"))]\n    def key(fn: str) -> tuple:\n        m = re.search(r\"(\\d+)\", fn)\n        return (int(m.group(1)) if m else 10**6, fn)\n    return [os.path.join(clip_dir, f) for f in sorted(found, key=key)]\n\n\nCLIPS = find_clips(CLIP_DIR)\nif not CLIPS:\n    raise FileNotFoundError(\n        f\"tidak ada klip di {CLIP_DIR}. Jalankan notebook 01 lebih dulu, atau \"\n        f\"arahkan CLIP_DIR ke folder clips hasil unggahan.\"\n    )\n\n# Spesifikasi klip dipakai notebook 02/04/05 untuk memberi nama + nomor seri.\nclip_specs = [{\"path\": c,\n               \"name\": os.path.splitext(os.path.basename(c))[0],\n               \"series\": i + 1} for i, c in enumerate(CLIPS)]\n\nprint(f\"{len(CLIPS)} klip:\")\nfor s in clip_specs:\n    print(f\"  {s['name']:16} series={s['series']}  \"\n          f\"{os.path.getsize(s['path'])/1e6:.2f} MB\")",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.725137Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.725551Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.725401Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.725425Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "14b01752-73bf-4a22-8f19-e02d66c55cfc",
+   "cell_type": "code",
+   "source": "from mpstick.schema import POSE_CSV_COLUMNS\nfrom mpstick.pose import PoseConfig\n\nPOSE_CFG = PoseConfig(\n    model_complexity=1,     # 0 = cepat/kasar, 1 = penuh, 2 = paling akurat tapi lambat\n    min_detection_confidence=0.5,\n    min_tracking_confidence=0.5,\n    static_image_mode=False,   # False = tracking antar frame, lebih stabil & lebih cepat\n    smooth_landmarks=True,\n    max_side=720,              # sisi terpanjang saat inferensi; None = resolusi asli\n    camera=\"auto\",             # \"static\" | \"moving\" | \"auto\"\n    stride=1,                  # >1 untuk uji cepat; 1 untuk data final\n    roi_margin=0.25,\n    roi_anchor=\"hips\",\n)\nPOSE_CSV = os.path.join(OUT_DIR, \"pose_all.csv\")\nprint(POSE_CFG)",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.727014Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.727420Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.727266Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.727302Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "3c343d79-8b7a-45ec-8f8a-bb8191ac837a",
+   "cell_type": "markdown",
+   "source": "## 02.1 — Ekstraksi satu klip (uji cepat)\n\nJalankan sel ini pada satu klip sebelum memproses semuanya. Kalau hasilnya\nkosong atau deteksinya rendah, ubah `POSE_CFG` sekarang — memproses empat klip\ndengan konfigurasi yang salah hanya menghabiskan waktu sesi.\n\n`extract_clip_pose` mengembalikan `(rows, ClipPoseResult)`. `ClipPoseResult`\nmembawa statistik yang dibutuhkan untuk memutuskan apakah konfigurasi ini layak\ndipakai — termasuk mode kamera yang akhirnya dipakai dan berapa frame yang\nberhasil dipulihkan lewat ROI.",
+   "metadata": {}
+  },
+  {
+   "id": "1f1075d5-7c90-4cd8-9a4c-77f4d51bdd8a",
+   "cell_type": "code",
+   "source": "from mpstick.pose import extract_clip_pose\n\nprobe_rows, probe = extract_clip_pose(clip_specs[0][\"path\"], POSE_CFG,\n                                      clip_name=clip_specs[0][\"name\"],\n                                      series=clip_specs[0][\"series\"])\ndet_rate = probe.frames_with_pose / max(1, probe.frames_decoded)\nprint(\"klip        :\", probe.clip)\nprint(\"frame       :\", probe.frames_decoded, \"dibaca,\", probe.frames_written, \"ditulis\")\nprint(\"dengan pose :\", probe.frames_with_pose, f\"({det_rate:.1%})\")\nprint(\"mode kamera :\", probe.camera_mode_used, f\"| shift {probe.static_shift_px:.2f} px\")\nprint(\"ROI         : dicek\", probe.frames_rechecked, \"x, memulihkan\",\n      probe.frames_recovered_by_roi, \"frame\")\nprint(\"fps         :\", f\"{probe.fps_used:.2f}\")\nprint(\"waktu       :\", f\"{probe.seconds_elapsed:.1f}s\")\nfor w in probe.warnings:\n    print(\"PERINGATAN  :\", w)\nprint(\"kolom CSV   :\", len(POSE_CSV_COLUMNS))\n\n# Ambang ini bukan angka suci: di bawah 50% berarti model sering kehilangan\n# subjek, dan statistik fitur di Tahap 5 akan didominasi hasil imputasi.\nif det_rate < 0.5:\n    print(\"\\\\nPERINGATAN: deteksi < 50%. Periksa apakah subjek terlalu kecil di frame,\")\n    print(\"terlalu banyak gerakan, atau pencahayaan kurang. Jangan lanjut tanpa memeriksa.\")",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.728683Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.729318Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.729130Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.729151Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "9827b774-3d9b-41cd-8ccf-399a6a2f458e",
+   "cell_type": "markdown",
+   "source": "## 02.2 — Ekstraksi semua klip\n\nSatu CSV per klip **plus** CSV gabungan. Keduanya perlu: CSV per klip memudahkan\nmengulang satu seri saja, CSV gabungan dipakai notebook 05 agar tidak perlu\nmenggabungkan file sendiri.",
+   "metadata": {}
+  },
+  {
+   "id": "36a05d35-d3cd-425a-86f5-0fda2ed3cc38",
+   "cell_type": "code",
+   "source": "from mpstick.pose import write_pose_csv\nimport time\n\nrows_all, reports = [], []\nt0 = time.time()\nfor spec in clip_specs:\n    rows, rep = extract_clip_pose(spec[\"path\"], POSE_CFG,\n                                  clip_name=spec[\"name\"], series=spec[\"series\"])\n    write_pose_csv(rows, os.path.join(OUT_DIR, f\"pose_{spec['name']}.csv\"))\n    rows_all.extend(rows)\n    reports.append(rep)\n    rate = rep.frames_with_pose / max(1, rep.frames_decoded)\n    print(f\"{spec['name']:16} {rate:6.1%}  {rep.frames_written:5d} frame  \"\n          f\"{rep.seconds_elapsed:6.1f}s  {rep.camera_mode_used}\")\n\nPOSE_CSV = write_pose_csv(rows_all, POSE_CSV)\nprint(f\"\\\\nCSV gabungan: {POSE_CSV} ({len(rows_all)} baris, \"\n      f\"{os.path.getsize(POSE_CSV)/1e6:.1f} MB)\")\nprint(f\"total waktu  : {time.time()-t0:.1f}s\")",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.730245Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.730611Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.730441Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.730483Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "5dfcdf8e-8ed0-4e51-bc2b-a85b2429b3a3",
+   "cell_type": "markdown",
+   "source": "## 02.3 — Ringkasan kualitas\n\nTabel ini yang menentukan apakah data layak masuk Tahap 5. Kolom visibility\nrendah berarti imputasi akan bekerja berat — dan imputasi berat berarti fitur\nyang dilatih sebagian adalah tebakan, bukan pengukuran.",
+   "metadata": {}
+  },
+  {
+   "id": "b90f82b2-2961-4fe3-b6a6-72e215193786",
+   "cell_type": "code",
+   "source": "import pandas as pd\n\ndf = pd.DataFrame([{\n    \"clip\": r.clip, \"series\": r.series,\n    \"frames_decoded\": r.frames_decoded, \"frames_written\": r.frames_written,\n    \"detection_rate\": r.frames_with_pose / max(1, r.frames_decoded),\n    \"camera\": r.camera_mode_used, \"static_shift_px\": round(r.static_shift_px, 2),\n    \"roi_rechecked\": r.frames_rechecked, \"roi_recovered\": r.frames_recovered_by_roi,\n    \"seconds\": round(r.seconds_elapsed, 1),\n} for r in reports])\ndisplay(df)\n\npose_df = pd.read_csv(POSE_CSV)\nvis_cols = [c for c in pose_df.columns if c.endswith(\"_visibility\")]\nlow_vis = (pose_df[vis_cols] < 0.5).sum(axis=1)\nprint(\"frame total          :\", len(pose_df))\nprint(\"frame dengan semua titik terlihat :\", int((low_vis == 0).sum()),\n      f\"({(low_vis == 0).mean():.1%})\")\nprint(\"rata-rata titik low-vis per frame :\", f\"{low_vis.mean():.1f} / {len(vis_cols)}\")\nprint(\"\\\\nTitik paling sering tidak terlihat:\")\nprint((pose_df[vis_cols] < 0.5).mean().sort_values(ascending=False).head(8).to_string())",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.731593Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.731913Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.731758Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.731791Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "c9a2d6c5-5149-400c-ba9c-313c7ed84336",
+   "cell_type": "markdown",
+   "source": "## 02.4 — Simpan untuk Tahap 5\n\n`pose_all.csv` adalah keluaran notebook ini. Simpan juga ke Kaggle Dataset\nkalau ingin mengerjakan Tahap 3-4 di sesi terpisah (notebook 03 butuh banyak\nwaktu untuk anotasi manual).",
+   "metadata": {}
+  },
+  {
+   "id": "ba6bd1a2-58ec-4f23-9ab6-7016e5a161f3",
+   "cell_type": "code",
+   "source": "import json, shutil\n\nsummary_path = os.path.join(OUT_DIR, \"pose_summary.json\")\nwith open(summary_path, \"w\", encoding=\"utf-8\") as fh:\n    json.dump({\"config\": {k: v for k, v in POSE_CFG.__dict__.items()},\n               \"reports\": [{\"clip\": r.clip, \"series\": r.series,\n                            \"frames_decoded\": r.frames_decoded,\n                            \"frames_written\": r.frames_written,\n                            \"frames_with_pose\": r.frames_with_pose,\n                            \"camera_mode_used\": r.camera_mode_used,\n                            \"static_shift_px\": r.static_shift_px,\n                            \"frames_rechecked\": r.frames_rechecked,\n                            \"frames_recovered_by_roi\": r.frames_recovered_by_roi,\n                            \"fps_used\": r.fps_used,\n                            \"seconds\": r.seconds_elapsed,\n                            \"warnings\": r.warnings} for r in reports],\n               \"columns\": list(POSE_CSV_COLUMNS),\n               \"n_rows\": len(rows_all)}, fh, indent=2, default=str)\n\nprint(\"berkas keluaran:\")\nfor p in (POSE_CSV, summary_path):\n    print(f\"  {p}  {os.path.getsize(p)/1e6:.2f} MB\")\n\n# Paket untuk diunduh -> bisa dijadikan Kaggle Dataset agar notebook 04/05\n# tidak perlu mengekstraksi ulang (ini yang paling banyak makan waktu).\nbundle = shutil.make_archive(os.path.join(\"/kaggle/working\", \"pose_bundle\"), \"zip\", OUT_DIR)\nprint(\"\\\\nbundel:\", bundle, f\"({os.path.getsize(bundle)/1e6:.1f} MB)\")",
+   "metadata": {
+    "trusted": true,
+    "execution": {
+     "iopub.status.busy": "2026-11-17T08:11:23.733345Z",
+     "iopub.status.idle": "2026-11-17T08:11:23.733696Z",
+     "shell.execute_reply.started": "2026-11-17T08:11:23.733507Z",
+     "shell.execute_reply": "2026-11-17T08:11:23.733527Z"
+    }
+   },
+   "outputs": [],
+   "execution_count": null
+  },
+  {
+   "id": "cf177f05-88f1-4113-9ee1-8f92745809cd",
+   "cell_type": "markdown",
+   "source": "## 02.5 — Langkah berikutnya\n\nKeluaran notebook ini dipakai oleh:\n\n- **05_build_lstm_sequences** — butuh `pose_all.csv` + `stick_all.csv`.\n\nNotebook **03** tidak bergantung pada hasil di sini; ia hanya butuh klip dari\nnotebook 01. Kalau waktu sesi Kaggle terbatas, kerjakan 03 di sesi terpisah\n(anotasi manual paling lama) selagi 04/05 menunggu model tongkat.",
+   "metadata": {}
+  }
+ ]
+}
