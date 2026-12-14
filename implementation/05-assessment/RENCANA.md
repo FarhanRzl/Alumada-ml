@@ -1,7 +1,24 @@
 # 05 — Assessment engine
 
-Pekerjaan #5. **Menunggu rubrik disahkan.** Boleh dikerjakan lebih awal sebagai
-kode, tetapi tidak boleh menerbitkan skor.
+Pekerjaan #5. **SELESAI sebagai kode (T01).** Berkas ada di
+`web/sidecar/assessment/` dengan README sendiri. 53 uji lulus, semuanya kasus
+yang harus menolak atau harus terbit. Engine tidak menerbitkan skor selama
+rubrik masih `draf` atau `target` untuk arah `dua_arah` belum diisi.
+
+Verifikasi:
+
+```bash
+cd web/sidecar && python3 assessment/tests/test_assessment.py     # 53 lulus
+python3 -m assessment.cli --rubric ../../implementation/03-rubric/rubrics/seri1.json \
+        --target-hilang                                            # 8 target kosong
+```
+
+Temuan terhadap rubrik: `seri1..4` belum punya `target` untuk 8 indikator
+ber-arah `dua_arah`. Selama itu kosong, seri tidak bisa dinilai sama sekali —
+engine gagal keras dan tidak menebak. Lihat `web/sidecar/assessment/README.md`.
+
+Sisa yang BELUM dikerjakan: menyambung engine ke HTTP (task T10), memakai
+`coverage`/`findings` di UI (T11), mengesahkan templat rekomendasi.
 
 ## Bentuk yang harus dibuat
 

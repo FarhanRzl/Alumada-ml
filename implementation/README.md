@@ -129,7 +129,7 @@ punya bukti negatifnya.
 | `declared_series` di backend | **BELUM ADA** — lihat `01-declarasi-seri/RENCANA.md` |
 | Modul tongkat | **BELUM ADA** — lihat `02-eksperimen-tongkat/RENCANA.md` |
 | `uji_stabilitas.py` | **JALAN** — G4 BELUM lulus: series_02 IoU_min 0.241 |
-| `assessment_engine` | **BELUM ADA** — menunggu rubrik sah |
+| `assessment_engine` | **ADA** — `web/sidecar/assessment/`, 53 uji lulus; menolak menerbitkan skor selama rubrik draf (G5) atau target `dua_arah` kosong |
 
 ## Cara memeriksa folder ini
 
