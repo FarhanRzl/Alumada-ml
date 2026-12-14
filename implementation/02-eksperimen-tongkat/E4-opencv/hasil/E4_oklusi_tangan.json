@@ -1,0 +1,64 @@
+{
+ "kondisi": "oklusi_tangan",
+ "ambang": {
+  "kolom": "panjang_rasio",
+  "kuantil": null,
+  "arah": "bawah",
+  "nilai": 0.55
+ },
+ "n_frame": 650,
+ "n_frame_dengan_pose": 650,
+ "n_klip": 58,
+ "lokasi": [
+  "D01",
+  "D02",
+  "D03",
+  "D04",
+  "D05",
+  "D07",
+  "D08",
+  "WA_2026-11-26_1021",
+  "WA_2026-11-26_1022",
+  "WA_2026-11-26_1910",
+  "WA_2026-11-27_0911",
+  "WA_2026-11-27_0931",
+  "WA_2026-11-27_1310",
+  "WA_2026-11-28_0743",
+  "WA_2026-11-28_0839",
+  "WA_2026-11-28_1820",
+  "WA_2026-11-28_1821"
+ ],
+ "metode": {
+  "hough": {
+   "fraksi_frame_terdeteksi": 0.9923,
+   "fraksi_frame_hilang": 0.0077,
+   "recall_ada_tongkat": null,
+   "catatan_recall": "butuh anotasi keberadaan tongkat per frame",
+   "n_deteksi": 645,
+   "sudut_median_deg": 90.0,
+   "sudut_iqr_deg": [
+    42.12,
+    128.02
+   ],
+   "panjang_median_px": 344.0,
+   "orientation_MAE_deg": null,
+   "catatan_MAE": "butuh anotasi sudut manual; lihat E4_orientation_mae.json"
+  },
+  "dark": {
+   "fraksi_frame_terdeteksi": 1.0,
+   "fraksi_frame_hilang": 0.0,
+   "recall_ada_tongkat": null,
+   "catatan_recall": "butuh anotasi keberadaan tongkat per frame",
+   "n_deteksi": 650,
+   "sudut_median_deg": 93.01,
+   "sudut_iqr_deg": [
+    47.78,
+    140.79
+   ],
+   "panjang_median_px": 57.0,
+   "orientation_MAE_deg": null,
+   "catatan_MAE": "butuh anotasi sudut manual; lihat E4_orientation_mae.json"
+  }
+ },
+ "keterbatasan": "Kedua metode memotong tongkat di titik pergelangan karena ROI berpusat di sana; bagian batang di sisi lain tangan tidak berada dalam ROI pada radius 130 px. Akibatnya panjang terbaca lebih pendek secara sistematis dan ujung B bergeser sepanjang oklusi, sedangkan sudut bisa tetap benar kalau sisa batang yang terlihat cukup panjang untuk menetapkan arah. Detektor tidak bisa membedakan 'tongkat pendek' dari 'tongkat terpotong'."
+}

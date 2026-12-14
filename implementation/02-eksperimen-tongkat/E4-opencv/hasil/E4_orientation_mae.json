@@ -1,0 +1,80 @@
+{
+ "MAE_anotasi_manual": {
+  "tersedia": false,
+  "n_klip_ditemukan": 0,
+  "n_klip_diminta": 5,
+  "detail": [],
+  "alasan": "tidak ada berkas anotasi sudut di anotasi/anotasi-tongkat; gerbang E4 mensyaratkan >= 5 klip. Angka MAE footage nyata TIDAK diisi karena tidak boleh ditaksir."
+ },
+ "MAE_injeksi_sintetis": {
+  "catatan": "sudut diketahui; mengukur galat estimator pada kasus bersih dan terdegradasi. BUKAN MAE pada footage nyata.",
+  "n_uji": 144,
+  "ringkas": {
+   "hough": {
+    "bersih": {
+     "MAE_deg": 27.99,
+     "p90_deg": 74.78,
+     "maks_deg": 90.0,
+     "n": 36,
+     "n_gagal": 0
+    },
+    "noise_s10": {
+     "MAE_deg": 25.62,
+     "p90_deg": 71.17,
+     "maks_deg": 89.01,
+     "n": 36,
+     "n_gagal": 0
+    },
+    "blur_gerak_11": {
+     "MAE_deg": 10.92,
+     "p90_deg": 46.15,
+     "maks_deg": 88.05,
+     "n": 31,
+     "n_gagal": 5
+    },
+    "blur_gerak_21": {
+     "MAE_deg": 4.25,
+     "p90_deg": 1.5,
+     "maks_deg": 48.2,
+     "n": 12,
+     "n_gagal": 24
+    }
+   },
+   "dark": {
+    "bersih": {
+     "MAE_deg": 1.5,
+     "p90_deg": 2.28,
+     "maks_deg": 2.59,
+     "n": 36,
+     "n_gagal": 0
+    },
+    "noise_s10": {
+     "MAE_deg": 1.81,
+     "p90_deg": 2.49,
+     "maks_deg": 2.92,
+     "n": 36,
+     "n_gagal": 0
+    },
+    "blur_gerak_11": {
+     "MAE_deg": 1.26,
+     "p90_deg": 2.12,
+     "maks_deg": 2.39,
+     "n": 36,
+     "n_gagal": 0
+    },
+    "blur_gerak_21": {
+     "MAE_deg": 0.91,
+     "p90_deg": 1.86,
+     "maks_deg": 1.88,
+     "n": 19,
+     "n_gagal": 17
+    }
+   }
+  }
+ },
+ "kestabilan_footage_nyata": {
+  "catatan": "konsistensi antar frame, bukan akurasi.",
+  "hough": null,
+  "dark": null
+ }
+}

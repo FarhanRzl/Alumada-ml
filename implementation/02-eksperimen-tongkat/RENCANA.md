@@ -131,6 +131,32 @@ fitur penilaian teknik, bukan mAP saja". Itu perlu dipertegas: mAP mengukur
 deteksi kotak/titik, bukan kemampuan mengukur sudut 15 derajat. Metode dengan mAP
 tertinggi bisa kalah karena `orientation_MAE`-nya buruk.
 
+## Status T02 (E4) — diukur 14 Des 2026
+
+Hasil lengkap: `E4-opencv/README.md`, angka mentah `E4-opencv/hasil/`.
+
+| uji penerimaan | status |
+|---|---|
+| E4 dijalankan pada >= 6 kondisi | **LULUS** — 68 klip, 15.219 frame, enam kondisi berisi 167–3.830 frame |
+| hasil disimpan ke `hasil/` sebagai JSON + CSV per frame | **LULUS** — `E4_per_frame.csv` + enam `E4_<kondisi>.json` |
+| keputusan E3 diambil dengan angka di depan | **BELUM** — MAE terhadap anotasi tidak bisa dihitung (0 berkas anotasi) |
+| `block_width("stick")` diperbarui bila titik berubah | tidak berlaku (skema titik belum diubah) |
+| tidak ada jalur `mode="both"` memakai data tongkat kosong | tidak berubah (dijaga `features.build_clip_features`) |
+
+Angka yang menutup gerbang E4 secara jujur:
+
+- laju deteksi Hough **0.991** keseluruhan, tetapi kesepakatan dengan dark-stick
+  hanya **median 39.2°** pada 4.086 frame bersama -> minimal satu metode
+  meleset >= 19.6°;
+- MAE sintetis (sudut diketahui): dark **1.5°**, Hough **28.0°** — dan Hough
+  paling buruk tepat pada latar aspal/keramik, yaitu latar seluruh footage ini;
+- LK tidak saturasi pada uji sintetis (80 px, rasio 1.000), tetapi pada footage
+  nyata patch pergelangan melaporkan **2.38 px** untuk lompatan **42.2 px**
+  (rasio 0.056) — penyebabnya isi patch, bukan parameter.
+
+Blocker yang tersisa untuk gerbang: **anotasi sudut >= 5 klip**. Alatnya sudah
+ada (`E4-opencv/e4_anotasi.py`), operator belum menjalankannya.
+
 ## Uji penerimaan tahap ini
 
 | uji | syarat |

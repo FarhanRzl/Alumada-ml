@@ -199,7 +199,7 @@ def deteksi_frame(img: np.ndarray, px: float, py: float,
         "roi": (x0, y0, x1, y1),
         "luas_komponen": int(xs.size),
         "elongasi": rasio,
-        "thr": thr,
+        "thr": ambang_gelap,
     }
 
 

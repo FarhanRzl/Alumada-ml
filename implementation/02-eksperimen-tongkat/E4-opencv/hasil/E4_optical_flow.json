@@ -1,0 +1,91 @@
+{
+ "pertanyaan": "pada perpindahan berapa LK berhenti benar, dan apakah piramida memperbaikinya",
+ "parameter_uji": {
+  "lk_default_w21_l3": {
+   "winSize": [
+    21,
+    21
+   ],
+   "maxLevel": 3
+  },
+  "lk_piramida_l5": {
+   "winSize": [
+    21,
+    21
+   ],
+   "maxLevel": 5
+  },
+  "lk_jendela_besar_w41_l4": {
+   "winSize": [
+    41,
+    41
+   ],
+   "maxLevel": 4
+  },
+  "lk_kecil_w11_l2": {
+   "winSize": [
+    11,
+    11
+   ],
+   "maxLevel": 2
+  }
+ },
+ "periode_cari": {},
+ "saturasi_sintetis": {
+  "lk_default_w21_l3": {
+   "perpindahan_maks_benar_px": 80.0,
+   "perpindahan_pertama_gagal_px": null,
+   "n_uji": 56,
+   "n_benar": 56
+  },
+  "lk_piramida_l5": {
+   "perpindahan_maks_benar_px": 80.0,
+   "perpindahan_pertama_gagal_px": null,
+   "n_uji": 56,
+   "n_benar": 56
+  },
+  "lk_jendela_besar_w41_l4": {
+   "perpindahan_maks_benar_px": 80.0,
+   "perpindahan_pertama_gagal_px": 40.0,
+   "n_uji": 56,
+   "n_benar": 48
+  },
+  "lk_kecil_w11_l2": {
+   "perpindahan_maks_benar_px": 41.7,
+   "perpindahan_pertama_gagal_px": 35.0,
+   "n_uji": 56,
+   "n_benar": 33
+  }
+ },
+ "under_report_perpindahan_gt30px": {
+  "lk_default_w21_l3": {
+   "median_rasio_estimasi_per_sebenarnya": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "n": 28
+  },
+  "lk_piramida_l5": {
+   "median_rasio_estimasi_per_sebenarnya": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "n": 28
+  },
+  "lk_jendela_besar_w41_l4": {
+   "median_rasio_estimasi_per_sebenarnya": 1.0,
+   "min": 0.437,
+   "max": 1.0,
+   "n": 28
+  },
+  "lk_kecil_w11_l2": {
+   "median_rasio_estimasi_per_sebenarnya": 0.704,
+   "min": 0.277,
+   "max": 1.0,
+   "n": 28
+  }
+ },
+ "catatan_metode": [
+  "Uji sintetis: patch bertekstur digeser dengan warpAffine sebesar d px yang diketahui, LK melacak 40 sudut. Galat = estimasi - d.",
+  "Uji video: patch 30x30 di pergelangan kanan, acuan perpindahan = selisih koordinat pose MediaPipe. Pose BUKAN kebenaran mutlak (validator siluet Stage 3 menemukan 15.2% titik spike di luar siluet), jadi uji video hanya menunjukkan kesesuaian, bukan galat sebenarnya.",
+  "OpenCV 5.0.0."
+ ]
+}

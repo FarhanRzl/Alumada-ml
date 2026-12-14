@@ -1,0 +1,625 @@
+{
+ "n_frame_tersampel": 15219,
+ "n_frame_berpose": 15214,
+ "n_klip": 68,
+ "sumber": "implementation/02-eksperimen-tongkat/E4-opencv/hasil/E4_per_frame.csv",
+ "total": {
+  "hough_terdeteksi": 0.9907,
+  "dark_terdeteksi": 0.2697,
+  "catatan": "laju deteksi, BUKAN recall: keberadaan tongkat per frame belum dianotasi di dataset ini"
+ },
+ "per_klip": {
+  "Drill tongkat seri 1 (1)": {
+   "lokasi": "D01",
+   "n": 348,
+   "hough": 348,
+   "dark": 156,
+   "pose": 348,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.4483
+  },
+  "Drill tongkat seri 2 (1)": {
+   "lokasi": "D01",
+   "n": 258,
+   "hough": 258,
+   "dark": 64,
+   "pose": 258,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2481
+  },
+  "Drill tongkat seri 3 (1)": {
+   "lokasi": "D01",
+   "n": 283,
+   "hough": 283,
+   "dark": 50,
+   "pose": 283,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1767
+  },
+  "Drill tongkat seri 4 (1)": {
+   "lokasi": "D01",
+   "n": 333,
+   "hough": 333,
+   "dark": 96,
+   "pose": 333,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2883
+  },
+  "Drill tongkat seri 1 (2)": {
+   "lokasi": "D02",
+   "n": 213,
+   "hough": 211,
+   "dark": 35,
+   "pose": 213,
+   "hough_terdeteksi": 0.9906,
+   "dark_terdeteksi": 0.1643
+  },
+  "Drill tongkat seri 2 (2)": {
+   "lokasi": "D02",
+   "n": 175,
+   "hough": 175,
+   "dark": 56,
+   "pose": 175,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.32
+  },
+  "Drill tongkat seri 3 (2)": {
+   "lokasi": "D02",
+   "n": 146,
+   "hough": 146,
+   "dark": 44,
+   "pose": 146,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3014
+  },
+  "Drill tongkat seri 4 (2)": {
+   "lokasi": "D02",
+   "n": 169,
+   "hough": 168,
+   "dark": 65,
+   "pose": 169,
+   "hough_terdeteksi": 0.9941,
+   "dark_terdeteksi": 0.3846
+  },
+  "Drill tongkat seri 1 (3)": {
+   "lokasi": "D03",
+   "n": 264,
+   "hough": 264,
+   "dark": 174,
+   "pose": 264,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.6591
+  },
+  "Drill tongkat seri 2 (3)": {
+   "lokasi": "D03",
+   "n": 170,
+   "hough": 167,
+   "dark": 69,
+   "pose": 170,
+   "hough_terdeteksi": 0.9824,
+   "dark_terdeteksi": 0.4059
+  },
+  "Drill tongkat seri 3 (3)": {
+   "lokasi": "D03",
+   "n": 127,
+   "hough": 127,
+   "dark": 40,
+   "pose": 127,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.315
+  },
+  "Drill tongkat seri 4 (3)": {
+   "lokasi": "D03",
+   "n": 125,
+   "hough": 120,
+   "dark": 63,
+   "pose": 122,
+   "hough_terdeteksi": 0.9836,
+   "dark_terdeteksi": 0.5164
+  },
+  "Drill tongkat seri 1 (4)": {
+   "lokasi": "D04",
+   "n": 264,
+   "hough": 264,
+   "dark": 62,
+   "pose": 264,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2348
+  },
+  "Drill tongkat seri 2 (4)": {
+   "lokasi": "D04",
+   "n": 193,
+   "hough": 193,
+   "dark": 56,
+   "pose": 193,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2902
+  },
+  "Drill tongkat seri 3 (4)": {
+   "lokasi": "D04",
+   "n": 237,
+   "hough": 237,
+   "dark": 69,
+   "pose": 237,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2911
+  },
+  "Drill tongkat seri 4 (4)": {
+   "lokasi": "D04",
+   "n": 263,
+   "hough": 263,
+   "dark": 46,
+   "pose": 263,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1749
+  },
+  "Drill tongkat seri 1 (5)": {
+   "lokasi": "D05",
+   "n": 341,
+   "hough": 341,
+   "dark": 69,
+   "pose": 341,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2023
+  },
+  "Drill tongkat seri 2 (5)": {
+   "lokasi": "D05",
+   "n": 245,
+   "hough": 245,
+   "dark": 12,
+   "pose": 245,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.049
+  },
+  "Drill tongkat seri 3 (5)": {
+   "lokasi": "D05",
+   "n": 288,
+   "hough": 288,
+   "dark": 44,
+   "pose": 288,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1528
+  },
+  "Drill tongkat seri 4 (5)": {
+   "lokasi": "D05",
+   "n": 294,
+   "hough": 294,
+   "dark": 28,
+   "pose": 294,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0952
+  },
+  "Drill tongkat seri 1 (7)": {
+   "lokasi": "D07",
+   "n": 234,
+   "hough": 234,
+   "dark": 67,
+   "pose": 234,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2863
+  },
+  "Drill tongkat seri 2 (7)": {
+   "lokasi": "D07",
+   "n": 165,
+   "hough": 165,
+   "dark": 58,
+   "pose": 165,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3515
+  },
+  "Drill tongkat seri 3 (7)": {
+   "lokasi": "D07",
+   "n": 218,
+   "hough": 218,
+   "dark": 160,
+   "pose": 218,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.7339
+  },
+  "Drill tongkat seri 4 (7)": {
+   "lokasi": "D07",
+   "n": 235,
+   "hough": 235,
+   "dark": 107,
+   "pose": 235,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.4553
+  },
+  "Drill tongkat seri 1 (8)": {
+   "lokasi": "D08",
+   "n": 132,
+   "hough": 132,
+   "dark": 0,
+   "pose": 132,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0
+  },
+  "Drill tongkat seri 2 (8)": {
+   "lokasi": "D08",
+   "n": 133,
+   "hough": 133,
+   "dark": 27,
+   "pose": 133,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.203
+  },
+  "Drill tongkat seri 3 (8)": {
+   "lokasi": "D08",
+   "n": 148,
+   "hough": 148,
+   "dark": 34,
+   "pose": 148,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2297
+  },
+  "Drill tongkat seri 4 (8)": {
+   "lokasi": "D08",
+   "n": 96,
+   "hough": 96,
+   "dark": 8,
+   "pose": 96,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0833
+  },
+  "WhatsApp Video 2026-11-26 at 10.21.26 (2)": {
+   "lokasi": "WA_2026-11-26_1021",
+   "n": 369,
+   "hough": 369,
+   "dark": 0,
+   "pose": 369,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0
+  },
+  "WhatsApp Video 2026-11-26 at 10.21.27 (1)": {
+   "lokasi": "WA_2026-11-26_1021",
+   "n": 346,
+   "hough": 345,
+   "dark": 39,
+   "pose": 346,
+   "hough_terdeteksi": 0.9971,
+   "dark_terdeteksi": 0.1127
+  },
+  "WhatsApp Video 2026-11-26 at 10.21.27 (2)": {
+   "lokasi": "WA_2026-11-26_1021",
+   "n": 230,
+   "hough": 230,
+   "dark": 2,
+   "pose": 230,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0087
+  },
+  "WhatsApp Video 2026-11-26 at 10.21.27": {
+   "lokasi": "WA_2026-11-26_1021",
+   "n": 270,
+   "hough": 269,
+   "dark": 0,
+   "pose": 270,
+   "hough_terdeteksi": 0.9963,
+   "dark_terdeteksi": 0.0
+  },
+  "WhatsApp Video 2026-11-26 at 10.22.17 (1)": {
+   "lokasi": "WA_2026-11-26_1022",
+   "n": 293,
+   "hough": 293,
+   "dark": 83,
+   "pose": 293,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2833
+  },
+  "WhatsApp Video 2026-11-26 at 10.22.18 (1)": {
+   "lokasi": "WA_2026-11-26_1022",
+   "n": 278,
+   "hough": 278,
+   "dark": 45,
+   "pose": 278,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1619
+  },
+  "WhatsApp Video 2026-11-26 at 10.22.18 (2)": {
+   "lokasi": "WA_2026-11-26_1022",
+   "n": 224,
+   "hough": 220,
+   "dark": 78,
+   "pose": 224,
+   "hough_terdeteksi": 0.9821,
+   "dark_terdeteksi": 0.3482
+  },
+  "WhatsApp Video 2026-11-26 at 10.22.18": {
+   "lokasi": "WA_2026-11-26_1022",
+   "n": 334,
+   "hough": 334,
+   "dark": 69,
+   "pose": 334,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2066
+  },
+  "WhatsApp Video 2026-11-26 at 19.10.23 (1)": {
+   "lokasi": "WA_2026-11-26_1910",
+   "n": 107,
+   "hough": 107,
+   "dark": 10,
+   "pose": 107,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.0935
+  },
+  "WhatsApp Video 2026-11-26 at 19.10.23 (2)": {
+   "lokasi": "WA_2026-11-26_1910",
+   "n": 146,
+   "hough": 146,
+   "dark": 29,
+   "pose": 146,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1986
+  },
+  "WhatsApp Video 2026-11-26 at 19.10.23": {
+   "lokasi": "WA_2026-11-26_1910",
+   "n": 121,
+   "hough": 121,
+   "dark": 34,
+   "pose": 121,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.281
+  },
+  "WhatsApp Video 2026-11-26 at 19.10.24": {
+   "lokasi": "WA_2026-11-26_1910",
+   "n": 182,
+   "hough": 182,
+   "dark": 58,
+   "pose": 182,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3187
+  },
+  "WhatsApp Video 2026-11-27 at 09.11.41 (1)": {
+   "lokasi": "WA_2026-11-27_0911",
+   "n": 183,
+   "hough": 161,
+   "dark": 13,
+   "pose": 183,
+   "hough_terdeteksi": 0.8798,
+   "dark_terdeteksi": 0.071
+  },
+  "WhatsApp Video 2026-11-27 at 09.11.41": {
+   "lokasi": "WA_2026-11-27_0911",
+   "n": 273,
+   "hough": 227,
+   "dark": 2,
+   "pose": 273,
+   "hough_terdeteksi": 0.8315,
+   "dark_terdeteksi": 0.0073
+  },
+  "WhatsApp Video 2026-11-27 at 09.11.42 (1)": {
+   "lokasi": "WA_2026-11-27_0911",
+   "n": 195,
+   "hough": 174,
+   "dark": 16,
+   "pose": 195,
+   "hough_terdeteksi": 0.8923,
+   "dark_terdeteksi": 0.0821
+  },
+  "WhatsApp Video 2026-11-27 at 09.11.42": {
+   "lokasi": "WA_2026-11-27_0911",
+   "n": 260,
+   "hough": 243,
+   "dark": 10,
+   "pose": 260,
+   "hough_terdeteksi": 0.9346,
+   "dark_terdeteksi": 0.0385
+  },
+  "WhatsApp Video 2026-11-27 at 09.31.55 (1)": {
+   "lokasi": "WA_2026-11-27_0931",
+   "n": 223,
+   "hough": 223,
+   "dark": 66,
+   "pose": 223,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.296
+  },
+  "WhatsApp Video 2026-11-27 at 09.31.55 (2)": {
+   "lokasi": "WA_2026-11-27_0931",
+   "n": 186,
+   "hough": 186,
+   "dark": 68,
+   "pose": 186,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3656
+  },
+  "WhatsApp Video 2026-11-27 at 09.31.56 (1)": {
+   "lokasi": "WA_2026-11-27_0931",
+   "n": 282,
+   "hough": 281,
+   "dark": 72,
+   "pose": 281,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2562
+  },
+  "WhatsApp Video 2026-11-27 at 09.31.56": {
+   "lokasi": "WA_2026-11-27_0931",
+   "n": 128,
+   "hough": 128,
+   "dark": 47,
+   "pose": 128,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3672
+  },
+  "WhatsApp Video 2026-11-27 at 13.10.15": {
+   "lokasi": "WA_2026-11-27_1310",
+   "n": 207,
+   "hough": 191,
+   "dark": 8,
+   "pose": 206,
+   "hough_terdeteksi": 0.9272,
+   "dark_terdeteksi": 0.0388
+  },
+  "WhatsApp Video 2026-11-27 at 13.10.16 (1)": {
+   "lokasi": "WA_2026-11-27_1310",
+   "n": 106,
+   "hough": 103,
+   "dark": 16,
+   "pose": 106,
+   "hough_terdeteksi": 0.9717,
+   "dark_terdeteksi": 0.1509
+  },
+  "WhatsApp Video 2026-11-27 at 13.10.16 (2)": {
+   "lokasi": "WA_2026-11-27_1310",
+   "n": 172,
+   "hough": 170,
+   "dark": 14,
+   "pose": 172,
+   "hough_terdeteksi": 0.9884,
+   "dark_terdeteksi": 0.0814
+  },
+  "WhatsApp Video 2026-11-27 at 13.10.16": {
+   "lokasi": "WA_2026-11-27_1310",
+   "n": 120,
+   "hough": 119,
+   "dark": 7,
+   "pose": 120,
+   "hough_terdeteksi": 0.9917,
+   "dark_terdeteksi": 0.0583
+  },
+  "WhatsApp Video 2026-11-28 at 07.43.52": {
+   "lokasi": "WA_2026-11-28_0743",
+   "n": 204,
+   "hough": 204,
+   "dark": 107,
+   "pose": 204,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.5245
+  },
+  "WhatsApp Video 2026-11-28 at 07.43.53 (1)": {
+   "lokasi": "WA_2026-11-28_0743",
+   "n": 166,
+   "hough": 166,
+   "dark": 95,
+   "pose": 166,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.5723
+  },
+  "WhatsApp Video 2026-11-28 at 07.43.53 (2)": {
+   "lokasi": "WA_2026-11-28_0743",
+   "n": 276,
+   "hough": 276,
+   "dark": 48,
+   "pose": 276,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1739
+  },
+  "WhatsApp Video 2026-11-28 at 07.43.53": {
+   "lokasi": "WA_2026-11-28_0743",
+   "n": 166,
+   "hough": 166,
+   "dark": 26,
+   "pose": 166,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1566
+  },
+  "WhatsApp Video 2026-11-28 at 08.39.16 (3)": {
+   "lokasi": "WA_2026-11-28_0839",
+   "n": 143,
+   "hough": 143,
+   "dark": 83,
+   "pose": 143,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.5804
+  },
+  "WhatsApp Video 2026-11-28 at 08.39.17 (1)": {
+   "lokasi": "WA_2026-11-28_0839",
+   "n": 147,
+   "hough": 147,
+   "dark": 69,
+   "pose": 147,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.4694
+  },
+  "WhatsApp Video 2026-11-28 at 08.39.17 (2)": {
+   "lokasi": "WA_2026-11-28_0839",
+   "n": 261,
+   "hough": 261,
+   "dark": 183,
+   "pose": 261,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.7011
+  },
+  "WhatsApp Video 2026-11-28 at 08.39.17": {
+   "lokasi": "WA_2026-11-28_0839",
+   "n": 162,
+   "hough": 162,
+   "dark": 50,
+   "pose": 162,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.3086
+  },
+  "WhatsApp Video 2026-11-28 at 18.20.55 (2)": {
+   "lokasi": "WA_2026-11-28_1820",
+   "n": 291,
+   "hough": 291,
+   "dark": 204,
+   "pose": 291,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.701
+  },
+  "WhatsApp Video 2026-11-28 at 18.20.55 (3)": {
+   "lokasi": "WA_2026-11-28_1820",
+   "n": 352,
+   "hough": 352,
+   "dark": 59,
+   "pose": 352,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.1676
+  },
+  "WhatsApp Video 2026-11-28 at 18.20.56 (1)": {
+   "lokasi": "WA_2026-11-28_1820",
+   "n": 523,
+   "hough": 523,
+   "dark": 152,
+   "pose": 523,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2906
+  },
+  "WhatsApp Video 2026-11-28 at 18.20.56": {
+   "lokasi": "WA_2026-11-28_1820",
+   "n": 240,
+   "hough": 240,
+   "dark": 111,
+   "pose": 240,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.4625
+  },
+  "WhatsApp Video 2026-11-28 at 18.21.12 (1)": {
+   "lokasi": "WA_2026-11-28_1821",
+   "n": 187,
+   "hough": 187,
+   "dark": 100,
+   "pose": 187,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.5348
+  },
+  "WhatsApp Video 2026-11-28 at 18.21.12": {
+   "lokasi": "WA_2026-11-28_1821",
+   "n": 303,
+   "hough": 303,
+   "dark": 84,
+   "pose": 303,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2772
+  },
+  "WhatsApp Video 2026-11-28 at 18.21.13": {
+   "lokasi": "WA_2026-11-28_1821",
+   "n": 232,
+   "hough": 232,
+   "dark": 52,
+   "pose": 232,
+   "hough_terdeteksi": 1.0,
+   "dark_terdeteksi": 0.2241
+  },
+  "WhatsApp Video 2026-11-28 at 18.21.14 (1)": {
+   "lokasi": "WA_2026-11-28_1821",
+   "n": 234,
+   "hough": 233,
+   "dark": 135,
+   "pose": 234,
+   "hough_terdeteksi": 0.9957,
+   "dark_terdeteksi": 0.5769
+  }
+ }
+}

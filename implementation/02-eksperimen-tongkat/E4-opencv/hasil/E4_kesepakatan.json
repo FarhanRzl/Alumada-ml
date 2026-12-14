@@ -1,0 +1,76 @@
+{
+ "kesepakatan_antar_metode": {
+  "n_frame_dua_metode": 4086,
+  "selisih_sudut_deg": {
+   "median": 39.16,
+   "p25": 17.12,
+   "p75": 66.79,
+   "p90": 79.73,
+   "fraksi_dalam_10deg": 0.1552,
+   "fraksi_dalam_15deg": 0.2186,
+   "fraksi_di_luar_45deg": 0.4601
+  },
+  "batas_bawah_galat_salah_satu_deg": 19.58,
+  "cara_baca": "Selisih dua metode adalah batas bawah galat MINIMAL SALAH SATU dari keduanya. Kalau selisih median 39 derajat, satu dari dua angka itu meleset >= 19.5 derajat dari yang lain, dan keduanya tidak bisa sama-sama benar. Ini bukan MAE: tidak ada acuan. Dua metode juga bisa sama-sama salah dengan cara sama (mis. keduanya mengambil tepi yang sama dari bayangan), sehingga kesepakatan tinggi bukan bukti akurasi.",
+  "contoh_pasangan": [
+   {
+    "klip": "WhatsApp Video 2026-11-28 at 18.21.12 (1)",
+    "frame": 540,
+    "hough_deg": 90.0,
+    "dark_deg": 0.0,
+    "selisih_deg": 90.0
+   },
+   {
+    "klip": "WhatsApp Video 2026-11-28 at 18.21.14 (1)",
+    "frame": 235,
+    "hough_deg": 90.0,
+    "dark_deg": 0.0,
+    "selisih_deg": 90.0
+   },
+   {
+    "klip": "Drill tongkat seri 1 (5)",
+    "frame": 1135,
+    "hough_deg": 26.98,
+    "dark_deg": 117.01,
+    "selisih_deg": 89.97
+   },
+   {
+    "klip": "Drill tongkat seri 3 (7)",
+    "frame": 340,
+    "hough_deg": 85.94,
+    "dark_deg": 175.91,
+    "selisih_deg": 89.97
+   },
+   {
+    "klip": "Drill tongkat seri 3 (3)",
+    "frame": 500,
+    "hough_deg": 176.88,
+    "dark_deg": 86.92,
+    "selisih_deg": 89.96
+   }
+  ]
+ },
+ "kestabilan_antar_frame": {
+  "hough": {
+   "n_klip": 68,
+   "delta_median_per_klip": 12.01,
+   "delta_iqr_per_klip": [
+    1.72,
+    20.63
+   ],
+   "n_klip_delta_gt30deg": 6,
+   "catatan": "konsistensi antar frame (0.167 s), bukan akurasi"
+  },
+  "dark": {
+   "n_klip": 65,
+   "delta_median_per_klip": 3.64,
+   "delta_iqr_per_klip": [
+    1.71,
+    8.87
+   ],
+   "n_klip_delta_gt30deg": 2,
+   "catatan": "konsistensi antar frame (0.167 s), bukan akurasi"
+  }
+ },
+ "sumber": "implementation/02-eksperimen-tongkat/E4-opencv/hasil/E4_kondisi_per_frame.csv"
+}
