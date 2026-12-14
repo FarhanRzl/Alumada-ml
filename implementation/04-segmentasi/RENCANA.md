@@ -117,16 +117,28 @@ Minimum sebelum DTW dipakai:
 
 ## Uji penerimaan
 
+Diperbarui 14 Des 2026: label batas manual **sudah ada** (68 klip, 368 gerakan,
+453 batas internal; `segment_out/batas.csv`), jadi tabel ini sekarang mengukur
+kebenaran, bukan hanya stabilitas.
+
 | uji | syarat | status |
 |---|---|---|
-| stabilitas lintas varian | `IoU_min >= 0.7` tiap klip | **BELUM** — series_02 0.241 |
-| jumlah segmen | selalu 4 (atau jumlah siklus bila opsi B) | lulus (struktural) |
-| batas jatuh di valley, bukan di puncak | `M[b] < median(M)` untuk tiap batas | belum diuji terpisah |
-| tidak memakai window LSTM sebagai batas | grep: tidak ada `seq_len` di jalur segmentasi | lulus (skrip berdiri sendiri) |
-| label batas manual | ada untuk >= 5 klip | belum ada |
+| F1 batas @14f terhadap manual | median >= 0,90 | **BELUM** — 0,327 |
+| IoU segmen minimum per klip | >= 0,70 | **BELUM** — 0,119 (D04_seri3) |
+| pangsa klip jumlah segmen sama | >= 0,80 | **BELUM** — 0,000 |
+| jarak batas ke puncak terdekat | lebih dekat dari acak | **tidak informatif** (12 f vs 16 f) |
+| jumlah segmen | selalu 4 (atau jumlah siklus bila opsi B) | struktural, bukan kebenaran |
+| tidak memakai window LSTM sebagai batas | `seq_len` tidak ada di jalur segmentasi | lulus |
 
-Baris terakhir adalah yang mengubah "stabil" menjadi "benar". Sampai ada label
-batas manual, seluruh folder ini hanya bisa melaporkan stabilitas.
+Gerbang dijalankan oleh `t06_gerbang.py` (exit 1 bila gagal). Hasil lengkap:
+`T03-T06-HASIL.md`.
+
+**Temuan yang mengubah arah pekerjaan:** pemulusan dan penyeleksian puncak
+sudah disapu dalam 46 konfigurasi dan **tidak satu pun** melebihi 0,327. Plafon
+teoretis setiap penyeleksian puncak berbasis ketinggian hanya **0,200**, dan
+batas manual hanya 13,9% jatuh di persentil sinyal >= 0,90 (acak 10%). Artinya
+asumsi "batas gerakan = puncak kecepatan pergelangan" **gugur**. Menggeser
+parameter lagi sia-sia; yang harus diganti sinyalnya.
 
 ## Yang tidak dikerjakan di sini
 

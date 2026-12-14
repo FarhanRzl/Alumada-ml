@@ -1,0 +1,23 @@
+{
+  "plafon_F1_median_ma5": 0.2,
+  "plafon_F1_median_gauss5": 0.2,
+  "posisi_batas_persentil": {
+    "n": 453,
+    "p10": 0.164,
+    "p25": 0.363,
+    "p50": 0.573,
+    "p75": 0.802,
+    "p90": 0.93,
+    "pangsa_ge_090": 0.139,
+    "pangsa_le_050": 0.408,
+    "pangsa_le_025": 0.179,
+    "acak_ge_090": 0.1,
+    "acak_le_050": 0.5,
+    "acak_le_025": 0.25
+  },
+  "ambang_tunggal_terbaik": {
+    "rel": 0.3,
+    "F1": 0.218
+  },
+  "putusan": "PLAFON DI BAWAH GERBANG: asumsi batas= puncak kecepatan salah"
+}

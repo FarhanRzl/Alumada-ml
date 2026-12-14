@@ -1,0 +1,69 @@
+{
+  "plafon_per_toleransi": {
+    "ma5_jm1": {
+      "tau14": 0.183,
+      "tau30": 0.275,
+      "tau60": 0.422,
+      "tau120": 0.6
+    },
+    "ma5_jm15": {
+      "tau14": 0.2,
+      "tau30": 0.4,
+      "tau60": 0.6,
+      "tau120": 0.789
+    },
+    "ma5_jm30": {
+      "tau14": 0.2,
+      "tau30": 0.4,
+      "tau60": 0.7,
+      "tau120": 0.8
+    },
+    "ma5_jm60": {
+      "tau14": 0.2,
+      "tau30": 0.422,
+      "tau60": 0.764,
+      "tau120": 0.8
+    },
+    "gauss5_jm1": {
+      "tau14": 0.2,
+      "tau30": 0.4,
+      "tau60": 0.6,
+      "tau120": 0.8
+    },
+    "gauss5_jm15": {
+      "tau14": 0.2,
+      "tau30": 0.4,
+      "tau60": 0.6,
+      "tau120": 0.8
+    },
+    "gauss5_jm30": {
+      "tau14": 0.2,
+      "tau30": 0.444,
+      "tau60": 0.7,
+      "tau120": 0.8
+    },
+    "gauss5_jm60": {
+      "tau14": 0.2,
+      "tau30": 0.444,
+      "tau60": 0.703,
+      "tau120": 0.8
+    }
+  },
+  "plafon_terbaik_tau14": 0.2,
+  "plafon_terbaik_tau120": 0.8,
+  "jarak_ke_puncak_kuat": {
+    "n": 453,
+    "median_f": 12,
+    "p25_f": 5,
+    "p75_f": 29,
+    "p90_f": 42,
+    "maks_f": 156,
+    "pangsa_le_14f": 0.552,
+    "pangsa_le_30f": 0.768,
+    "pangsa_le_60f": 0.978,
+    "acak_median_f": 16,
+    "acak_pangsa_le_30f": 0.631,
+    "puncak_kuat_per_klip_median": 23
+  },
+  "putusan": "puncak benar tetapi bergeser"
+}

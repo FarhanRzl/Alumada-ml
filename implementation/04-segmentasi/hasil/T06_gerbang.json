@@ -1,0 +1,508 @@
+{
+  "putusan": "GAGAL",
+  "gagal": [
+    "G-IOU",
+    "G-F1",
+    "G-JUMLAH"
+  ],
+  "gerbang": {
+    "G-IOU": {
+      "nilai": 0.119,
+      "ambang": 0.7,
+      "keterangan": "IoU segmen minimum per klip"
+    },
+    "G-F1": {
+      "nilai": 0.327,
+      "ambang": 0.9,
+      "keterangan": "F1@14f median"
+    },
+    "G-JUMLAH": {
+      "nilai": 0.0,
+      "ambang": 0.8,
+      "keterangan": "pangsa klip jumlah segmen sama"
+    }
+  },
+  "iou_segmen_median": 0.47,
+  "iou_min_terburuk": {
+    "klip": "D04_seri3",
+    "nilai": 0.119
+  },
+  "klip": [
+    {
+      "klip": "D01_seri1",
+      "n_ref": 10,
+      "n_det": 41,
+      "f1_14f": 0.196,
+      "iou_min_klip": 0.233
+    },
+    {
+      "klip": "D01_seri2",
+      "n_ref": 10,
+      "n_det": 29,
+      "f1_14f": 0.41,
+      "iou_min_klip": 0.236
+    },
+    {
+      "klip": "D01_seri3",
+      "n_ref": 10,
+      "n_det": 29,
+      "f1_14f": 0.359,
+      "iou_min_klip": 0.215
+    },
+    {
+      "klip": "D01_seri4",
+      "n_ref": 10,
+      "n_det": 35,
+      "f1_14f": 0.222,
+      "iou_min_klip": 0.311
+    },
+    {
+      "klip": "D02_seri1",
+      "n_ref": 10,
+      "n_det": 25,
+      "f1_14f": 0.286,
+      "iou_min_klip": 0.359
+    },
+    {
+      "klip": "D02_seri2",
+      "n_ref": 10,
+      "n_det": 18,
+      "f1_14f": 0.429,
+      "iou_min_klip": 0.435
+    },
+    {
+      "klip": "D02_seri3",
+      "n_ref": 9,
+      "n_det": 15,
+      "f1_14f": 0.417,
+      "iou_min_klip": 0.362
+    },
+    {
+      "klip": "D02_seri4",
+      "n_ref": 10,
+      "n_det": 16,
+      "f1_14f": 0.692,
+      "iou_min_klip": 0.4
+    },
+    {
+      "klip": "D03_seri1",
+      "n_ref": 5,
+      "n_det": 13,
+      "f1_14f": 0.222,
+      "iou_min_klip": 0.245
+    },
+    {
+      "klip": "D03_seri2",
+      "n_ref": 5,
+      "n_det": 15,
+      "f1_14f": 0.1,
+      "iou_min_klip": 0.195
+    },
+    {
+      "klip": "D03_seri3",
+      "n_ref": 5,
+      "n_det": 7,
+      "f1_14f": 0.333,
+      "iou_min_klip": 0.227
+    },
+    {
+      "klip": "D03_seri4",
+      "n_ref": 4,
+      "n_det": 8,
+      "f1_14f": 0.333,
+      "iou_min_klip": 0.285
+    },
+    {
+      "klip": "D04_seri1",
+      "n_ref": 9,
+      "n_det": 20,
+      "f1_14f": 0.207,
+      "iou_min_klip": 0.247
+    },
+    {
+      "klip": "D04_seri2",
+      "n_ref": 9,
+      "n_det": 19,
+      "f1_14f": 0.429,
+      "iou_min_klip": 0.212
+    },
+    {
+      "klip": "D04_seri3",
+      "n_ref": 9,
+      "n_det": 16,
+      "f1_14f": 0.32,
+      "iou_min_klip": 0.119
+    },
+    {
+      "klip": "D04_seri4",
+      "n_ref": 10,
+      "n_det": 19,
+      "f1_14f": 0.552,
+      "iou_min_klip": 0.369
+    },
+    {
+      "klip": "D05_seri1",
+      "n_ref": 10,
+      "n_det": 31,
+      "f1_14f": 0.195,
+      "iou_min_klip": 0.307
+    },
+    {
+      "klip": "D05_seri2",
+      "n_ref": 10,
+      "n_det": 26,
+      "f1_14f": 0.222,
+      "iou_min_klip": 0.207
+    },
+    {
+      "klip": "D05_seri3",
+      "n_ref": 10,
+      "n_det": 30,
+      "f1_14f": 0.3,
+      "iou_min_klip": 0.264
+    },
+    {
+      "klip": "D05_seri4",
+      "n_ref": 10,
+      "n_det": 25,
+      "f1_14f": 0.343,
+      "iou_min_klip": 0.204
+    },
+    {
+      "klip": "D07_seri1",
+      "n_ref": 9,
+      "n_det": 13,
+      "f1_14f": 0.182,
+      "iou_min_klip": 0.344
+    },
+    {
+      "klip": "D07_seri2",
+      "n_ref": 9,
+      "n_det": 13,
+      "f1_14f": 0.455,
+      "iou_min_klip": 0.42
+    },
+    {
+      "klip": "D07_seri3",
+      "n_ref": 9,
+      "n_det": 27,
+      "f1_14f": 0.389,
+      "iou_min_klip": 0.391
+    },
+    {
+      "klip": "D07_seri4",
+      "n_ref": 10,
+      "n_det": 26,
+      "f1_14f": 0.444,
+      "iou_min_klip": 0.293
+    },
+    {
+      "klip": "D08_seri1",
+      "n_ref": 5,
+      "n_det": 10,
+      "f1_14f": 0.533,
+      "iou_min_klip": 0.47
+    },
+    {
+      "klip": "D08_seri2",
+      "n_ref": 5,
+      "n_det": 10,
+      "f1_14f": 0.4,
+      "iou_min_klip": 0.449
+    },
+    {
+      "klip": "D08_seri3",
+      "n_ref": 5,
+      "n_det": 12,
+      "f1_14f": 0.353,
+      "iou_min_klip": 0.444
+    },
+    {
+      "klip": "D08_seri4",
+      "n_ref": 4,
+      "n_det": 8,
+      "f1_14f": 0.667,
+      "iou_min_klip": 0.388
+    },
+    {
+      "klip": "WA_2026-11-26_1021_seri1",
+      "n_ref": 6,
+      "n_det": 31,
+      "f1_14f": 0.054,
+      "iou_min_klip": 0.205
+    },
+    {
+      "klip": "WA_2026-11-26_1021_seri2",
+      "n_ref": 5,
+      "n_det": 22,
+      "f1_14f": 0.148,
+      "iou_min_klip": 0.271
+    },
+    {
+      "klip": "WA_2026-11-26_1021_seri3",
+      "n_ref": 5,
+      "n_det": 19,
+      "f1_14f": 0.167,
+      "iou_min_klip": 0.304
+    },
+    {
+      "klip": "WA_2026-11-26_1021_seri4",
+      "n_ref": 5,
+      "n_det": 17,
+      "f1_14f": 0.364,
+      "iou_min_klip": 0.467
+    },
+    {
+      "klip": "WA_2026-11-26_1022_seri1",
+      "n_ref": 6,
+      "n_det": 25,
+      "f1_14f": 0.258,
+      "iou_min_klip": 0.194
+    },
+    {
+      "klip": "WA_2026-11-26_1022_seri2",
+      "n_ref": 6,
+      "n_det": 32,
+      "f1_14f": 0.211,
+      "iou_min_klip": 0.224
+    },
+    {
+      "klip": "WA_2026-11-26_1022_seri3",
+      "n_ref": 6,
+      "n_det": 25,
+      "f1_14f": 0.258,
+      "iou_min_klip": 0.342
+    },
+    {
+      "klip": "WA_2026-11-26_1022_seri4",
+      "n_ref": 5,
+      "n_det": 19,
+      "f1_14f": 0.333,
+      "iou_min_klip": 0.278
+    },
+    {
+      "klip": "WA_2026-11-26_1910_seri1",
+      "n_ref": 5,
+      "n_det": 15,
+      "f1_14f": 0.2,
+      "iou_min_klip": 0.345
+    },
+    {
+      "klip": "WA_2026-11-26_1910_seri2",
+      "n_ref": 5,
+      "n_det": 10,
+      "f1_14f": 0.4,
+      "iou_min_klip": 0.385
+    },
+    {
+      "klip": "WA_2026-11-26_1910_seri3",
+      "n_ref": 5,
+      "n_det": 12,
+      "f1_14f": 0.235,
+      "iou_min_klip": 0.383
+    },
+    {
+      "klip": "WA_2026-11-26_1910_seri4",
+      "n_ref": 4,
+      "n_det": 9,
+      "f1_14f": 0.462,
+      "iou_min_klip": 0.526
+    },
+    {
+      "klip": "WA_2026-11-27_0911_seri1",
+      "n_ref": 6,
+      "n_det": 32,
+      "f1_14f": 0.263,
+      "iou_min_klip": 0.449
+    },
+    {
+      "klip": "WA_2026-11-27_0911_seri2",
+      "n_ref": 6,
+      "n_det": 20,
+      "f1_14f": 0.231,
+      "iou_min_klip": 0.303
+    },
+    {
+      "klip": "WA_2026-11-27_0911_seri3",
+      "n_ref": 6,
+      "n_det": 11,
+      "f1_14f": 0.588,
+      "iou_min_klip": 0.417
+    },
+    {
+      "klip": "WA_2026-11-27_0911_seri4",
+      "n_ref": 5,
+      "n_det": 19,
+      "f1_14f": 0.417,
+      "iou_min_klip": 0.369
+    },
+    {
+      "klip": "WA_2026-11-27_0931_seri1",
+      "n_ref": 9,
+      "n_det": 23,
+      "f1_14f": 0.25,
+      "iou_min_klip": 0.429
+    },
+    {
+      "klip": "WA_2026-11-27_0931_seri2",
+      "n_ref": 9,
+      "n_det": 11,
+      "f1_14f": 0.3,
+      "iou_min_klip": 0.248
+    },
+    {
+      "klip": "WA_2026-11-27_0931_seri3",
+      "n_ref": 9,
+      "n_det": 14,
+      "f1_14f": 0.435,
+      "iou_min_klip": 0.384
+    },
+    {
+      "klip": "WA_2026-11-27_0931_seri4",
+      "n_ref": 10,
+      "n_det": 18,
+      "f1_14f": 0.643,
+      "iou_min_klip": 0.223
+    },
+    {
+      "klip": "WA_2026-11-27_1310_seri1",
+      "n_ref": 5,
+      "n_det": 12,
+      "f1_14f": 0.471,
+      "iou_min_klip": 0.5
+    },
+    {
+      "klip": "WA_2026-11-27_1310_seri2",
+      "n_ref": 5,
+      "n_det": 8,
+      "f1_14f": 0.462,
+      "iou_min_klip": 0.392
+    },
+    {
+      "klip": "WA_2026-11-27_1310_seri3",
+      "n_ref": 5,
+      "n_det": 10,
+      "f1_14f": 0.4,
+      "iou_min_klip": 0.533
+    },
+    {
+      "klip": "WA_2026-11-27_1310_seri4",
+      "n_ref": 4,
+      "n_det": 5,
+      "f1_14f": 0.667,
+      "iou_min_klip": 0.175
+    },
+    {
+      "klip": "WA_2026-11-28_0743_seri1",
+      "n_ref": 5,
+      "n_det": 16,
+      "f1_14f": 0.095,
+      "iou_min_klip": 0.269
+    },
+    {
+      "klip": "WA_2026-11-28_0743_seri2",
+      "n_ref": 5,
+      "n_det": 11,
+      "f1_14f": 0.125,
+      "iou_min_klip": 0.227
+    },
+    {
+      "klip": "WA_2026-11-28_0743_seri3",
+      "n_ref": 5,
+      "n_det": 15,
+      "f1_14f": 0.0,
+      "iou_min_klip": 0.362
+    },
+    {
+      "klip": "WA_2026-11-28_0743_seri4",
+      "n_ref": 5,
+      "n_det": 13,
+      "f1_14f": 0.444,
+      "iou_min_klip": 0.208
+    },
+    {
+      "klip": "WA_2026-11-28_0839_seri1",
+      "n_ref": 5,
+      "n_det": 18,
+      "f1_14f": 0.087,
+      "iou_min_klip": 0.218
+    },
+    {
+      "klip": "WA_2026-11-28_0839_seri2",
+      "n_ref": 5,
+      "n_det": 10,
+      "f1_14f": 0.267,
+      "iou_min_klip": 0.296
+    },
+    {
+      "klip": "WA_2026-11-28_0839_seri3",
+      "n_ref": 5,
+      "n_det": 12,
+      "f1_14f": 0.118,
+      "iou_min_klip": 0.458
+    },
+    {
+      "klip": "WA_2026-11-28_0839_seri4",
+      "n_ref": 5,
+      "n_det": 11,
+      "f1_14f": 0.625,
+      "iou_min_klip": 0.258
+    },
+    {
+      "klip": "WA_2026-11-28_1820_seri1",
+      "n_ref": 5,
+      "n_det": 23,
+      "f1_14f": 0.357,
+      "iou_min_klip": 0.378
+    },
+    {
+      "klip": "WA_2026-11-28_1820_seri2",
+      "n_ref": 5,
+      "n_det": 11,
+      "f1_14f": 0.25,
+      "iou_min_klip": 0.314
+    },
+    {
+      "klip": "WA_2026-11-28_1820_seri3",
+      "n_ref": 5,
+      "n_det": 7,
+      "f1_14f": 0.5,
+      "iou_min_klip": 0.182
+    },
+    {
+      "klip": "WA_2026-11-28_1820_seri4",
+      "n_ref": 5,
+      "n_det": 9,
+      "f1_14f": 0.714,
+      "iou_min_klip": 0.333
+    },
+    {
+      "klip": "WA_2026-11-28_1821_seri1",
+      "n_ref": 5,
+      "n_det": 16,
+      "f1_14f": 0.286,
+      "iou_min_klip": 0.307
+    },
+    {
+      "klip": "WA_2026-11-28_1821_seri2",
+      "n_ref": 5,
+      "n_det": 15,
+      "f1_14f": 0.2,
+      "iou_min_klip": 0.243
+    },
+    {
+      "klip": "WA_2026-11-28_1821_seri3",
+      "n_ref": 5,
+      "n_det": 15,
+      "f1_14f": 0.0,
+      "iou_min_klip": 0.286
+    },
+    {
+      "klip": "WA_2026-11-28_1821_seri4",
+      "n_ref": 5,
+      "n_det": 18,
+      "f1_14f": 0.261,
+      "iou_min_klip": 0.194
+    }
+  ]
+}

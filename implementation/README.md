@@ -98,7 +98,7 @@ punya bukti negatifnya.
 | G1 deklarasi seri | `declared_series` wajib; tidak ada request tanpa itu | kirim request tanpa field -> 400 |
 | G2 matriks konfusi | akurasi dilaporkan per seri + peluang + lift | satu seri prediksi selalu salah -> recall 0 terbaca |
 | G3 tongkat | metode dipilih setelah E4 & E3 diukur, bukan dari mAP saja | laporkan juga Orientation MAE dan coverage |
-| G4 segmentasi | **IoU_minimum** antar-parameter >= 0.7 (bukan median), dan jumlah segmen == 4 | diukur: series_02 turun ke 0.241 pada varian `smooth 0.20s` — median 1.000 menyembunyikannya |
+| G4 segmentasi | **IoU segmen minimum per klip terhadap batas MANUAL** >= 0.7, F1@14f >= 0.90, pangsa klip jumlah segmen sama >= 0.80 | `04-segmentasi/t06_gerbang.py` exit 1: 0.119 / 0.327 / 0.000 — ketiga gerbang gagal |
 | G5 rubrik sah | `status_pengesahan == "disahkan_instruktur"` | rubrik draf -> `technical_score = null` |
 | G6 coverage | `coverage >= ambang.coverage_minimum` | indikator stick belum ada -> skor seri 1..4 null, bukan 80 |
 | G7 penolakan | seri tidak cocok -> `series_mismatch`, skor tidak terbit | `share(declared) < 0.5` -> tidak ada technical_score |
@@ -128,8 +128,10 @@ punya bukti negatifnya.
 | `matriks_konfusi.py` | **JALAN** — test: recall 0.500 (seri4 0.000); val: 0.875 |
 | `declared_series` di backend | **BELUM ADA** — lihat `01-declarasi-seri/RENCANA.md` |
 | Modul tongkat | **BELUM ADA** — lihat `02-eksperimen-tongkat/RENCANA.md` |
-| `uji_stabilitas.py` | **JALAN** — G4 BELUM lulus: series_02 IoU_min 0.241 |
-| `assessment_engine` | **BELUM ADA** — menunggu rubrik sah |
+| `uji_stabilitas.py` | **JALAN** — stabilitas antar-varian; BUKAN kebenaran |
+| `t06_gerbang.py` | **JALAN, GAGAL** — F1@14f 0.327, IoU min 0.119, jumlah sama 0.000 (lihat `04-segmentasi/T03-T06-HASIL.md`) |
+| `t03_pemulusan.py` | **JALAN** — 46 konfigurasi, tak satu pun melebihi baseline 0.327; plafon puncak 0.200 |
+| `assessment_engine` | **ADA** — `web/sidecar/assessment/`, 53 uji lulus; menolak menerbitkan skor selama rubrik draf (G5) atau target `dua_arah` kosong |
 
 ## Cara memeriksa folder ini
 

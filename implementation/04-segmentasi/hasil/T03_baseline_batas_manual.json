@@ -1,0 +1,282 @@
+{
+ "struktur": {
+  "klip": 68,
+  "baris": 521,
+  "gerak": 368,
+  "klip_4_gerak": 44,
+  "klip_8_gerak": 24,
+  "per_seri": {
+   "seri1": 17,
+   "seri2": 17,
+   "seri3": 17,
+   "seri4": 17
+  },
+  "galat": []
+ },
+ "panjang": {
+  "gerak_s": {
+   "median": 2.7,
+   "p10": 2.0,
+   "p90": 5.0,
+   "max": 8.5
+  },
+  "gerak_f": {
+   "median": 81,
+   "p10": 60,
+   "p90": 150,
+   "max": 255
+  },
+  "lebih_dari_48f": 0.978,
+  "seq_len_untuk_p90": 150,
+  "seq_len_untuk_p95": 163,
+  "total_s": 2481.2,
+  "gerak_s_total": 1116.4,
+  "pangsa_gerak": 0.45,
+  "non_gerak": {
+   "persiapan": {
+    "n": 68,
+    "median_s": 10.9,
+    "total_s": 916.7
+   },
+   "transisi": {
+    "n": 31,
+    "median_s": 4.3,
+    "total_s": 153.6
+   },
+   "penutupan": {
+    "n": 54,
+    "median_s": 4.8,
+    "total_s": 294.5
+   }
+  }
+ },
+ "grid": {
+  "n_batas": 453,
+  "grid_0_1s": 1.0,
+  "grid_0_2s": 0.823,
+  "grid_0_5s": 0.468,
+  "grid_1_0s": 0.291,
+  "acak_0_5s": 0.2,
+  "acak_1_0s": 0.1,
+  "frame_per_0_1s": 3.0
+ },
+ "g4": {
+  "median_g1_g3": 2.6,
+  "median_g4": 4.35,
+  "menurut_label_berikut": {
+   "transisi": {
+    "n": 31,
+    "median_s": 3.8
+   },
+   "penutupan": {
+    "n": 47,
+    "median_s": 5.0
+   },
+   "END": {
+    "n": 14,
+    "median_s": 3.02
+   }
+  },
+  "rasio_dalam_klip": {
+   "8": 1.61,
+   "4": 1.43
+  },
+  "klip_tanpa_penutupan": 14
+ },
+ "dead_time": {
+  "g1": {
+   "n": 92,
+   "dead_head": 0.05,
+   "dead_tail": 0.0
+  },
+  "g2": {
+   "n": 92,
+   "dead_head": 0.11,
+   "dead_tail": 0.0
+  },
+  "g3": {
+   "n": 92,
+   "dead_head": 0.0,
+   "dead_tail": 0.0
+  },
+  "g4": {
+   "n": 92,
+   "dead_head": 0.0,
+   "dead_tail": 0.0
+  }
+ },
+ "siklus4": {
+  "n_klip": 24,
+  "fitur": "lintasan pergelangan rel-bahu, K=24, +kecepatan, z",
+  "d_lag4": 19.374,
+  "d_kontrol": 20.136,
+  "efek_persen": -3.8,
+  "null_median_persen": 0.0,
+  "null_p95_persen": 3.3,
+  "n_permutasi": 2000,
+  "p_value": 0.035,
+  "g4_ekor_dibuang_efek_persen": -7.3,
+  "catatan_postur": "uji postur-rata-rata memberi efek +8% (lag-4 lebih jauh); itu artefak posisi tubuh, bukan bentuk gerakan",
+  "putusan": "DIDUKUNG (lemah tapi nyata): gerakan sama satu siklus kemudian lebih mirip daripada gerakan lain"
+ },
+ "keterpisahan": {
+  "fitur": "lintasan rel-bahu K=24 + kecepatan, z",
+  "leave_one_clip": {
+   "4 indeks gerakan": {
+    "kelas": 4,
+    "n": 368,
+    "acc": 0.576,
+    "peluang": 0.25,
+    "lift": 2.3,
+    "null_p95": 0.27
+   },
+   "4 kategori seri": {
+    "kelas": 4,
+    "n": 368,
+    "acc": 0.535,
+    "peluang": 0.25,
+    "lift": 2.14,
+    "null_p95": 0.288
+   },
+   "16 gerakan": {
+    "kelas": 16,
+    "n": 368,
+    "acc": 0.432,
+    "peluang": 0.062,
+    "lift": 6.91,
+    "null_p95": 0.068
+   }
+  },
+  "leave_one_sesi": {
+   "4 indeks gerakan": {
+    "kelas": 4,
+    "n": 368,
+    "acc": 0.573,
+    "peluang": 0.25,
+    "lift": 2.29,
+    "null_p95": 0.278
+   },
+   "4 kategori seri": {
+    "kelas": 4,
+    "n": 368,
+    "acc": 0.549,
+    "peluang": 0.25,
+    "lift": 2.2,
+    "null_p95": 0.288
+   },
+   "16 gerakan": {
+    "kelas": 16,
+    "n": 368,
+    "acc": 0.44,
+    "peluang": 0.062,
+    "lift": 7.04,
+    "null_p95": 0.068
+   }
+  },
+  "kontrol_durasi": {
+   "durasi | 16 gerakan": {
+    "kelas": 16,
+    "n": 368,
+    "acc": 0.128,
+    "peluang": 0.062,
+    "lift": 2.04,
+    "null_p95": 0.087
+   },
+   "durasi | 4 indeks": {
+    "kelas": 4,
+    "n": 368,
+    "acc": 0.402,
+    "peluang": 0.25,
+    "lift": 1.61,
+    "null_p95": 0.283
+   }
+  },
+  "postur_lama": {
+   "catatan": "fitur postur rata-rata memberi akurasi lebih rendah pada uji yang sama"
+  }
+ },
+ "detektor": {
+  "sapuan": [
+   {
+    "jarak_min": 45,
+    "ambang_rel": 0.3,
+    "F1_9f_median": 0.173,
+    "F1_14f_median": 0.286,
+    "median_abs_delta_f": 17,
+    "frac_delta_le_9f": 0.313,
+    "frac_delta_le_14f": 0.439,
+    "iou_segmen_median": 0.533,
+    "klip_jumlah_segmen_sama": 1
+   },
+   {
+    "jarak_min": 45,
+    "ambang_rel": 0.2,
+    "F1_9f_median": 0.185,
+    "F1_14f_median": 0.27,
+    "median_abs_delta_f": 16,
+    "frac_delta_le_9f": 0.311,
+    "frac_delta_le_14f": 0.464,
+    "iou_segmen_median": 0.533,
+    "klip_jumlah_segmen_sama": 0
+   },
+   {
+    "jarak_min": 30,
+    "ambang_rel": 0.3,
+    "F1_9f_median": 0.186,
+    "F1_14f_median": 0.327,
+    "median_abs_delta_f": 12,
+    "frac_delta_le_9f": 0.386,
+    "frac_delta_le_14f": 0.572,
+    "iou_segmen_median": 0.468,
+    "klip_jumlah_segmen_sama": 0
+   },
+   {
+    "jarak_min": 20,
+    "ambang_rel": 0.25,
+    "F1_9f_median": 0.194,
+    "F1_14f_median": 0.297,
+    "median_abs_delta_f": 9,
+    "frac_delta_le_9f": 0.528,
+    "frac_delta_le_14f": 0.693,
+    "iou_segmen_median": 0.364,
+    "klip_jumlah_segmen_sama": 0
+   },
+   {
+    "jarak_min": 12,
+    "ambang_rel": 0.3,
+    "F1_9f_median": 0.168,
+    "F1_14f_median": 0.234,
+    "median_abs_delta_f": 7,
+    "frac_delta_le_9f": 0.572,
+    "frac_delta_le_14f": 0.664,
+    "iou_segmen_median": 0.32,
+    "klip_jumlah_segmen_sama": 0
+   }
+  ],
+  "gerbang_dokumen": "median |d| <= 14 f dan F1@14f >= 0,90",
+  "F1_9f_terbaik": 0.194,
+  "F1_14f_terbaik": 0.327,
+  "putusan": "GAGAL di semua parameter",
+  "laju_puncak": {
+   "dalam_gerak_per_s": 0.5,
+   "luar_gerak_per_s": 0.26
+  }
+ },
+ "window": {
+  "seq_len": 48,
+  "stride": 8,
+  "n_window": 8938,
+  "cakupan_terbaik_median": 0.593,
+  "cakupan_p10": 0.32,
+  "segmen_muat_penuh": 0.014,
+  "purity_median": 1.0,
+  "purity_p10": 0.667,
+  "purity_ge_090": 0.759,
+  "window_lintas_batas": 0.293,
+  "bandingkan_dokumen": {
+   "cakupan_median_lama": 0.923,
+   "muat_penuh_lama": 0.408,
+   "window_lintas_batas_lama": 0.535
+  }
+ }
+}
