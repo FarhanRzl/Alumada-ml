@@ -5,6 +5,7 @@ package api
 
 import (
 	"crypto/rand"
+	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
 	"errors"
@@ -16,13 +17,13 @@ import (
 	"path/filepath"
 	"strconv"
 	"strings"
-	"sync"
 	"time"
 
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
 
 	"github.com/FarhanRzl/alumada-web/internal/infer"
+	"github.com/FarhanRzl/alumada-web/internal/jobstore"
 	"github.com/FarhanRzl/alumada-web/internal/media"
 	"github.com/FarhanRzl/alumada-web/internal/samples"
 )
@@ -33,20 +34,18 @@ type Server struct {
 	Samples  *samples.Store
 	WorkDir  string
 	Frontend string // direktori dist frontend; kosong = tidak menyajikan UI
+	// Store menyimpan setiap job ke disk. Ini BUKAN cache: satu-satunya
+	// sumber kebenaran untuk GET /jobs/{id}. Nil berarti server jalan tanpa
+	// persistensi (uji lama), dan handler akan menjawab 404 seperti dulu.
+	Store *jobstore.Store
+	// Provenance adalah metadata perangkat (hash artefak, versi rubrik) yang
+	// dicap ke setiap manifest.
+	Provenance Provenance
 	// Timeout membatasi satu permintaan HTTP. Untuk analyzer nyata ini harus
 	// lebih panjang dari `-infer-timeout` sidecar, kalau tidak chi memutus
 	// koneksi sementara Python masih bekerja — pengguna melihat galat dan
 	// pekerjaan yang sudah 5 menit berjalan dibuang.
 	Timeout time.Duration
-
-	mu   sync.RWMutex
-	jobs map[string]jobRecord
-}
-
-type jobRecord struct {
-	Result    infer.JobResult
-	VideoPath string
-	Created   time.Time
 }
 
 // New membuat Server dan menyiapkan direktori kerja untuk unggahan.
@@ -56,13 +55,20 @@ func New(an infer.Analyzer, st *samples.Store, workDir, frontend string) (*Serve
 			return nil, err
 		}
 	}
+	// Direktori job dibuat di sini, bukan saat job pertama: kalau tidak bisa
+	// dibuat, server harus berhenti sekarang dengan pesan jelas -- bukan
+	// menerima unggahan lalu kehilangan hasilnya diam-diam.
+	jobStore, err := jobstore.New(filepath.Join(workDir, "jobs"))
+	if err != nil {
+		return nil, err
+	}
 	return &Server{
 		Analyzer: an,
 		Samples:  st,
 		WorkDir:  workDir,
 		Frontend: frontend,
+		Store:    jobStore,
 		Timeout:  120 * time.Second,
-		jobs:     make(map[string]jobRecord),
 	}, nil
 }
 
@@ -87,8 +93,16 @@ func (s *Server) Routes() http.Handler {
 		r.Get("/samples/{id}/video", s.handleSampleVideo)
 		r.Get("/samples/{id}/thumb", s.handleSampleThumb)
 		r.Post("/jobs", s.handleCreateJob)
+		r.Get("/jobs", s.handleListJobs)
 		r.Get("/jobs/{id}", s.handleGetJob)
 		r.Get("/jobs/{id}/video", s.handleJobVideo)
+		r.Get("/jobs/{id}/movements", s.handleJobMovements)
+		r.Get("/jobs/{id}/boundaries", s.handleGetBoundaries)
+		r.Patch("/jobs/{id}/boundaries", s.handlePatchBoundaries)
+		r.Get("/jobs/{id}/boundaries.csv", s.handleGetBoundariesCSV)
+		r.Get("/jobs/{id}/ai-draft", s.handleGetAIDraft)
+		r.Get("/jobs/{id}/integrity", s.handleJobIntegrity)
+		r.Get("/jobs/{id}/audit", s.handleJobAudit)
 		r.Get("/evaluation", s.handleEvaluation)
 	})
 
@@ -187,18 +201,19 @@ func (s *Server) handleCreateJob(w http.ResponseWriter, r *http.Request) {
 	if assessment == "" {
 		assessment = "classification"
 	}
-	if assessment == "technical_quality" {
-		// Gerbang G5: rubrik masih DRAF. Jangan tawarkan mode yang engine-nya
-		// belum ada -- pengguna akan menerima skor kosong tanpa penjelasan.
-		writeErr(w, http.StatusUnprocessableEntity,
-			"assessment_mode=technical_quality belum tersedia: rubrik masih "+
-				"berstatus DRAF (status_pengesahan), jadi skor teknik belum bisa "+
-				"dihitung. Pakai assessment_mode=classification.")
-		return
-	}
-	if assessment != "classification" {
+	// Gerbang G5 versi lama menolak technical_quality di sini dengan alasan
+	// "rubrik masih DRAF". Alasan itu sekarang salah alamat: status rubrik
+	// adalah sifat RUBRIK, bukan sifat permintaan, dan menolaknya di handler
+	// berarti pengguna tidak pernah tahu rubrik mana yang menghalangi.
+	//
+	// Yang ditegakkan di sini hanya bentuk permintaan. Penolakan rubrik draf
+	// terjadi di engine dan kembali sebagai blok `assessment.error` berisi
+	// nama seri + statusnya, sehingga bisa ditindaklanjuti. Keputusan
+	// "tidak ada skor" tetap ditegakkan dua kali: engine tidak menerbitkan
+	// skor, dan LSP menolak menyimpannya bila gerbang rubrik tidak lolos.
+	if assessment != "classification" && assessment != "technical_quality" {
 		writeErr(w, http.StatusBadRequest,
-			fmt.Sprintf("assessment_mode %q tidak dikenal; nilai sah: classification", assessment))
+			fmt.Sprintf("assessment_mode %q tidak dikenal; nilai sah: classification, technical_quality", assessment))
 		return
 	}
 
@@ -247,24 +262,38 @@ func (s *Server) handleCreateJob(w http.ResponseWriter, r *http.Request) {
 	}
 
 	jobID := newID()
-	dir := filepath.Join(s.WorkDir, "uploads", jobID)
-	if err := os.MkdirAll(dir, 0o755); err != nil {
-		writeErr(w, http.StatusInternalServerError, "gagal membuat folder unggahan")
+	// Video ditulis LANGSUNG ke direktori job, bukan ke `uploads/<id>/` lalu
+	// dipindah: satu langkah lebih sedikit, dan tidak ada jendela di mana
+	// video 100 MB ada dua kali di disk. `uploads/` tetap dibuat untuk
+	// kompatibilitas berkas lama.
+	dir, err := s.Store.Prepare(jobID)
+	if err != nil {
+		writeErr(w, http.StatusInternalServerError, "gagal membuat folder job")
 		return
 	}
-	dst := filepath.Join(dir, "source"+ext)
+	sourceName := "source" + ext
+	dst := filepath.Join(dir, sourceName)
 	out, err := os.Create(dst)
 	if err != nil {
 		writeErr(w, http.StatusInternalServerError, "gagal menyimpan berkas")
 		return
 	}
-	if _, err := io.Copy(out, file); err != nil {
+	// Hash dihitung SELAGI menyalin: satu kali baca untuk dua tujuan, dan
+	// angka yang dicatat berasal dari byte yang benar-benar ditulis ke disk.
+	sum := sha256.New()
+	fileBytes, err := io.Copy(io.MultiWriter(out, sum), file)
+	if err != nil {
 		out.Close()
-		os.Remove(dst)
+		os.RemoveAll(dir)
 		writeErr(w, http.StatusBadRequest, "unggahan terputus di tengah jalan")
 		return
 	}
-	out.Close()
+	if err := out.Close(); err != nil {
+		os.RemoveAll(dir)
+		writeErr(w, http.StatusInternalServerError, "gagal menutup berkas unggahan")
+		return
+	}
+	sourceSHA := hex.EncodeToString(sum.Sum(nil))
 
 	req := infer.AnalyzeRequest{
 		JobID:          jobID,
@@ -280,41 +309,192 @@ func (s *Server) handleCreateJob(w http.ResponseWriter, r *http.Request) {
 	}
 	res, err := s.Analyzer.Analyze(r.Context(), req)
 	if err != nil {
-		os.RemoveAll(dir)
+		// Jejak kegagalan disimpan; video sengaja TIDAK dihapus supaya asesor
+		// bisa memeriksa berkas yang membuat model gagal (mis. pose tidak
+		// terdeteksi). Menghapusnya akan menghilangkan satu-satunya bukti.
+		s.simpanGagal(jobID, hdr.Filename, sourceName, req, err.Error(), s.Provenance)
 		writeInferErr(w, err)
 		return
 	}
 	res.FileName = hdr.Filename
 
-	s.mu.Lock()
-	s.jobs[jobID] = jobRecord{Result: res, VideoPath: dst, Created: time.Now()}
-	s.mu.Unlock()
+	// Nilai balik simpanJob berisi blok metadata (hash, versi, cap waktu).
+	// Tanpa penugasan ulang, manifest di disk benar tetapi RESPONS tidak
+	// memuatnya -- dan klien tidak punya hash untuk memverifikasi apa pun.
+	if disimpan, err := s.simpanJob(jobID, sourceName, hdr.Filename, res, req,
+		s.Provenance, sourceSHA, fileBytes); err != nil {
+		// Job sudah selesai dihitung tetapi tidak bisa disimpan: itu kegagalan
+		// yang harus terlihat, bukan hasil yang hilang diam-diam. Respons
+		// tetap dikirim dengan peringatan supaya pengguna tahu hasilnya tidak
+		// akan bisa diambil lagi setelah restart.
+		log.Printf("job %s: GAGAL menyimpan hasil: %v", jobID, err)
+		res.Warnings = append(res.Warnings,
+			"hasil tidak tersimpan permanen: "+err.Error()+"; ambil sekarang, tidak akan tersedia setelah server restart")
+	} else {
+		res = disimpan
+	}
+
+	// Draft AI disimpan SEKALI per job, tepat setelah hasil tersimpan.
+	// Berkas ini menjadi pembanding tetap bagi koreksi manual (T05): kalau
+	// reviewer menggeser seluruh batas, movements model tetap bisa dibaca dari
+	// `GET /jobs/{id}/ai-draft` dan tidak bergantung pada ingatan siapa pun.
+	if res.Segmentation != nil {
+		if err := s.simpanDraftAI(jobID, res.Segmentation, res.FPS, s.clipJob(jobID)); err != nil {
+			log.Printf("job %s: draft AI tidak tersimpan: %v", jobID, err)
+			res.Warnings = append(res.Warnings,
+				"draft batas AI tidak tersimpan: koreksi manual tidak akan punya pembanding")
+		}
+	}
 
 	writeJSON(w, http.StatusOK, res)
 }
 
+// handleGetJob membaca hasil dari DISK. Tidak ada jalur cepat ke memori:
+// satu-satunya sumber kebenaran adalah direktori job, sehingga respons
+// sesudah restart identik byte-per-byte dengan sebelum restart (kecuali blok
+// metadata yang lebih lengkap -- itu memang tujuan T04).
 func (s *Server) handleGetJob(w http.ResponseWriter, r *http.Request) {
 	id := chi.URLParam(r, "id")
-	s.mu.RLock()
-	rec, ok := s.jobs[id]
-	s.mu.RUnlock()
-	if !ok {
-		writeErr(w, http.StatusNotFound, "hasil tidak ada di memori server (server mungkin dijalankan ulang)")
+	if s.Store == nil {
+		writeErr(w, http.StatusNotFound, "server dijalankan tanpa penyimpanan job")
 		return
 	}
-	writeJSON(w, http.StatusOK, rec.Result)
+	res, err := s.ambilJob(id)
+	if err != nil {
+		if errors.Is(err, jobstore.ErrBadID) {
+			writeErr(w, http.StatusBadRequest, "job_id tidak sah (hanya hex)")
+			return
+		}
+		if errors.Is(err, jobstore.ErrNotFound) {
+			writeErr(w, http.StatusNotFound, "job tidak ada di penyimpanan: "+
+				"periksa job_id, atau lihat GET /api/v1/jobs untuk daftar yang tersimpan")
+			return
+		}
+		writeErr(w, http.StatusInternalServerError, "hasil job tersimpan tapi tidak terbaca: "+err.Error())
+		return
+	}
+	writeJSON(w, http.StatusOK, res)
 }
 
 func (s *Server) handleJobVideo(w http.ResponseWriter, r *http.Request) {
 	id := chi.URLParam(r, "id")
-	s.mu.RLock()
-	rec, ok := s.jobs[id]
-	s.mu.RUnlock()
-	if !ok {
-		writeErr(w, http.StatusNotFound, "video tidak ada di memori server")
+	if s.Store == nil {
+		writeErr(w, http.StatusNotFound, "server dijalankan tanpa penyimpanan job")
 		return
 	}
-	serveVideo(w, r, rec.VideoPath, "video/mp4")
+	m, err := s.Store.LoadManifest(id)
+	if err != nil {
+		if errors.Is(err, jobstore.ErrBadID) {
+			writeErr(w, http.StatusBadRequest, "job_id tidak sah (hanya hex)")
+			return
+		}
+		writeErr(w, http.StatusNotFound, "video job tidak ada di penyimpanan")
+		return
+	}
+	p := s.Store.SourcePath(m)
+	if _, serr := os.Stat(p); serr != nil {
+		writeErr(w, http.StatusNotFound, "manifest ada tetapi berkas video hilang dari disk")
+		return
+	}
+	serveVideo(w, r, p, "video/mp4")
+}
+
+// handleJobMovements menyajikan movements.json apa adanya. Terpisah dari
+// /jobs/{id} karena asesor memeriksa batas gerakan, bukan seluruh hasil model.
+func (s *Server) handleJobMovements(w http.ResponseWriter, r *http.Request) {
+	id := chi.URLParam(r, "id")
+	if s.Store == nil {
+		writeErr(w, http.StatusNotFound, "server dijalankan tanpa penyimpanan job")
+		return
+	}
+	raw, err := s.Store.LoadMovements(id)
+	if err != nil {
+		if errors.Is(err, jobstore.ErrBadID) {
+			writeErr(w, http.StatusBadRequest, "job_id tidak sah (hanya hex)")
+			return
+		}
+		writeErr(w, http.StatusNotFound,
+			"movements.json tidak ada untuk job ini (segmentasi mungkin off)")
+		return
+	}
+	w.Header().Set("Content-Type", "application/json; charset=utf-8")
+	w.WriteHeader(http.StatusOK)
+	w.Write(raw)
+}
+
+// handleJobIntegrity menghitung ULANG sha256 video saat ini dan membandingkan
+// dengan yang tercatat. Ini bukti yang diminta AC T04: satu byte berubah ->
+// match=false. Hasil perhitungan juga dicatat di audit.jsonl supaya
+// pemeriksaan itu sendiri punya jejak.
+func (s *Server) handleJobIntegrity(w http.ResponseWriter, r *http.Request) {
+	id := chi.URLParam(r, "id")
+	if s.Store == nil {
+		writeErr(w, http.StatusNotFound, "server dijalankan tanpa penyimpanan job")
+		return
+	}
+	integ, err := s.Store.Verify(id)
+	if err != nil {
+		if errors.Is(err, jobstore.ErrBadID) {
+			writeErr(w, http.StatusBadRequest, "job_id tidak sah (hanya hex)")
+			return
+		}
+		writeErr(w, http.StatusNotFound, "job tidak ada di penyimpanan")
+		return
+	}
+	detail := map[string]any{
+		"match":         integ.Match,
+		"actual_sha256": integ.ActualSHA256,
+		"bytes_actual":  integ.BytesActual,
+	}
+	if integ.Error != "" {
+		detail["error"] = integ.Error
+	}
+	s.audit(id, "integrity_checked", detail)
+	// Pemeriksaan yang menemukan ketidakcocokan tetap 200: permintaannya
+	// berhasil, jawabannya "hash tidak cocok". 4xx akan membuat UI
+	// menampilkannya sebagai kegagalan sistem.
+	writeJSON(w, http.StatusOK, integ)
+}
+
+// handleJobAudit mengembalikan seluruh jejak audit job.
+func (s *Server) handleJobAudit(w http.ResponseWriter, r *http.Request) {
+	id := chi.URLParam(r, "id")
+	if s.Store == nil {
+		writeErr(w, http.StatusNotFound, "server dijalankan tanpa penyimpanan job")
+		return
+	}
+	if _, err := s.Store.LoadManifest(id); err != nil {
+		if errors.Is(err, jobstore.ErrBadID) {
+			writeErr(w, http.StatusBadRequest, "job_id tidak sah (hanya hex)")
+			return
+		}
+		writeErr(w, http.StatusNotFound, "job tidak ada di penyimpanan")
+		return
+	}
+	events, err := s.Store.AuditTrail(id)
+	if err != nil {
+		writeErr(w, http.StatusInternalServerError, "audit tidak terbaca: "+err.Error())
+		return
+	}
+	writeJSON(w, http.StatusOK, map[string]any{"job_id": id, "events": events})
+}
+
+// handleListJobs mendaftar job yang tersimpan. Ini yang membuat klien bisa
+// menemukan job lamanya setelah restart tanpa mengingat job_id dari memori.
+func (s *Server) handleListJobs(w http.ResponseWriter, r *http.Request) {
+	if s.Store == nil {
+		writeJSON(w, http.StatusOK, map[string]any{"items": []any{}, "count": 0})
+		return
+	}
+	items, err := s.Store.List()
+	if err != nil {
+		writeErr(w, http.StatusInternalServerError, "daftar job tidak terbaca: "+err.Error())
+		return
+	}
+	if items == nil {
+		items = []jobstore.Manifest{}
+	}
+	writeJSON(w, http.StatusOK, map[string]any{"items": items, "count": len(items)})
 }
 
 // mountFrontend menyajikan build React apa adanya. Rute yang tidak dikenal

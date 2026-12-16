@@ -26,6 +26,7 @@ import (
 	"os/exec"
 	"path/filepath"
 	"strconv"
+	"strings"
 	"time"
 )
 
@@ -61,7 +62,12 @@ type sidecarOut struct {
 	Stride   int      `json:"stride"`
 	NClasses int      `json:"n_classes"`
 	Classes  []string `json:"classes"`
-	Dominant struct {
+	// ModelVersion dan BestEpoch berasal dari ISI artefak. Go meneruskannya
+	// apa adanya ke manifest; tanpa ini, dua hasil dengan bobot model berbeda
+	// tidak bisa dibedakan dari respons saja.
+	ModelVersion string `json:"model_version"`
+	BestEpoch    any    `json:"best_epoch"`
+	Dominant     struct {
 		Label      string  `json:"label"`
 		LabelIndex int     `json:"label_index"`
 		Share      float64 `json:"share"`
@@ -97,7 +103,11 @@ type sidecarOut struct {
 			BoundaryStatus string   `json:"boundary_status"`
 		} `json:"movements"`
 	} `json:"segmentation"`
-	FrameAgreement float64 `json:"frame_agreement"`
+	// Assessment adalah blok engine penilaian mentah. Hanya ada bila sidecar
+	// dipanggil dengan --assessment. Disimpan lengkap supaya LSP menerima
+	// bentuk yang persis dikirim engine, bukan hasil bentukan ulang Go.
+	Assessment     json.RawMessage `json:"assessment"`
+	FrameAgreement float64         `json:"frame_agreement"`
 	Rotated        bool    `json:"rotated"`
 	ElapsedMS      int64   `json:"elapsed_ms"`
 	Error          *struct {
@@ -152,6 +162,80 @@ func NewPyTorch(script, model, python string, timeout time.Duration) (*PyTorchAn
 // Info melaporkan status. Ready=false berarti UI menampilkan stempel DEMO.
 func (a *PyTorchAnalyzer) Info() ModelInfo { return a.Meta }
 
+// angkaDariJSON mengubah nilai JSON (json.Number, float64, int) menjadi int
+// bulat. Nilai non-numerik ditolak, bukan dipaksa menjadi 0 yang tak bisa
+// dibedakan dari "artefak memang epoch 0".
+func angkaDariJSON(v any) (int, bool) {
+	switch n := v.(type) {
+	case nil:
+		return 0, false
+	case float64:
+		if n != float64(int(n)) {
+			return 0, false
+		}
+		return int(n), true
+	case int:
+		return n, true
+	case json.Number:
+		i, err := n.Int64()
+		if err != nil {
+			return 0, false
+		}
+		return int(i), true
+	}
+	return 0, false
+}
+
+// ambilJSONTerakhir mencari baris terakhir di stdout yang mem-parse sebagai
+// objek JSON dan memuat kunci hasil analyze.py. Mengembalikan baris itu,
+// jumlah baris asing lainnya, dan apakah ditemukan.
+//
+// KENAPA TIDAK GAGAL SAJA: stdout adalah kanal yang dipakai bersama rantai
+// Python di bawah analyze.py. Pesan "mengunduh model pose ..." pernah muncul
+// di sana dan menggagalkan job pertama setiap mesin baru, padahal hasilnya ada
+// dan benar. Baris asing tetap dicatat ke log supaya sumbernya bisa diperbaiki.
+func ambilJSONTerakhir(out string) (baris string, lain int, ok bool) {
+	lines := strings.Split(out, "\n")
+	for i := len(lines) - 1; i >= 0; i-- {
+		l := strings.TrimSpace(lines[i])
+		if l == "" || !strings.HasPrefix(l, "{") {
+			continue
+		}
+		var probe struct {
+			Dominant *json.RawMessage  `json:"dominant"`
+			Segments []json.RawMessage `json:"segments"`
+			Error    *json.RawMessage  `json:"error"`
+		}
+		if err := json.Unmarshal([]byte(l), &probe); err != nil {
+			continue
+		}
+		if probe.Dominant == nil && probe.Segments == nil && probe.Error == nil {
+			continue
+		}
+		// Hitung seluruh baris asing (bukan hanya yang dilewati menuju baris
+		// hasil): baris asing SETELAH JSON juga masalah yang harus terlihat.
+		for _, x := range lines {
+			x = strings.TrimSpace(x)
+			if x != "" && !strings.HasPrefix(x, "{") {
+				lain++
+			}
+		}
+		return l, lain, true
+	}
+	return "", 0, false
+}
+
+// lineAsing mengambil baris non-JSON pertama, untuk log.
+func lineAsing(out string) string {
+	for _, l := range strings.Split(out, "\n") {
+		l = strings.TrimSpace(l)
+		if l != "" && !strings.HasPrefix(l, "{") {
+			return l
+		}
+	}
+	return ""
+}
+
 // Analyze menjalankan satu job.
 func (a *PyTorchAnalyzer) Analyze(ctx context.Context, req AnalyzeRequest) (JobResult, error) {
 	start := time.Now()
@@ -204,6 +288,16 @@ func (a *PyTorchAnalyzer) Analyze(ctx context.Context, req AnalyzeRequest) (JobR
 			args = append(args, "--batas", req.BatasPath)
 		}
 	}
+	// Penilaian (T01). Diminta eksplisit lewat assessment_mode; tanpa flag ini
+	// analyze.py tidak menjalankan engine sama sekali dan tidak menulis blok
+	// `assessment`. Seri yang dideklarasikan WAJIB ikut: engine butuh rubrik
+	// seri itu, dan menebak seri dari label berarti mengukur dengan ambang yang
+	// salah. Gerbang di sini hanya memeriksa bentuk permintaan -- penolakan
+	// rubrik yang sebenarnya terjadi di engine dan dilaporkan sebagai blok
+	// `error`, bukan kegagalan proses.
+	if req.AssessmentMode == "technical_quality" {
+		args = append(args, "--assessment", "--declared-series", req.DeclaredSeries)
+	}
 	cmd := exec.CommandContext(cctx, a.Python, args...)
 	cmd.Dir = filepath.Dir(a.Script)
 	var stdout, stderr bytes.Buffer
@@ -227,15 +321,32 @@ func (a *PyTorchAnalyzer) Analyze(ctx context.Context, req AnalyzeRequest) (JobR
 	rawOut := bytes.TrimSpace(stdout.Bytes())
 	var out sidecarOut
 	if jerr := json.Unmarshal(rawOut, &out); jerr != nil {
-		// Sidecar menulis satu objek JSON per baris. Kalau ada baris lain di
-		// stdout, pesannya harus menunjuk itu — bukan traceback json mentah.
+		// Sidecar menulis SATU objek JSON ke stdout, tetapi rantai Python di
+		// bawahnya (mediapipe, mpstick) kadang mencetak sesuatu ke stdout --
+		// pesan unduhan model, peringatan, progress. Membuang seluruh job
+		// karena satu baris asing adalah kegagalan yang tidak sepadan;
+		// ambil baris JSON terakhir yang MEMUAT kunci hasil, dan catat baris
+		// asing itu sebagai peringatan supaya sumbernya tetap terlihat.
+		if line, lain, ok := ambilJSONTerakhir(string(rawOut)); ok {
+			if jerr2 := json.Unmarshal([]byte(line), &out); jerr2 == nil {
+				log.Printf("job %s: stdout sidecar memuat %d baris asing selain JSON "+
+					"(dibuang, tetapi sumbernya harus diperbaiki): %.120q",
+					req.JobID, lain, lineAsing(string(rawOut)))
+			} else {
+				jerr = jerr2
+			}
+		}
+	}
+	if out.Dominant.Label == "" && out.Error == nil && len(out.Segments) == 0 {
+		// Tidak ada satu pun kunci hasil: ini benar-benar bukan keluaran
+		// analyze.py. Pesannya harus menunjuk isi stdout, bukan traceback json.
 		preview := string(rawOut)
 		if len(preview) > 300 {
 			preview = preview[:150] + " ... " + preview[len(preview)-150:]
 		}
 		return JobResult{}, fmt.Errorf(
-			"keluaran sidecar bukan JSON: %v (stdout %d byte, preview: %q)",
-			jerr, stdout.Len(), preview)
+			"keluaran sidecar bukan JSON: bukan objek hasil (stdout %d byte, preview: %q)",
+			stdout.Len(), preview)
 	}
 	if out.Error != nil {
 		switch out.Error.Kind {
@@ -270,6 +381,15 @@ func (a *PyTorchAnalyzer) Analyze(ctx context.Context, req AnalyzeRequest) (JobR
 		Classes:  out.Classes,
 		Model:    a.Meta,
 		IsDemo:   !a.Meta.Ready,
+	}
+	// best_epoch bisa berupa null/int/float di JSON (artefak lama). Diterima
+	// lewat `any` lalu diubah hanya kalau memang angka -- nilai yang tidak
+	// dikenal dibiarkan 0, bukan dipaksa menjadi angka.
+	if v, ok := angkaDariJSON(out.BestEpoch); ok {
+		res.BestEpoch = v
+	}
+	if out.ModelVersion != "" {
+		res.Model.Version = out.ModelVersion
 	}
 	// Geometri 0 berarti sidecar tidak melaporkannya (artefak lama). Jangan
 	// diam-diam mengisi angka bawaan: UI akan menampilkan geometri yang tidak
@@ -398,5 +518,9 @@ func (a *PyTorchAnalyzer) Analyze(ctx context.Context, req AnalyzeRequest) (JobR
 	}
 
 	res.ElapsedMS = time.Since(start).Milliseconds()
+	// Diteruskan apa adanya: LSP memetakan dan memvalidasi ulang blok ini.
+	// Objek berisi {"error": ...} juga diteruskan -- itu temuan (mis. rubrik
+	// draf), bukan kegagalan proses, dan job tetap sah.
+	res.Assessment = out.Assessment
 	return res, nil
 }

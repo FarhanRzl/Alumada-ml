@@ -44,6 +44,10 @@ AR = os.environ.get("MPSTICK_SRC") or os.path.normpath(
     os.path.join(HERE, "..", "..", "action-recognition"))
 if AR not in sys.path:
     sys.path.insert(0, AR)
+if HERE not in sys.path:
+    # `assessment` adalah paket di direktori ini. Tanpa entri ini, pemanggilan
+    # lewat path absolut dari proses lain (Go) gagal import meski berkasnya ada.
+    sys.path.insert(0, HERE)
 
 
 def fail(kind: str, message: str, code: int = 3) -> "NoReturn":  # noqa: F821
@@ -68,6 +72,22 @@ def muat_model(path: str):
     model.load_state_dict(pak["state_dict"])
     model.eval()
     return model, pak, cfg
+
+
+def model_version(path: str, pak: dict, seq_len: int, stride: int) -> str:
+    """Versi model yang berasal dari ISI artefak, bukan dari nama berkas.
+
+    Mengapa bukan sekadar nama berkas: dua `lstm_body.pt` dengan bobot berbeda
+    akan tampak sama di manifest, dan hasil lama jadi mustahil dipisahkan dari
+    hasil baru. Rangkaian ini memuat hal-hal yang benar-benar mengubah prediksi
+    -- jumlah kelas, geometri window, epoch terbaik -- sehingga perbedaan
+    sekecil apa pun terbaca.
+
+    `best_epoch` boleh kosong (artefak lama); jangan diganti angka karangan.
+    """
+    return (f"{os.path.basename(path)}:n{int(pak.get('n_classes') or 0)}"
+            f":dim{int(pak.get('dim') or 0)}:{int(pak.get('seq_len') or seq_len)}"
+            f"/{int(pak.get('stride') or stride)}:ep{pak.get('best_epoch')}")
 
 
 def ekstrak_pose(video: str):
@@ -517,6 +537,228 @@ def blok_movements(segmen, rows, fps: float, durasi: float, n_frames: int,
     }
 
 
+def _urai_label(label: str) -> tuple[str, int | None]:
+    """Urai label model `sN_gM` menjadi (seri, nomor gerakan).
+
+    Bentuk ini adalah kontrak artefak model 16 kelas. Prefix `sN` dinormalkan
+    ke `seriN` karena itulah yang dipakai rubrik: membandingkan `s4` dengan
+    `seri4` secara literal akan mengecualikan SEMUA segmen (terbukti saat uji).
+
+    Label di luar bentuk itu (mis. "persiapan", "") mengembalikan (label, None)
+    supaya pemanggil bisa mencatatnya sebagai dikecualikan alih-alih menebak
+    nomor gerakan.
+    """
+    a = label.split("_")
+    if len(a) != 2 or not a[0].startswith("s") or not a[1].startswith("g"):
+        return label, None
+    try:
+        return "seri" + a[0][1:], int(a[1][1:])
+    except ValueError:
+        return label, None
+
+
+def _id_gerakan(rubric) -> set[int]:
+    """Id gerakan yang ada di rubrik (`movement_id`, 1-based)."""
+    return {m.movement_id for m in rubric.movements}
+
+
+def blok_penilaian(rows, segmentation: dict | None, fps: float,
+                   rubric_dir: str, series: str, job_id: str | None) -> dict | None:
+    """Jalankan engine penilaian pada baris pose yang SUDAH diekstrak.
+
+    Kenapa di sini, bukan di backend LSP: engine butuh baris pose (satu baris
+    per frame, 33 landmark). Baris itu hanya ada di proses ini dan tidak pernah
+    dikirim keluar -- mengirimnya berarti memindahkan ~879 baris x 100 kolom per
+    job lewat HTTP, dan LSP tidak punya torch/MediaPipe untuk menghitungnya
+    sendiri.
+
+    Kegagalan penilaian TIDAK menggagalkan analisis. Klasifikasi sudah berhasil
+    dan hasilnya sah; yang gagal adalah satu lapisan tambahan. Karena itu galat
+    dikembalikan sebagai blok `assessment_error`, bukan `fail(...)`: job tetap
+    selesai, dan backend LSP mencatat alasan penilaian tidak terbit.
+
+    Mengembalikan None bila segmentasi tidak diminta -- tidak ada segmen, tidak
+    ada yang dinilai. Mengembalikan dict berisi `error` bila engine menolak.
+    """
+    if segmentation is None:
+        return None
+
+    mv = segmentation.get("movements") or []
+    if not mv:
+        return {"error": {
+            "kind": "no_segments",
+            "message": "segmentasi tidak menghasilkan gerakan; tidak ada yang dinilai",
+        }}
+
+    rubric_path = os.path.join(rubric_dir, f"{series}.json")
+    try:
+        from assessment import (  # noqa: PLC0415
+            AssessmentError,
+            MovementSegment,
+            RubricRejected,
+            assess_from_pose,
+            muat_rubrik,
+        )
+        from assessment.cli import laporan_lsp, ENGINE_VERSION  # noqa: PLC0415
+    except Exception as exc:  # noqa: BLE001
+        return {"error": {
+            "kind": "engine_unavailable",
+            "message": f"paket assessment tidak bisa dimuat: {exc}",
+        }}
+
+    try:
+        rubric = muat_rubrik(rubric_path)
+    except RubricRejected as exc:
+        return {"error": {"kind": "rubric_rejected", "message": str(exc)}}
+
+    # Segmen dibangun dari blok movements yang SUDAH dihitung, bukan dihitung
+    # ulang: batas harus sama persis dengan yang dikirim ke LSP, kalau tidak
+    # bukti (rentang frame) menunjuk segmen yang berbeda dari yang ditampilkan.
+    #
+    # PEMETAAN movement_id (ditemukan lewat uji nyata, bukan diasumsikan):
+    # `movement_id` pada blok segmentation adalah NOMOR URUT SEGMEN (1..N),
+    # bukan id gerakan rubrik. Rubrik hanya punya 4 gerakan, detektor
+    # menghasilkan belasan segmen, jadi memakai nilai itu apa adanya membuat
+    # engine menolak dengan "movement_id 5 tidak ada di rubrik seri4".
+    # Id gerakan yang benar ada di LABEL: `sN_gM` -> gerakan ke-M pada seri N.
+    #
+    # Segmen yang serinya berbeda dari rubrik TIDAK dinilai. Menilainya berarti
+    # mengukur gerakan seri lain dengan ambang seri ini -- persis kekeliruan
+    # yang hendak dicegah gerbang G7. Segmen seperti itu dikembalikan terpisah
+    # di `dikecualikan` supaya terlihat, bukan dibuang diam-diam.
+    segmen = []
+    dikecualikan = []
+    for m in mv:
+        label = str(m.get("label") or "")
+        seri_label, gerakan_ke = _urai_label(label)
+        if gerakan_ke is None:
+            dikecualikan.append({
+                "movement_id": m.get("movement_id"),
+                "label": label,
+                "alasan": "label tidak berbentuk sN_gM; tidak bisa dipetakan ke gerakan rubrik",
+            })
+            continue
+        if seri_label != rubric.series:
+            dikecualikan.append({
+                "movement_id": m.get("movement_id"),
+                "label": label,
+                "alasan": (
+                    f"label milik {seri_label}, sedangkan rubrik yang dipakai "
+                    f"{rubric.series}; gerakan seri lain tidak dinilai dengan "
+                    "ambang seri ini"
+                ),
+            })
+            continue
+        if gerakan_ke not in _id_gerakan(rubric):
+            dikecualikan.append({
+                "movement_id": m.get("movement_id"),
+                "label": label,
+                "alasan": (
+                    f"gerakan ke-{gerakan_ke} tidak ada di rubrik {rubric.series} "
+                    f"(gerakan tersedia: {sorted(_id_gerakan(rubric))})"
+                ),
+            })
+            continue
+        f0 = int(round(float(m["start"]) * fps))
+        f1 = int(round(float(m["end"]) * fps))
+        segmen.append(
+            MovementSegment(
+                movement_id=gerakan_ke,
+                start=float(m["start"]),
+                end=float(m["end"]),
+                boundary_source=str(m.get("boundary_status") or "proposed"),
+                frame_start=f0,
+                frame_end=f1,
+            )
+        )
+
+    if not segmen:
+        return {"error": {
+            "kind": "no_scorable_segments",
+            "message": (
+                f"tidak ada segmen yang gerakannya ada di rubrik {rubric.series}; "
+                f"{len(dikecualikan)} segmen dikecualikan"
+            ),
+            "dikecualikan": dikecualikan,
+        }}
+
+    # Satu gerakan bisa muncul beberapa kali (detektor memecah rangkaian jadi
+    # segmen pendek). Engine menolak movement_id duplikat, dan itu benar: satu
+    # gerakan = satu rentang. Segmen terpanjang per gerakan dipakai karena
+    # pengukuran atas rentang yang lebih utuh lebih sedikit terpengaruh tepi
+    # segmen; sisanya dicatat sebagai dikecualikan supaya tidak hilang.
+    terpilih: dict[int, MovementSegment] = {}
+    for s in segmen:
+        lama = terpilih.get(s.movement_id)
+        if lama is None or (s.end - s.start) > (lama.end - lama.start):
+            if lama is not None:
+                dikecualikan.append({
+                    "movement_id": lama.movement_id,
+                    "label": f"gerakan_{lama.movement_id}",
+                    "alasan": (
+                        f"segmen {lama.start:.2f}-{lama.end:.2f}s digantikan segmen "
+                        f"{s.start:.2f}-{s.end:.2f}s untuk gerakan yang sama"
+                    ),
+                })
+            terpilih[s.movement_id] = s
+        else:
+            dikecualikan.append({
+                "movement_id": s.movement_id,
+                "label": f"gerakan_{s.movement_id}",
+                "alasan": (
+                    f"segmen {s.start:.2f}-{s.end:.2f}s lebih pendek daripada segmen "
+                    "lain untuk gerakan yang sama"
+                ),
+            })
+    segmen = sorted(terpilih.values(), key=lambda s: s.start)
+
+    # Label per gerakan disimpan supaya hasil `laporan_lsp` bisa diisi
+    # `movement_id` yang NYATA (`sN_gM`). Tanpa ini laporan hanya membawa nomor
+    # gerakan 1..4, dan backend tidak punya cara memetakan hasil ke rubrik yang
+    # harus disahkan -- gerbang rubrik akan selalu menolak.
+    label_per_gerakan: dict[int, str] = {}
+    for m in mv:
+        seri_label, gerakan_ke = _urai_label(str(m.get("label") or ""))
+        if gerakan_ke is not None and seri_label == rubric.series:
+            label_per_gerakan.setdefault(gerakan_ke, str(m.get("label")))
+
+    try:
+        report = assess_from_pose(
+            rubric=rubric,
+            segments=segmen,
+            pose_rows=rows,
+            fps=fps,
+            clip_prefix=job_id,
+        )
+    except RubricRejected as exc:
+        return {"error": {"kind": "rubric_rejected", "message": str(exc)}}
+    except AssessmentError as exc:
+        return {"error": {"kind": "measurement_rejected", "message": str(exc)}}
+    except Exception as exc:  # noqa: BLE001
+        # Traceback mentah ke stderr tidak terbaca sebagai penyebab oleh
+        # pemanggil; jenis galat dan pesannya harus ikut supaya tidak menebak.
+        return {"error": {
+            "kind": "engine_failed",
+            "message": f"{type(exc).__name__}: {exc}",
+        }}
+
+    laporan = laporan_lsp(
+        report, job_id=job_id, rubric=rubric, engine_version=ENGINE_VERSION
+    )
+    # Isi `movement_id` dari label model. `laporan_lsp` sengaja tidak tahu
+    # label (ia bekerja dari rubrik); pemetaan label -> gerakan hanya ada di
+    # sini karena di sinilah label itu dibaca.
+    for mv_out in laporan.get("movements", []):
+        idx = mv_out.get("idx")
+        mv_out["movement_id"] = label_per_gerakan.get(int(idx)) if idx is not None else None
+    laporan["dikecualikan"] = dikecualikan
+    laporan["movement_id_sumber"] = (
+        "label model sN_gM dipetakan ke gerakan rubrik; movement_id pada blok "
+        "segmentation adalah nomor urut segmen, bukan id gerakan"
+    )
+    return laporan
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
@@ -544,7 +786,23 @@ def main() -> int:
     ap.add_argument("--batas", default="",
                     help="berkas batas reviewer (CSV idx,mulai_s,selesai_s,label "
                          "atau JSON {movements:[...]}) untuk --segmentation manual")
+    ap.add_argument("--declared-series", default="",
+                    help="seri yang dideklarasikan (seri1..seri4). Wajib untuk "
+                         "--assessment: engine dinilai dengan rubrik seri ini.")
+    ap.add_argument("--assessment", action="store_true",
+                    help="jalankan engine penilaian pada segmen yang dihasilkan "
+                         "dan sertakan blok `assessment` di JSON. Butuh "
+                         "--segmentation != off dan --declared-series.")
+    ap.add_argument("--rubrics", default=os.path.normpath(
+                        os.path.join(HERE, "..", "..", "implementation",
+                                     "03-rubric", "rubrics")),
+                    help="direktori rubrik seri*.json untuk --assessment")
     a = ap.parse_args()
+    if a.assessment:
+        if a.segmentation == "off":
+            ap.error("--assessment butuh --segmentation propose|manual")
+        if not a.declared_series:
+            ap.error("--assessment butuh --declared-series (seri1..seri4)")
 
     t0 = time.time()
     if not os.path.isfile(a.video):
@@ -639,6 +897,14 @@ def main() -> int:
         segmentation = blok_movements(segmen, rows, pres.fps_used, durasi,
                                       len(rows), a.segmentation, params)
 
+    # Penilaian dijalankan pada baris pose yang sama, setelah segmen final
+    # ditetapkan. `assessment` None bila segmentasi off; berisi `error` bila
+    # engine menolak -- analisis tetap berhasil dan job tetap selesai.
+    assessment = None
+    if a.assessment:
+        assessment = blok_penilaian(rows, segmentation, pres.fps_used,
+                                    a.rubrics, a.declared_series, None)
+
     json.dump({
         "duration": round(durasi, 3),
         "fps": round(float(pres.fps_used), 3),
@@ -652,6 +918,10 @@ def main() -> int:
         "stride": int(stride),
         "n_classes": int(pak.get("n_classes") or len(label_names)),
         "best_epoch": pak.get("best_epoch"),
+        # model_version dirangkai dari ISI artefak, bukan dari nama berkas:
+        # dua .pt dengan nama sama dan bobot berbeda harus bisa dibedakan di
+        # manifest job. Terbaca manusia sekaligus bisa dibandingkan apa adanya.
+        "model_version": model_version(a.model, pak, seq_len, stride),
         "dominant": {"label": dom_label,
                      "label_index": label_names.index(dom_label),
                      "share": round(per_label[dom_label] / total, 4),
@@ -661,6 +931,10 @@ def main() -> int:
         # "segmentation" tidak ditulis sama sekali saat off supaya konsumen
         # lama (Go sebelum F5) tidak melihat field baru yang kosong.
         **({"segmentation": segmentation} if segmentation else {}),
+        # Blok penilaian hanya ada bila diminta (--assessment). Tanpa permintaan,
+        # kunci tidak ditulis sama sekali -- konsumen lama tidak melihat field
+        # baru yang kosong, sama seperti perlakuan blok segmentation.
+        **({"assessment": assessment} if a.assessment else {}),
         "frames": len(rows),
         "frames_with_pose": n_det,
         "n_windows": len(spans),

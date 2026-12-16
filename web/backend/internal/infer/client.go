@@ -5,7 +5,10 @@
 // Analyzer, bukan menyentuh handler atau komponen React.
 package infer
 
-import "context"
+import (
+	"context"
+	"encoding/json"
+)
 
 // AnalyzeRequest adalah satu permintaan analisis untuk satu file video.
 type AnalyzeRequest struct {
@@ -76,6 +79,10 @@ type ModelInfo struct {
 	TrainedOn string  `json:"trained_on"` // "12 klip, 2 kelas"
 	LOOCVAcc  float64 `json:"loocv_acc"`
 	Verdict   string  `json:"verdict"`
+	// Version diisi sidecar dari ISI artefak (mis.
+	// "lstm_body.pt:n16:dim85:128/16:ep57"). Kosong = artefak tidak
+	// melaporkannya; jangan diisi angka karangan.
+	Version string `json:"version,omitempty"`
 }
 
 // DeclarationMatch membandingkan deklarasi pengguna dengan keluaran model.
@@ -99,6 +106,36 @@ type DeclarationMatch struct {
 	Threshold float64 `json:"threshold"` // dibaca dari model_config.json
 }
 
+// JobMetadata adalah jejak audit yang TIDAK dimiliki keluaran model: hash
+// berkas, versi rubrik, dan cap waktu. Disimpan permanen dan dikembalikan
+// bersama hasil.
+//
+// KENAPA BEGITU SEDIKIT FIELD: fps_used, seq_len, stride, dan best_epoch sudah
+// ada di JobResult karena model melaporkannya. Menyalinnya ke sini akan
+// menciptakan dua sumber kebenaran dalam satu JSON -- persis kelas bug yang
+// dihindari `qualityOf` (satu definisi ambang). Manifest di disk tetap memuat
+// semuanya, karena berkas itu harus bisa dibaca sendiri tanpa JobResult.
+type JobMetadata struct {
+	SourceSHA256 string `json:"source_sha256"`
+	SourceBytes  int64  `json:"source_bytes"`
+	HashAlgo     string `json:"hash_algo"`
+
+	ModelVersion string `json:"model_version"`
+	ModelSHA256  string `json:"model_sha256"`
+
+	RubricVersion int    `json:"rubric_version"`
+	RubricSHA256  string `json:"rubric_sha256"`
+	RubricStatus  string `json:"rubric_status,omitempty"`
+	BatasPath     string `json:"batas_path,omitempty"`
+	BatasSHA256   string `json:"batas_sha256,omitempty"`
+
+	CreatedAt     string `json:"created_at"`
+	MovementsFile string `json:"movements_file,omitempty"`
+	// IntegrityURL memungkinkan klien memverifikasi ulang hash video tanpa
+	// menebak bentuk rute.
+	IntegrityURL string `json:"integrity_url,omitempty"`
+}
+
 // JobResult adalah keluaran lengkap satu analisis.
 type JobResult struct {
 	JobID    string  `json:"job_id"`
@@ -111,8 +148,11 @@ type JobResult struct {
 	// Geometri window yang BENAR-BENAR dipakai sidecar. Diteruskan ke UI supaya
 	// hasil bisa diaudit: model 16 kelas dilatih dengan 128/16, dan window
 	// 48/8 menghasilkan label salah tanpa error (lihat analyze.py).
-	SeqLen      int               `json:"seq_len"`
-	Stride      int               `json:"stride"`
+	SeqLen int `json:"seq_len"`
+	Stride int `json:"stride"`
+	// BestEpoch adalah epoch model yang menghasilkan bobot ini, dibaca dari
+	// artefak. 0 = artefak tidak menyimpannya; jangan diisi tebakan.
+	BestEpoch   int               `json:"best_epoch"`
 	Dominant    Dominant          `json:"dominant"`
 	Declaration *DeclarationMatch `json:"declaration,omitempty"`
 	Segments    []Segment         `json:"segments"`
@@ -121,12 +161,21 @@ type JobResult struct {
 	Segmentation *SegmentationBlock `json:"segmentation,omitempty"`
 	// SegmentationStatus adalah status job tambahan (bukan HTTP error):
 	// "segmentation_unverified" | "segmentation_failed" | "".
-	SegmentationStatus string    `json:"segmentation_status,omitempty"`
-	Classes            []string  `json:"classes"`
+	SegmentationStatus string `json:"segmentation_status,omitempty"`
+	// Assessment adalah blok hasil engine penilaian, apa adanya (T01).
+	// nil = penilaian tidak diminta. Objek berisi {"error": ...} = diminta
+	// tetapi engine menolak; job tetap sukses karena klasifikasi sudah jadi.
+	// Disimpan mentah: LSP memetakannya sendiri dan memvalidasi ulang, jadi
+	// membentuknya kembali di sini hanya menambah lapisan yang bisa menyimpang.
+	Assessment json.RawMessage `json:"assessment,omitempty"`
+	Classes    []string        `json:"classes"`
 	Warnings           []string  `json:"warnings,omitempty"`
 	Model              ModelInfo `json:"model"`
 	IsDemo             bool      `json:"is_demo"`
 	ElapsedMS          int64     `json:"elapsed_ms"`
+	// Metadata adalah blok persistensi (T04). Kosong untuk hasil yang dibuat
+	// sebelum server menulis ke disk; klien wajib memperlakukannya opsional.
+	Metadata *JobMetadata `json:"metadata,omitempty"`
 }
 
 // Analyzer adalah kontrak model. Implementasi saat ini: MockAnalyzer.

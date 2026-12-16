@@ -111,20 +111,26 @@ func TestJobDeklarasiTidakDikenalDitolak400(t *testing.T) {
 	}
 }
 
-func TestJobTechnicalQualityDitolak422(t *testing.T) {
+// Penilaian teknik DITERUSKAN ke analyzer, bukan ditolak di handler.
+//
+// Test lama menuntut 422 "rubrik masih DRAF". Alasan itu salah alamat: status
+// rubrik adalah sifat rubrik, bukan sifat permintaan. Yang harus diuji adalah
+// bahwa permintaan diteruskan (supaya engine bisa menjawab dengan alasan yang
+// bisa ditindaklanjuti) dan bahwa penolakan rubrik tetap terjadi -- diuji di
+// TestPenilaianRubrikDrafDitolak di sisi engine.
+func TestJobTechnicalQualityDiteruskan(t *testing.T) {
 	w, rec := jobBaru(t, map[string]string{
 		"declared_series": "seri1",
 		"assessment_mode": "technical_quality",
 	})
-	if w.Code != http.StatusUnprocessableEntity {
-		t.Fatalf("status = %d, mau 422 (rubrik masih DRAF)", w.Code)
+	if w.Code != http.StatusOK {
+		t.Fatalf("status = %d, mau 200 (body: %s)", w.Code, w.Body.String())
 	}
-	msg := pesanError(t, w)
-	if !strings.Contains(msg, "DRAF") {
-		t.Fatalf("pesan tidak menyebut status rubrik: %q", msg)
+	if rec.req == nil {
+		t.Fatal("analyzer tidak dipanggil untuk assessment_mode=technical_quality")
 	}
-	if rec.req != nil {
-		t.Fatal("analyzer dipanggil untuk mode yang belum ada engine-nya")
+	if rec.req.AssessmentMode != "technical_quality" {
+		t.Fatalf("AssessmentMode = %q, mau technical_quality", rec.req.AssessmentMode)
 	}
 }
 
